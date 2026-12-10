@@ -1,10 +1,10 @@
+import { getScreenSourcesForPicker } from "./screen-sources";
 import {
   ipcMain,
   BrowserWindow,
   clipboard,
   nativeImage,
   Notification,
-  desktopCapturer,
   app,
 } from "electron";
 import Store from "electron-store";
@@ -197,25 +197,7 @@ export function registerIpcHandlers(
   });
 
   // --- Screen Sources (for picker UI) ---
-  ipcMain.handle("get-screen-sources", async () => {
-    console.log("[ScreenShare] Fetching sources for picker UI...");
-    try {
-      const sources = await desktopCapturer.getSources({
-        types: ["window", "screen"],
-        thumbnailSize: { width: 320, height: 180 },
-        fetchWindowIcons: true,
-      });
-      console.log(`[ScreenShare] Found ${sources.length} sources.`);
-      return sources.map((s) => ({
-        id: s.id,
-        name: s.name,
-        thumbnail: s.thumbnail.toDataURL(),
-      }));
-    } catch (err) {
-      console.error("[ScreenShare] Failed to get sources:", err);
-      return [];
-    }
-  });
+  ipcMain.handle("get-screen-sources", () => getScreenSourcesForPicker());
 
   // --- Rich Presence (RPC) ---
   ipcMain.handle("get-rpc-enabled", () =>
