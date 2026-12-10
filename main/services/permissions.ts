@@ -1,5 +1,6 @@
 import { Session, BrowserWindow, ipcMain, desktopCapturer } from "electron";
 import path from "path";
+import { prefetchScreenSources, resolveScreenSource } from "./screen-sources";
 
 const ALLOWED_PERMISSIONS = [
   "media",
@@ -93,6 +94,9 @@ export function initPermissions(
       smartCallback({});
     };
 
+    // Start capturing the sources NOW, while the picker window is still loading.
+    prefetchScreenSources();
+
     const pickerWin = new BrowserWindow({
       width: 600,
       height: 500,
@@ -133,20 +137,8 @@ export function initPermissions(
         cleanup();
         return;
       }
-      desktopCapturer
-        .getSources({ types: ["screen", "window"] })
-        .catch(async (err) => {
-          console.error(
-            "[ScreenShare] getSources(screen+window) failed, retrying screens only:",
-            err,
-          );
-          return desktopCapturer.getSources({
-            types: ["screen"],
-            thumbnailSize: { width: 0, height: 0 },
-          });
-        })
-        .then((sources) => {
-          const source = sources.find((s) => s.id === sourceId);
+      resolveScreenSource(sourceId)
+        .then((source) => {
           if (source) {
             smartCallback({ video: source, audio: "loopback" as const });
           } else {
