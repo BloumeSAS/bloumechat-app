@@ -45,7 +45,13 @@
         "title": "कोई बाहरी लिंक खोलें?",
         "message": "यह लिंक आपके ब्राउज़र में खुलेगा (डिफ़ॉल्ट ब्राउज़र, या पहले से खुली हुई विंडो)।",
         "openButton": "खुला",
-        "cancelButton": "रद्द करना"
+        "cancelButton": "रद्द करना",
+        "scanning": "Scanning the link…",
+        "verdictSafe": "No known threat detected.",
+        "verdictSuspicious": "Warning: this site may be phishing or malware.",
+        "verdictMalicious": "Danger: this site is flagged as malicious.",
+        "trustButton": "Open and trust this site",
+        "openAnywayButton": "Open anyway"
     },
     "tray": {
         "trayOpen": "BloumeChat खोलें",
@@ -59,5 +65,18 @@
         "trayDeafen": "ध्वनि म्यूट करें",
         "trayUndeafen": "अनम्यूट",
         "trayInstallUpdate": "अपडेट के लिए रीस्टार्ट करें ({{version}})"
+    },
+    "splash": {
+        "title": "BloumeChat",
+        "starting": "Starting…",
+        "downloadingTitle": "Updating BloumeChat",
+        "downloadingDetail": "Downloading… {{percent}}%",
+        "versions": "{{from}} → {{to}}",
+        "installingTitle": "Installing the update",
+        "installingHint": "BloumeChat will restart automatically.",
+        "errorTitle": "Couldn't update",
+        "errorHint": "Check your connection. You can keep using the current version.",
+        "continue": "Continue",
+        "retry": "Try again"
     }
 }
