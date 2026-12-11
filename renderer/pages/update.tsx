@@ -8,6 +8,7 @@ import {
   type SupportedLang,
 } from "../lib/i18n";
 import { applyAccentColor } from "../lib/color";
+import { applyDesktopTheme, sanitizeDesktopTheme } from "../lib/desktop-theme";
 
 // Minimal self-contained UI components
 const cn = (...classes: any[]) => classes.filter(Boolean).join(" ");
@@ -188,6 +189,15 @@ export default function UpdatePage() {
           /* keep OS-detected lang */
         });
     }
+
+    // Stored theme first (custom presets included); the accent color is layered on top of it.
+
+    window.ipc?.getAccountTheme?.()
+
+      .then((theme: unknown) => applyDesktopTheme(sanitizeDesktopTheme(theme)))
+
+      .catch(() => { /* keep default palette */ });
+
 
     if (typeof window !== "undefined" && window.ipc?.getAccountAccentColor) {
       window.ipc
