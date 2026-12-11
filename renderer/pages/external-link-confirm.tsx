@@ -7,6 +7,7 @@ import {
   type SupportedLang,
 } from "../lib/i18n";
 import { applyAccentColor } from "../lib/color";
+import { applyDesktopTheme, sanitizeDesktopTheme } from "../lib/desktop-theme";
 
 /**
  * Frameless confirm modal shown before handing a link off to the system
@@ -17,12 +18,25 @@ import { applyAccentColor } from "../lib/color";
 export default function ExternalLinkConfirmPage() {
   const [lang, setLang] = useState<SupportedLang>(() => detectLang());
   const [url, setUrl] = useState("");
+  /** undefined = still scanning, null = scan unavailable. */
+  const [scan, setScan] = useState<{ verdict: string; reasons: string[]; host: string } | null | undefined>(undefined);
 
   const d = getDict(lang).externalLink;
 
   useEffect(() => {
     const params = new URLSearchParams(window.location.search);
-    setUrl(params.get("url") || "");
+    const target = params.get("url") || "";
+    setUrl(target);
+
+    // Reputation scan (VirusTotal + AI) — the dialog is usable while it runs.
+    if (target && window.ipc?.scanExternalLink) {
+      window.ipc
+        .scanExternalLink(target)
+        .then((result) => setScan(result))
+        .catch(() => setScan(null));
+    } else {
+      setScan(null);
+    }
 
     if (window.ipc?.getAccountLanguage) {
       window.ipc
@@ -34,6 +48,15 @@ export default function ExternalLinkConfirmPage() {
           /* keep OS-detected lang */
         });
     }
+
+    // Stored theme first (custom presets included); the accent color is layered on top of it.
+
+    window.ipc?.getAccountTheme?.()
+
+      .then((theme: unknown) => applyDesktopTheme(sanitizeDesktopTheme(theme)))
+
+      .catch(() => { /* keep default palette */ });
+
 
     if (window.ipc?.getAccountAccentColor) {
       window.ipc
@@ -48,10 +71,14 @@ export default function ExternalLinkConfirmPage() {
   const displayUrl = url.length > 90 ? `${url.slice(0, 87)}...` : url;
 
   const handleOpen = () => window.ipc?.confirmExternalLink();
+  const handleTrust = () => window.ipc?.confirmExternalLink(true);
+  const verdict = scan?.verdict;
+  const dangerous = verdict === "malicious";
+  const warned = verdict === "suspicious" || dangerous;
   const handleCancel = () => window.ipc?.cancelExternalLink();
 
   return (
-    <div className="flex flex-col h-screen bg-[#111C44] text-white font-sans overflow-hidden select-none rounded-2xl">
+    <div className="flex flex-col h-screen bg-background text-foreground font-sans overflow-hidden select-none rounded-2xl">
       <Head>
         <title>{d.title}</title>
       </Head>
@@ -82,10 +109,24 @@ export default function ExternalLinkConfirmPage() {
           </svg>
         </div>
 
-        <p className="text-sm text-white/70 leading-snug">{d.message}</p>
+        <p className="text-sm text-foreground/70 leading-snug">{d.message}</p>
 
-        <div className="w-full px-3 py-2 rounded-xl bg-black/30 border border-white/5">
-          <p className="text-xs font-mono text-white/60 truncate" title={url}>
+        {scan === undefined && <p className="text-xs text-foreground/50">{d.scanning}</p>}
+        {warned && (
+          <p
+            className={`text-xs font-semibold leading-snug px-3 py-2 rounded-xl border ${
+              dangerous
+                ? "bg-destructive/15 border-destructive/40 text-destructive"
+                : "bg-amber-500/15 border-amber-500/40 text-amber-500"
+            }`}
+          >
+            {dangerous ? d.verdictMalicious : d.verdictSuspicious}
+          </p>
+        )}
+        {verdict === "safe" && <p className="text-xs text-emerald-500 font-semibold">{d.verdictSafe}</p>}
+
+        <div className="w-full px-3 py-2 rounded-xl bg-foreground/10 border border-foreground/10">
+          <p className="text-xs font-mono text-foreground/60 truncate" title={url}>
             {displayUrl}
           </p>
         </div>
@@ -93,20 +134,30 @@ export default function ExternalLinkConfirmPage() {
 
       {/* Footer actions */}
       <div
-        className="shrink-0 flex items-center justify-end gap-2 px-4 py-3 border-t border-white/5"
+        className="shrink-0 flex items-center justify-end gap-2 px-4 py-3 border-t border-foreground/10"
         style={{ WebkitAppRegion: "no-drag" } as React.CSSProperties}
       >
         <button
           onClick={handleCancel}
-          className="px-5 py-2 rounded-full text-sm font-bold text-white/50 hover:text-white hover:bg-white/5 transition-all"
+          className="px-5 py-2 rounded-full text-sm font-bold text-foreground/50 hover:text-foreground hover:bg-foreground/5 transition-all"
         >
           {d.cancelButton}
         </button>
+        {!dangerous && (
+          <button
+            onClick={handleTrust}
+            className="px-4 py-2 rounded-full text-sm font-bold text-primary hover:bg-primary/10 transition-all"
+          >
+            {d.trustButton}
+          </button>
+        )}
         <button
           onClick={handleOpen}
-          className="px-6 py-2 rounded-full text-sm font-bold bg-primary hover:bg-primary/90 text-white shadow-lg shadow-primary/20 transition-all"
+          className={`px-6 py-2 rounded-full text-sm font-bold text-primary-foreground shadow-lg transition-all ${
+            warned ? "bg-destructive hover:bg-destructive/90 shadow-destructive/20" : "bg-primary hover:bg-primary/90 shadow-primary/20"
+          }`}
         >
-          {d.openButton}
+          {warned ? d.openAnywayButton : d.openButton}
         </button>
       </div>
     </div>
