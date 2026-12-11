@@ -45,7 +45,13 @@
         "title": "Відкрити зовнішнє посилання?",
         "message": "Це посилання відкриється у вашому браузері (за замовчуванням або у вже відкритому вікні).",
         "openButton": "ВІДЧИНЕНО",
-        "cancelButton": "Скасувати"
+        "cancelButton": "Скасувати",
+        "scanning": "Аналіз посилання триває…",
+        "verdictSafe": "Не виявлено жодних відомих загроз.",
+        "verdictSuspicious": "Увага: цей сайт може бути фішинговим або містити шкідливе програмне забезпечення.",
+        "verdictMalicious": "Небезпека: цей сайт позначений як шкідливий.",
+        "trustButton": "Відкритися та довіряти",
+        "openAnywayButton": "Все одно відкрити"
     },
     "tray": {
         "trayOpen": "Відкрити BloumeChat",
@@ -59,5 +65,18 @@
         "trayDeafen": "Вимкніть звук",
         "trayUndeafen": "Увімкнути звук",
         "trayInstallUpdate": "Перезапустити для оновлення ({{version}})"
+    },
+    "splash": {
+        "title": "BloumeChat",
+        "starting": "Starting…",
+        "downloadingTitle": "Updating BloumeChat",
+        "downloadingDetail": "Downloading… {{percent}}%",
+        "versions": "{{from}} → {{to}}",
+        "installingTitle": "Installing the update",
+        "installingHint": "BloumeChat will restart automatically.",
+        "errorTitle": "Couldn't update",
+        "errorHint": "Check your connection. You can keep using the current version.",
+        "continue": "Continue",
+        "retry": "Try again"
     }
 }
