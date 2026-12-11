@@ -45,7 +45,13 @@
         "title": "Buka tautan eksternal?",
         "message": "Tautan ini akan terbuka di browser Anda (yang default, atau jendela sudah terbuka).",
         "openButton": "Membuka",
-        "cancelButton": "Membatalkan"
+        "cancelButton": "Membatalkan",
+        "scanning": "Sedang menganalisis tautan…",
+        "verdictSafe": "Tidak ada ancaman yang diketahui yang terdeteksi.",
+        "verdictSuspicious": "Perhatian: situs ini mungkin merupakan situs phishing atau mengandung malware.",
+        "verdictMalicious": "Peringatan: Situs ini dilaporkan sebagai situs berbahaya.",
+        "trustButton": "Buka diri dan percayalah",
+        "openAnywayButton": "Tetap buka"
     },
     "tray": {
         "trayOpen": "Buka BloumeChat",
@@ -59,5 +65,18 @@
         "trayDeafen": "Matikan suaranya",
         "trayUndeafen": "Membunyikan",
         "trayInstallUpdate": "Mulai ulang untuk memperbarui ({{version}})"
+    },
+    "splash": {
+        "title": "BloumeChat",
+        "starting": "Mulai…",
+        "downloadingTitle": "Pembaruan BloumeChat",
+        "downloadingDetail": "Mengunduh… {{percent}} %",
+        "versions": "{{from}} → {{to}}",
+        "installingTitle": "Pemasangan pembaruan",
+        "installingHint": "BloumeChat akan dimulai ulang secara otomatis.",
+        "errorTitle": "Tidak dapat diperbarui",
+        "errorHint": "Periksa koneksimu. Kamu bisa melanjutkan dengan versi yang sekarang.",
+        "continue": "Lanjutkan",
+        "retry": "Coba lagi"
     }
 }
