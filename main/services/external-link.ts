@@ -50,7 +50,10 @@ export async function confirmAndOpenExternal(
     return;
   }
   const userTrusted = settingsStore.get("trustedLinkHosts", []) ?? [];
-  if (isHostTrusted(host, userTrusted) || isHostTrusted(host, await getAdminTrustedHosts())) {
+  if (
+    isHostTrusted(host, userTrusted) ||
+    isHostTrusted(host, await getAdminTrustedHosts())
+  ) {
     void shell.openExternal(url);
     return;
   }
@@ -65,7 +68,8 @@ export async function confirmAndOpenExternal(
   if (choice === "cancel") return;
   if (choice === "trust") {
     const bare = host.toLowerCase().replace(/^www\./, "");
-    if (!userTrusted.includes(bare)) settingsStore.set("trustedLinkHosts", [...userTrusted, bare].slice(-200));
+    if (!userTrusted.includes(bare))
+      settingsStore.set("trustedLinkHosts", [...userTrusted, bare].slice(-200));
   }
   void shell.openExternal(url);
 }
