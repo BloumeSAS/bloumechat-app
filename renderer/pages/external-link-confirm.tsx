@@ -19,7 +19,9 @@ export default function ExternalLinkConfirmPage() {
   const [lang, setLang] = useState<SupportedLang>(() => detectLang());
   const [url, setUrl] = useState("");
   /** undefined = still scanning, null = scan unavailable. */
-  const [scan, setScan] = useState<{ verdict: string; reasons: string[]; host: string } | null | undefined>(undefined);
+  const [scan, setScan] = useState<
+    { verdict: string; reasons: string[]; host: string } | null | undefined
+  >(undefined);
 
   const d = getDict(lang).externalLink;
 
@@ -51,12 +53,14 @@ export default function ExternalLinkConfirmPage() {
 
     // Stored theme first (custom presets included); the accent color is layered on top of it.
 
-    window.ipc?.getAccountTheme?.()
+    window.ipc
+      ?.getAccountTheme?.()
 
       .then((theme: unknown) => applyDesktopTheme(sanitizeDesktopTheme(theme)))
 
-      .catch(() => { /* keep default palette */ });
-
+      .catch(() => {
+        /* keep default palette */
+      });
 
     if (window.ipc?.getAccountAccentColor) {
       window.ipc
@@ -111,7 +115,9 @@ export default function ExternalLinkConfirmPage() {
 
         <p className="text-sm text-foreground/70 leading-snug">{d.message}</p>
 
-        {scan === undefined && <p className="text-xs text-foreground/50">{d.scanning}</p>}
+        {scan === undefined && (
+          <p className="text-xs text-foreground/50">{d.scanning}</p>
+        )}
         {warned && (
           <p
             className={`text-xs font-semibold leading-snug px-3 py-2 rounded-xl border ${
@@ -123,10 +129,17 @@ export default function ExternalLinkConfirmPage() {
             {dangerous ? d.verdictMalicious : d.verdictSuspicious}
           </p>
         )}
-        {verdict === "safe" && <p className="text-xs text-emerald-500 font-semibold">{d.verdictSafe}</p>}
+        {verdict === "safe" && (
+          <p className="text-xs text-emerald-500 font-semibold">
+            {d.verdictSafe}
+          </p>
+        )}
 
         <div className="w-full px-3 py-2 rounded-xl bg-foreground/10 border border-foreground/10">
-          <p className="text-xs font-mono text-foreground/60 truncate" title={url}>
+          <p
+            className="text-xs font-mono text-foreground/60 truncate"
+            title={url}
+          >
             {displayUrl}
           </p>
         </div>
@@ -154,7 +167,9 @@ export default function ExternalLinkConfirmPage() {
         <button
           onClick={handleOpen}
           className={`px-6 py-2 rounded-full text-sm font-bold text-primary-foreground shadow-lg transition-all ${
-            warned ? "bg-destructive hover:bg-destructive/90 shadow-destructive/20" : "bg-primary hover:bg-primary/90 shadow-primary/20"
+            warned
+              ? "bg-destructive hover:bg-destructive/90 shadow-destructive/20"
+              : "bg-primary hover:bg-primary/90 shadow-primary/20"
           }`}
         >
           {warned ? d.openAnywayButton : d.openButton}
