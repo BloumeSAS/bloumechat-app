@@ -45,7 +45,13 @@
         "title": "Open external link?",
         "message": "This link will open in your browser (the system default, or an already-open window).",
         "openButton": "Open",
-        "cancelButton": "Cancel"
+        "cancelButton": "Cancel",
+        "scanning": "Scanning the link…",
+        "verdictSafe": "No known threat detected.",
+        "verdictSuspicious": "Warning: this site may be phishing or malware.",
+        "verdictMalicious": "Danger: this site is flagged as malicious.",
+        "trustButton": "Open and trust this site",
+        "openAnywayButton": "Open anyway"
     },
     "tray": {
         "trayOpen": "Open BloumeChat",
@@ -59,5 +65,18 @@
         "trayDeafen": "Deafen",
         "trayUndeafen": "Undeafen",
         "trayInstallUpdate": "Restart to update ({{version}})"
+    },
+    "splash": {
+        "title": "BloumeChat",
+        "starting": "Starting…",
+        "downloadingTitle": "Updating BloumeChat",
+        "downloadingDetail": "Downloading… {{percent}}%",
+        "versions": "{{from}} → {{to}}",
+        "installingTitle": "Installing the update",
+        "installingHint": "BloumeChat will restart automatically.",
+        "errorTitle": "Couldn't update",
+        "errorHint": "Check your connection. You can keep using the current version.",
+        "continue": "Continue",
+        "retry": "Try again"
     }
 }
