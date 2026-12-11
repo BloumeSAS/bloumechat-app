@@ -16,6 +16,7 @@ export {
   getUpdateState,
   getUpdateSupport,
   onUpdateStateChange,
+  setLaunchUpdateMode,
 } from "./updater";
 export {
   prewarmBadgeCache,
