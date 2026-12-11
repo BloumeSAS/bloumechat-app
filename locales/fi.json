@@ -45,7 +45,13 @@
         "title": "Avataanko ulkoinen linkki?",
         "message": "Tämä linkki avautuu selaimeesi (oletuslinkki tai jo auki oleva ikkuna).",
         "openButton": "Avata",
-        "cancelButton": "Peruuttaa"
+        "cancelButton": "Peruuttaa",
+        "scanning": "Linkin analysointi käynnissä…",
+        "verdictSafe": "Tunnettuja uhkia ei havaittu.",
+        "verdictSuspicious": "Varoitus: tämä sivusto saattaa olla tietojenkalastelusivusto tai sisältää haittaohjelman.",
+        "verdictMalicious": "Varoitus: tämä sivusto on ilmoitettu haitalliseksi.",
+        "trustButton": "Avoimuus ja luottamus",
+        "openAnywayButton": "Avaa silti"
     },
     "tray": {
         "trayOpen": "Avaa BloumeChat",
@@ -59,5 +65,18 @@
         "trayDeafen": "Mykistä ääni",
         "trayUndeafen": "Poista mykistys",
         "trayInstallUpdate": "Käynnistä uudelleen ja päivitä ({{version}})"
+    },
+    "splash": {
+        "title": "BloumeChat",
+        "starting": "Käynnistys…",
+        "downloadingTitle": "BloumeChatin päivitys",
+        "downloadingDetail": "Lataaminen… {{percent}} %",
+        "versions": "{{from}} → {{to}}",
+        "installingTitle": "Päivityksen asennus",
+        "installingHint": "BloumeChat käynnistyy uudelleen automaattisesti.",
+        "errorTitle": "Päivitys ei onnistu",
+        "errorHint": "Tarkista yhteytesi. Voit jatkaa nykyisellä versiolla.",
+        "continue": "Jatka",
+        "retry": "Yritä uudelleen"
     }
 }
