@@ -45,7 +45,13 @@
         "title": "Abrir um link externo?",
         "message": "Este link será aberto no seu navegador (o padrão ou uma janela já aberta).",
         "openButton": "Abrir",
-        "cancelButton": "Cancelar"
+        "cancelButton": "Cancelar",
+        "scanning": "Análise do link em curso…",
+        "verdictSafe": "Não foi detetada nenhuma ameaça conhecida.",
+        "verdictSuspicious": "Atenção: este site pode ser uma tentativa de phishing ou conter malware.",
+        "verdictMalicious": "Perigo: este site foi sinalizado como malicioso.",
+        "trustButton": "Abrir-se e confiar",
+        "openAnywayButton": "Abrir na mesma"
     },
     "tray": {
         "trayOpen": "Abra BloumeChat",
@@ -59,5 +65,18 @@
         "trayDeafen": "Silenciar o som",
         "trayUndeafen": "Ativar som",
         "trayInstallUpdate": "Reiniciar para atualizar ({{version}})"
+    },
+    "splash": {
+        "title": "BloumeChat",
+        "starting": "Starting…",
+        "downloadingTitle": "Updating BloumeChat",
+        "downloadingDetail": "Downloading… {{percent}}%",
+        "versions": "{{from}} → {{to}}",
+        "installingTitle": "Installing the update",
+        "installingHint": "BloumeChat will restart automatically.",
+        "errorTitle": "Couldn't update",
+        "errorHint": "Check your connection. You can keep using the current version.",
+        "continue": "Continue",
+        "retry": "Try again"
     }
 }
