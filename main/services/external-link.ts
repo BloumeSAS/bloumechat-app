@@ -12,6 +12,7 @@ import { BrowserWindow, ipcMain, shell } from "electron";
 import path from "path";
 import type Store from "electron-store";
 import type { AppSettings } from "../types/settings";
+import { getAdminTrustedHosts, isHostTrusted } from "./link-scan";
 
 /** Only http/https are ever handed to the OS shell — blocks file://, javascript://, etc. */
 function isSafeExternalUrl(url: string): boolean {
@@ -32,7 +33,7 @@ function isSafeExternalUrl(url: string): boolean {
 export async function confirmAndOpenExternal(
   url: string,
   getMainWindow: () => BrowserWindow | null,
-  _settingsStore: Store<AppSettings>,
+  settingsStore: Store<AppSettings>,
   getPort: () => number,
   isPackaged: boolean,
 ): Promise<void> {
@@ -41,16 +42,32 @@ export async function confirmAndOpenExternal(
     return;
   }
 
-  const confirmed = await showExternalLinkConfirmWindow({
+  // Known sites (admin list + hosts the user chose to trust) open straight away, no dialog.
+  let host = "";
+  try {
+    host = new URL(url).hostname;
+  } catch {
+    return;
+  }
+  const userTrusted = settingsStore.get("trustedLinkHosts", []) ?? [];
+  if (isHostTrusted(host, userTrusted) || isHostTrusted(host, await getAdminTrustedHosts())) {
+    void shell.openExternal(url);
+    return;
+  }
+
+  const choice = await showExternalLinkConfirmWindow({
     parent: getMainWindow(),
     url,
     getPort,
     isPackaged,
   });
 
-  if (confirmed) {
-    shell.openExternal(url);
+  if (choice === "cancel") return;
+  if (choice === "trust") {
+    const bare = host.toLowerCase().replace(/^www\./, "");
+    if (!userTrusted.includes(bare)) settingsStore.set("trustedLinkHosts", [...userTrusted, bare].slice(-200));
   }
+  void shell.openExternal(url);
 }
 
 function showExternalLinkConfirmWindow(opts: {
@@ -58,13 +75,13 @@ function showExternalLinkConfirmWindow(opts: {
   url: string;
   getPort: () => number;
   isPackaged: boolean;
-}): Promise<boolean> {
+}): Promise<"open" | "trust" | "cancel"> {
   return new Promise((resolve) => {
     const { parent, url, getPort, isPackaged } = opts;
 
     const confirmWin = new BrowserWindow({
-      width: 440,
-      height: 280,
+      width: 460,
+      height: 340,
       frame: false,
       resizable: false,
       alwaysOnTop: true,
@@ -85,11 +102,11 @@ function showExternalLinkConfirmWindow(opts: {
 
     confirmWin.loadURL(loadUrl).catch((err) => {
       console.error("[ExternalLink] Failed to load confirm URL:", err);
-      settle(false);
+      settle("cancel");
     });
 
     let settled = false;
-    const settle = (value: boolean) => {
+    const settle = (value: "open" | "trust" | "cancel") => {
       if (settled) return;
       settled = true;
       cleanup();
@@ -97,8 +114,9 @@ function showExternalLinkConfirmWindow(opts: {
       if (!confirmWin.isDestroyed()) confirmWin.close();
     };
 
-    const onConfirm = () => settle(true);
-    const onCancel = () => settle(false);
+    const onConfirm = (_event?: unknown, options?: { trust?: unknown }) =>
+      settle(options?.trust === true ? "trust" : "open");
+    const onCancel = () => settle("cancel");
 
     const cleanup = () => {
       ipcMain.removeListener("confirm-external-link", onConfirm);
@@ -107,6 +125,6 @@ function showExternalLinkConfirmWindow(opts: {
 
     ipcMain.on("confirm-external-link", onConfirm);
     ipcMain.on("cancel-external-link", onCancel);
-    confirmWin.on("closed", () => settle(false));
+    confirmWin.on("closed", () => settle("cancel"));
   });
 }
