@@ -42,12 +42,14 @@ export default function ScreenPickerPage() {
 
     // Stored theme first (custom presets included); the accent color is layered on top of it.
 
-    window.ipc?.getAccountTheme?.()
+    window.ipc
+      ?.getAccountTheme?.()
 
       .then((theme: unknown) => applyDesktopTheme(sanitizeDesktopTheme(theme)))
 
-      .catch(() => { /* keep default palette */ });
-
+      .catch(() => {
+        /* keep default palette */
+      });
 
     if (window.ipc?.getAccountAccentColor) {
       window.ipc
@@ -62,7 +64,11 @@ export default function ScreenPickerPage() {
     const offThumbs = window.ipc?.onScreenThumbnails?.((batch) => {
       const byId = new Map(batch.map((b) => [b.id, b.thumbnail]));
       setSources((prev) =>
-        prev.map((s) => (byId.has(s.id) ? { ...s, thumbnail: byId.get(s.id) || s.thumbnail } : s)),
+        prev.map((s) =>
+          byId.has(s.id)
+            ? { ...s, thumbnail: byId.get(s.id) || s.thumbnail }
+            : s,
+        ),
       );
     });
 
