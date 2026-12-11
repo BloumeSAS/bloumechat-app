@@ -45,7 +45,13 @@
         "title": "Een externe link openen?",
         "message": "Deze link wordt geopend in uw browser (de standaardlink, of een venster dat al geopend is).",
         "openButton": "Open",
-        "cancelButton": "Annuleren"
+        "cancelButton": "Annuleren",
+        "scanning": "De link wordt momenteel geanalyseerd…",
+        "verdictSafe": "Er zijn geen bekende bedreigingen gedetecteerd.",
+        "verdictSuspicious": "Let op: deze website kan phishing of malware bevatten.",
+        "verdictMalicious": "Waarschuwing: deze website is gemarkeerd als schadelijk.",
+        "trustButton": "Openstaan en vertrouwen hebben",
+        "openAnywayButton": "Toch openen"
     },
     "tray": {
         "trayOpen": "Open BloumeChat",
@@ -59,5 +65,18 @@
         "trayDeafen": "Demp het geluid",
         "trayUndeafen": "Dempen opheffen",
         "trayInstallUpdate": "Opnieuw starten om bij te werken ({{version}})"
+    },
+    "splash": {
+        "title": "BloumeChat",
+        "starting": "Start…",
+        "downloadingTitle": "Update van BloumeChat",
+        "downloadingDetail": "Bezig met downloaden… {{percent}} %",
+        "versions": "{{from}} → {{to}}",
+        "installingTitle": "De update installeren",
+        "installingHint": "BloumeChat wordt automatisch opnieuw opgestart.",
+        "errorTitle": "Update niet mogelijk",
+        "errorHint": "Controleer je verbinding. Je kunt doorgaan met de huidige versie.",
+        "continue": "Doorgaan",
+        "retry": "Opnieuw proberen"
     }
 }
