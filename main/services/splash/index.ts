@@ -12,18 +12,25 @@ export interface SplashDeps {
 }
 
 let win: BrowserWindow | null = null;
-let state: SplashState = { phase: "starting", currentVersion: app.getVersion() };
+let state: SplashState = {
+  phase: "starting",
+  currentVersion: app.getVersion(),
+};
 let pendingContinue: (() => void) | null = null;
 let ipcRegistered = false;
 
-function fromSplash(event: Electron.IpcMainEvent | Electron.IpcMainInvokeEvent): boolean {
+function fromSplash(
+  event: Electron.IpcMainEvent | Electron.IpcMainInvokeEvent,
+): boolean {
   return !!win && !win.isDestroyed() && event.sender === win.webContents;
 }
 
 function registerIpc(): void {
   if (ipcRegistered) return;
   ipcRegistered = true;
-  ipcMain.handle("get-splash-state", (event) => (fromSplash(event) ? state : null));
+  ipcMain.handle("get-splash-state", (event) =>
+    fromSplash(event) ? state : null,
+  );
   ipcMain.on("splash-action", (event, action: unknown) => {
     if (!fromSplash(event)) return;
     const a = action as SplashAction;
