@@ -146,12 +146,17 @@ async function start() {
   // Launch window (logo + status), shown until the main window is ready. Skipped for the silent
   // start at login (--hidden): nothing should pop up there.
   if (!startHidden) {
-    const cachedTheme = settingsStore.get("accountTheme", null) as { isDark?: unknown } | null;
+    const cachedTheme = settingsStore.get("accountTheme", null) as {
+      isDark?: unknown;
+    } | null;
     showSplash({
       getPort,
       isPackaged: app.isPackaged,
       iconPath: getAppIconPath(),
-      isDark: typeof cachedTheme?.isDark === "boolean" ? cachedTheme.isDark : undefined,
+      isDark:
+        typeof cachedTheme?.isDark === "boolean"
+          ? cachedTheme.isDark
+          : undefined,
     });
   }
 
