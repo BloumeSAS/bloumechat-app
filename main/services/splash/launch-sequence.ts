@@ -83,7 +83,8 @@ export function runLaunchSequence(api: LaunchSequenceApi): Promise<void> {
       .check()
       .then((state) => {
         const s = state as UpdateState | undefined;
-        if (s && (s.status === "not-available" || s.status === "unsupported")) finish();
+        if (s && (s.status === "not-available" || s.status === "unsupported"))
+          finish();
       })
       .catch(() => finish());
   });
