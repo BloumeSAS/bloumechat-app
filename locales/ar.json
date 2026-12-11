@@ -45,7 +45,13 @@
         "title": "فتح رابط خارجي؟",
         "message": "سيتم فتح هذا الرابط في متصفحك (المتصفح الافتراضي، أو نافذة مفتوحة بالفعل).",
         "openButton": "يفتح",
-        "cancelButton": "يلغي"
+        "cancelButton": "يلغي",
+        "scanning": "جاري تحليل الرابط…",
+        "verdictSafe": "لم يتم الكشف عن أي تهديدات معروفة.",
+        "verdictSuspicious": "تحذير: قد يكون هذا الموقع موقعًا للتصيد الاحتيالي أو يحتوي على برامج ضارة.",
+        "verdictMalicious": "تحذير: تم الإبلاغ عن هذا الموقع باعتباره موقعًا ضارًّا.",
+        "trustButton": "الانفتاح والثقة",
+        "openAnywayButton": "افتح على أي حال"
     },
     "tray": {
         "trayOpen": "فتح BloumeChat",
@@ -59,5 +65,18 @@
         "trayDeafen": "كتم الصوت",
         "trayUndeafen": "إلغاء كتم الصوت",
         "trayInstallUpdate": "إعادة التشغيل للتحديث ({{version}})"
+    },
+    "splash": {
+        "title": "BloumeChat",
+        "starting": "البدء…",
+        "downloadingTitle": "تحديث BloumeChat",
+        "downloadingDetail": "جاري التنزيل… {{percent}} %",
+        "versions": "{{from}} → {{to}}",
+        "installingTitle": "تثبيت التحديث",
+        "installingHint": "سيتم إعادة تشغيل BloumeChat تلقائيًا.",
+        "errorTitle": "يتعذر التحديث",
+        "errorHint": "تحقق من اتصالك بالإنترنت. يمكنك الاستمرار باستخدام الإصدار الحالي.",
+        "continue": "متابعة",
+        "retry": "حاول مرة أخرى"
     }
 }
