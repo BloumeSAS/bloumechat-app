@@ -15,6 +15,7 @@ import { handleThumbarVoiceActive, handleSetMuteState } from "./thumbar";
 import { setTrayVoiceActive, setTrayMuteState } from "./tray";
 import { setVoicePowerMode } from "./voice-power";
 import { confirmAndOpenExternal } from "./external-link";
+import { scanExternalUrl } from "./link-scan";
 import { SUPPORTED_LOCALE_CODES } from "./locales";
 
 /** A notification icon is a small avatar; anything bigger is refused rather than decoded. */
@@ -197,7 +198,11 @@ export function registerIpcHandlers(
   });
 
   // --- Screen Sources (for picker UI) ---
-  ipcMain.handle("get-screen-sources", () => getScreenSourcesForPicker());
+  ipcMain.handle("get-screen-sources", (event) =>
+    getScreenSourcesForPicker((batch) => {
+      if (!event.sender.isDestroyed()) event.sender.send("screen-thumbnails", batch);
+    }),
+  );
 
   // --- Rich Presence (RPC) ---
   ipcMain.handle("get-rpc-enabled", () =>
@@ -281,6 +286,12 @@ export function registerIpcHandlers(
     );
   });
 
+  // Reputation scan shown in the external-link dialog (VirusTotal + AI, via the site's API).
+  ipcMain.handle("scan-external-link", (_event, url: unknown) => {
+    if (typeof url !== "string" || !/^https?:\/\//i.test(url) || url.length > 2048) return null;
+    return scanExternalUrl(url);
+  });
+
   // --- Account language sync (webapp -> desktop shell) ---
   // Lets secondary windows (screen picker, updater) and main-process UI (tray,
   // jump list, external-link dialog) resolve the account's language even
@@ -305,6 +316,23 @@ export function registerIpcHandlers(
   ipcMain.handle("get-account-accent-color", () =>
     settingsStore.get("accountAccentColor", null),
   );
+  // --- Account theme sync (webapp -> desktop shell) — validated again in the renderer on read ---
+  const THEME_TRIPLET_RE = /^\d{1,3}(\.\d+)?\s+\d{1,3}(\.\d+)?%\s+\d{1,3}(\.\d+)?%$/;
+  ipcMain.handle("get-account-theme", () => settingsStore.get("accountTheme", null));
+  ipcMain.on("set-account-theme", (_event, theme: unknown) => {
+    if (!theme || typeof theme !== "object") return;
+    const { isDark, vars } = theme as { isDark?: unknown; vars?: unknown };
+    if (typeof isDark !== "boolean" || !vars || typeof vars !== "object") return;
+    const clean: Record<string, string> = {};
+    for (const [key, value] of Object.entries(vars as Record<string, unknown>)) {
+      if (/^--[a-z-]{2,32}$/.test(key) && typeof value === "string" && THEME_TRIPLET_RE.test(value.trim())) {
+        clean[key] = value.trim();
+      }
+    }
+    if (Object.keys(clean).length === 0) return;
+    settingsStore.set("accountTheme", { isDark, vars: clean });
+  });
+
   ipcMain.on("set-account-accent-color", (_event, color: unknown) => {
     if (typeof color !== "string" || !HEX_COLOR_RE.test(color)) return;
     settingsStore.set("accountAccentColor", color);
