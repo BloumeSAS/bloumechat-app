@@ -45,7 +45,13 @@
         "title": "Deschideți un link extern?",
         "message": "Acest link se va deschide în browserul dvs. (cel implicit sau o fereastră deja deschisă).",
         "openButton": "Deschide",
-        "cancelButton": "Anula"
+        "cancelButton": "Anula",
+        "scanning": "Se efectuează analiza legăturii…",
+        "verdictSafe": "Nu s-a detectat nicio amenințare cunoscută.",
+        "verdictSuspicious": "Atenție: acest site ar putea fi o încercare de phishing sau ar putea conține malware.",
+        "verdictMalicious": "Atenție: acest site este semnalat ca fiind dăunător.",
+        "trustButton": "A te deschide și a avea încredere",
+        "openAnywayButton": "Deschide oricum"
     },
     "tray": {
         "trayOpen": "Deschide BloumeChat",
@@ -59,5 +65,18 @@
         "trayDeafen": "Dezactivați sunetul",
         "trayUndeafen": "Activați sunetul",
         "trayInstallUpdate": "Repornește pentru actualizare ({{version}})"
+    },
+    "splash": {
+        "title": "BloumeChat",
+        "starting": "Starting…",
+        "downloadingTitle": "Updating BloumeChat",
+        "downloadingDetail": "Downloading… {{percent}}%",
+        "versions": "{{from}} → {{to}}",
+        "installingTitle": "Installing the update",
+        "installingHint": "BloumeChat will restart automatically.",
+        "errorTitle": "Couldn't update",
+        "errorHint": "Check your connection. You can keep using the current version.",
+        "continue": "Continue",
+        "retry": "Try again"
     }
 }
