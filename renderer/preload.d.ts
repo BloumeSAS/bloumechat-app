@@ -116,7 +116,9 @@ interface WindowIpc {
   setRpcEnabledCategories(v: string[]): void;
   openExternal(url: string): void;
   confirmExternalLink(trust?: boolean): void;
-  scanExternalLink(url: string): Promise<{ verdict: string; reasons: string[]; host: string } | null>;
+  scanExternalLink(
+    url: string,
+  ): Promise<{ verdict: string; reasons: string[]; host: string } | null>;
   cancelExternalLink(): void;
   getAccountLanguage(): Promise<string | null>;
   setAccountLanguage(lang: string): void;
