@@ -45,7 +45,13 @@
         "title": "Öppna en extern länk?",
         "message": "Den här länken öppnas i din webbläsare (standarden, eller ett fönster som redan är öppet).",
         "openButton": "Öppna",
-        "cancelButton": "Avboka"
+        "cancelButton": "Avboka",
+        "scanning": "Analyserar länken just nu…",
+        "verdictSafe": "Inga kända hot har upptäckts.",
+        "verdictSuspicious": "Varning: den här webbplatsen kan vara en phishing-sida eller innehålla skadlig programvara.",
+        "verdictMalicious": "Varning: Den här webbplatsen har rapporterats som skadlig.",
+        "trustButton": "Öppna upp och visa förtroende",
+        "openAnywayButton": "Öppna ändå"
     },
     "tray": {
         "trayOpen": "Öppna BloumeChat",
@@ -59,5 +65,18 @@
         "trayDeafen": "Stäng av ljudet",
         "trayUndeafen": "Slå på ljudet",
         "trayInstallUpdate": "Starta om för att uppdatera ({{version}})"
+    },
+    "splash": {
+        "title": "BloumeChat",
+        "starting": "Starting…",
+        "downloadingTitle": "Updating BloumeChat",
+        "downloadingDetail": "Downloading… {{percent}}%",
+        "versions": "{{from}} → {{to}}",
+        "installingTitle": "Installing the update",
+        "installingHint": "BloumeChat will restart automatically.",
+        "errorTitle": "Couldn't update",
+        "errorHint": "Check your connection. You can keep using the current version.",
+        "continue": "Continue",
+        "retry": "Try again"
     }
 }
