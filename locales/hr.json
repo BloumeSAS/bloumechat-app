@@ -45,7 +45,13 @@
         "title": "Otvoriti vanjsku poveznicu?",
         "message": "Ova poveznica će se otvoriti u vašem pregledniku (zadanom ili već otvorenom prozoru).",
         "openButton": "Otvoriti",
-        "cancelButton": "Otkazati"
+        "cancelButton": "Otkazati",
+        "scanning": "Scanning the link…",
+        "verdictSafe": "No known threat detected.",
+        "verdictSuspicious": "Warning: this site may be phishing or malware.",
+        "verdictMalicious": "Danger: this site is flagged as malicious.",
+        "trustButton": "Open and trust this site",
+        "openAnywayButton": "Open anyway"
     },
     "tray": {
         "trayOpen": "Otvori BloumeChat",
@@ -59,5 +65,18 @@
         "trayDeafen": "Isključite zvuk",
         "trayUndeafen": "Uključi zvuk",
         "trayInstallUpdate": "Ponovno pokreni i ažuriraj ({{version}})"
+    },
+    "splash": {
+        "title": "BloumeChat",
+        "starting": "Starting…",
+        "downloadingTitle": "Updating BloumeChat",
+        "downloadingDetail": "Downloading… {{percent}}%",
+        "versions": "{{from}} → {{to}}",
+        "installingTitle": "Installing the update",
+        "installingHint": "BloumeChat will restart automatically.",
+        "errorTitle": "Couldn't update",
+        "errorHint": "Check your connection. You can keep using the current version.",
+        "continue": "Continue",
+        "retry": "Try again"
     }
 }
