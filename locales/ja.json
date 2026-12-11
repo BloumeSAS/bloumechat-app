@@ -45,7 +45,13 @@
         "title": "外部リンクを開きますか?",
         "message": "このリンクはブラウザ (デフォルトのブラウザ、またはすでに開いているウィンドウ) で開きます。",
         "openButton": "開ける",
-        "cancelButton": "キャンセル"
+        "cancelButton": "キャンセル",
+        "scanning": "リンクの分析中…",
+        "verdictSafe": "既知の脅威は検出されませんでした。",
+        "verdictSuspicious": "注意：このサイトはフィッシングやマルウェアである可能性があります。",
+        "verdictMalicious": "警告：このサイトは悪意のあるサイトとして報告されています。",
+        "trustButton": "心を開き、信頼する",
+        "openAnywayButton": "それでも開く"
     },
     "tray": {
         "trayOpen": "BloumeChat を開く",
@@ -59,5 +65,18 @@
         "trayDeafen": "音を消します",
         "trayUndeafen": "ミュートを解除する",
         "trayInstallUpdate": "再起動して更新 ({{version}})"
+    },
+    "splash": {
+        "title": "BloumeChat",
+        "starting": "スタート…",
+        "downloadingTitle": "BloumeChatのアップデート",
+        "downloadingDetail": "ダウンロード中… {{percent}} %",
+        "versions": "{{from}} → {{to}}",
+        "installingTitle": "アップデートのインストール",
+        "installingHint": "BloumeChatが自動的に再起動します。",
+        "errorTitle": "更新できません",
+        "errorHint": "接続を確認してください。現在のバージョンで引き続き利用できます。",
+        "continue": "続ける",
+        "retry": "もう一度試す"
     }
 }
