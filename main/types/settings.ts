@@ -16,4 +16,6 @@ export interface AppSettings {
    * native dialogs) and secondary windows (screen picker, updater) can resolve the
    * right language before the iframe has even loaded, without re-detecting from the OS. */
   accountLanguage: string | null;
+  /** Hosts the user chose to "open and always trust" from the external-link dialog. */
+  trustedLinkHosts?: string[];
 }
