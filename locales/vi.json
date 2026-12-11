@@ -45,7 +45,13 @@
         "title": "Mở một liên kết bên ngoài?",
         "message": "Liên kết này sẽ mở trong trình duyệt của bạn (liên kết mặc định hoặc một cửa sổ đã mở).",
         "openButton": "Mở",
-        "cancelButton": "Hủy bỏ"
+        "cancelButton": "Hủy bỏ",
+        "scanning": "Scanning the link…",
+        "verdictSafe": "No known threat detected.",
+        "verdictSuspicious": "Warning: this site may be phishing or malware.",
+        "verdictMalicious": "Danger: this site is flagged as malicious.",
+        "trustButton": "Open and trust this site",
+        "openAnywayButton": "Open anyway"
     },
     "tray": {
         "trayOpen": "Mở BloumeChat",
@@ -59,5 +65,18 @@
         "trayDeafen": "Tắt âm thanh",
         "trayUndeafen": "Bật tiếng",
         "trayInstallUpdate": "Khởi động lại để cập nhật ({{version}})"
+    },
+    "splash": {
+        "title": "BloumeChat",
+        "starting": "Starting…",
+        "downloadingTitle": "Updating BloumeChat",
+        "downloadingDetail": "Downloading… {{percent}}%",
+        "versions": "{{from}} → {{to}}",
+        "installingTitle": "Installing the update",
+        "installingHint": "BloumeChat will restart automatically.",
+        "errorTitle": "Couldn't update",
+        "errorHint": "Check your connection. You can keep using the current version.",
+        "continue": "Continue",
+        "retry": "Try again"
     }
 }
