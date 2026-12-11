@@ -8,6 +8,7 @@ import React, {
 import Head from "next/head";
 import { detectLang, getDict, resolveLang } from "../lib/i18n";
 import { applyAccentColor } from "../lib/color";
+import { applyDesktopTheme, sanitizeDesktopTheme } from "../lib/desktop-theme";
 import { UpdateBar, UPDATE_BAR_HEIGHT } from "../components/UpdateBar";
 import { OfflineOverlay } from "../components/OfflineOverlay";
 import { TitleBar } from "../components/TitleBar";
@@ -97,6 +98,14 @@ export default function HomePage() {
         /* keep OS-detected lang */
       });
 
+    // Seed the last known theme (custom presets included) so the title bar is right from the first frame.
+    window.ipc
+      .getAccountTheme?.()
+      .then((theme: unknown) => applyDesktopTheme(sanitizeDesktopTheme(theme)))
+      .catch(() => {
+        /* keep the default palette */
+      });
+
     // Same seeding for the accent color, so the title bar tints correctly
     // before the iframe has loaded on this and future launches.
     window.ipc
@@ -122,6 +131,13 @@ export default function HomePage() {
           document.documentElement.classList.add("dark");
         } else {
           document.documentElement.classList.remove("dark");
+        }
+      } else if (event.data?.type === "THEME_VARS") {
+        // Full palette of the active theme (custom presets included), sent by the webapp.
+        const theme = sanitizeDesktopTheme(event.data.theme);
+        if (theme) {
+          applyDesktopTheme(theme);
+          window.ipc.setAccountTheme?.(theme);
         }
       } else if (event.data?.type === "LANGUAGE_CHANGED") {
         // The account's language (or the webapp's own browser-detected default
