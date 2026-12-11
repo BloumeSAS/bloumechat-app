@@ -45,7 +45,13 @@
         "title": "Открыть внешнюю ссылку?",
         "message": "Эта ссылка откроется в вашем браузере (по умолчанию или в уже открытом окне).",
         "openButton": "Открыть",
-        "cancelButton": "Отмена"
+        "cancelButton": "Отмена",
+        "scanning": "Проводится анализ ссылки…",
+        "verdictSafe": "Известных угроз не обнаружено.",
+        "verdictSuspicious": "Внимание: этот сайт может быть фишинговым или содержать вредоносное ПО.",
+        "verdictMalicious": "Опасность: этот сайт отмечен как вредоносный.",
+        "trustButton": "Открыться и довериться",
+        "openAnywayButton": "Открыть всё равно"
     },
     "tray": {
         "trayOpen": "Открыть BloumeChat",
@@ -59,5 +65,18 @@
         "trayDeafen": "Отключить звук",
         "trayUndeafen": "Включить звук",
         "trayInstallUpdate": "Перезапустить для обновления ({{version}})"
+    },
+    "splash": {
+        "title": "BloumeChat",
+        "starting": "Starting…",
+        "downloadingTitle": "Updating BloumeChat",
+        "downloadingDetail": "Downloading… {{percent}}%",
+        "versions": "{{from}} → {{to}}",
+        "installingTitle": "Installing the update",
+        "installingHint": "BloumeChat will restart automatically.",
+        "errorTitle": "Couldn't update",
+        "errorHint": "Check your connection. You can keep using the current version.",
+        "continue": "Continue",
+        "retry": "Try again"
     }
 }
