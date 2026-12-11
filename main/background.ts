@@ -19,10 +19,21 @@ import {
   initUpdater,
   initBadge,
   registerIpcHandlers,
+  checkForUpdatesNow,
+  installUpdateNow,
+  onUpdateStateChange,
+  setLaunchUpdateMode,
   startRpcPolling,
   stopRpcPolling,
 } from "./services";
 import { setAppQuitting } from "./services/app-state";
+import {
+  showSplash,
+  closeSplash,
+  setSplashState,
+  waitForSplashContinue,
+  runLaunchSequence,
+} from "./services/splash";
 import { loadAppConfig, getSiteOrigin } from "./services/config";
 import {
   startCrashReporter,
@@ -37,6 +48,7 @@ import {
 import { installZoomShortcuts } from "./services/zoom";
 import { installWindowLifecycle } from "./services/window-lifecycle";
 import { attachSiteHealth } from "./services/site-health";
+import { setLinkScanOrigin } from "./services/link-scan";
 import {
   registerProtocolClient,
   applyJumpList,
@@ -113,6 +125,7 @@ async function start() {
   registerProtocolClient();
 
   const siteOrigin = getSiteOrigin(appConfig);
+  setLinkScanOrigin(siteOrigin);
   const trayIconPath = resourcePath(
     process.platform === "win32" ? "icon.ico" : "icon.png",
   );
@@ -127,6 +140,19 @@ async function start() {
     } catch (e) {
       console.error("[Server] Failed to start:", e);
     }
+  }
+
+  const startHidden = process.argv.includes("--hidden");
+  // Launch window (logo + status), shown until the main window is ready. Skipped for the silent
+  // start at login (--hidden): nothing should pop up there.
+  if (!startHidden) {
+    const cachedTheme = settingsStore.get("accountTheme", null) as { isDark?: unknown } | null;
+    showSplash({
+      getPort,
+      isPackaged: app.isPackaged,
+      iconPath: getAppIconPath(),
+      isDark: typeof cachedTheme?.isDark === "boolean" ? cachedTheme.isDark : undefined,
+    });
   }
 
   const navigationContext: NavigationContext = {
@@ -150,7 +176,6 @@ async function start() {
     console.warn("[Startup] Preconnect failed:", e);
   }
 
-  const startHidden = process.argv.includes("--hidden");
   mainWindow = createWindow("main", {
     width: 1200,
     height: 800,
@@ -167,15 +192,24 @@ async function start() {
   });
   const win = mainWindow;
 
+  // The window opens once it has painted AND the launch update check is done (an update in
+  // progress keeps the splash up and restarts the app, so the window never shows in that case).
   let revealed = false;
+  let painted = false;
+  let launchGateOpen = startHidden; // hidden starts have no splash and no gate
   const reveal = () => {
-    if (revealed || win.isDestroyed()) return;
+    if (revealed || win.isDestroyed() || !painted || !launchGateOpen) return;
     revealed = true;
     if (settingsStore.get("wasMaximized", false)) win.maximize();
     if (!startHidden) win.show();
+    closeSplash();
   };
-  win.once("ready-to-show", reveal);
-  setTimeout(reveal, 4000); // safety net: never leave the user without a window
+  const markPainted = () => {
+    painted = true;
+    reveal();
+  };
+  win.once("ready-to-show", markPainted);
+  setTimeout(markPainted, 4000); // safety net: never leave the user without a window
 
   // Suppress native context menu so React onContextMenu handlers fire unobstructed
   win.webContents.on("context-menu", (e) => e.preventDefault());
@@ -212,6 +246,21 @@ async function start() {
     isVoiceActive: isVoiceCallActive,
     setQuitting: setAppQuitting,
   });
+
+  if (!startHidden) {
+    setLaunchUpdateMode(true);
+    void runLaunchSequence({
+      check: () => checkForUpdatesNow(false),
+      onState: onUpdateStateChange,
+      install: installUpdateNow,
+      setSplash: setSplashState,
+      waitForContinue: waitForSplashContinue,
+    }).finally(() => {
+      setLaunchUpdateMode(false);
+      launchGateOpen = true;
+      reveal();
+    });
+  }
 
   // Rich Presence — started a few seconds after launch (it spawns a PowerShell process) and
   // only when the user has it enabled.
