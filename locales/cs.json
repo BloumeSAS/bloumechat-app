@@ -45,7 +45,13 @@
         "title": "Otevřít externí odkaz?",
         "message": "Tento odkaz se otevře ve vašem prohlížeči (výchozím nebo již otevřeném okně).",
         "openButton": "OTEVŘENO",
-        "cancelButton": "Zrušit"
+        "cancelButton": "Zrušit",
+        "scanning": "Probíhá analýza odkazu…",
+        "verdictSafe": "Nebyly zjištěny žádné známé hrozby.",
+        "verdictSuspicious": "Upozornění: tato stránka může být phishingová nebo obsahovat malware.",
+        "verdictMalicious": "Varování: tato stránka je označena jako škodlivá.",
+        "trustButton": "Otevřít se a důvěřovat",
+        "openAnywayButton": "Otevřít i tak"
     },
     "tray": {
         "trayOpen": "Otevřít BloumeChat",
@@ -59,5 +65,18 @@
         "trayDeafen": "Ztlumit zvuk",
         "trayUndeafen": "Zapnout zvuk",
         "trayInstallUpdate": "Restartovat a aktualizovat ({{version}})"
+    },
+    "splash": {
+        "title": "BloumeChat",
+        "starting": "Start…",
+        "downloadingTitle": "Aktualizace aplikace BloumeChat",
+        "downloadingDetail": "Stahování… {{percent}} %",
+        "versions": "{{from}} → {{to}}",
+        "installingTitle": "Instalace aktualizace",
+        "installingHint": "BloumeChat se automaticky restartuje.",
+        "errorTitle": "Aktualizace není možná",
+        "errorHint": "Zkontroluj své připojení. Můžeš pokračovat s aktuální verzí.",
+        "continue": "Pokračovat",
+        "retry": "Zkusit to znovu"
     }
 }
