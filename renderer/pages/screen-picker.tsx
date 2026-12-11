@@ -7,6 +7,7 @@ import {
   type SupportedLang,
 } from "../lib/i18n";
 import { applyAccentColor } from "../lib/color";
+import { applyDesktopTheme, sanitizeDesktopTheme } from "../lib/desktop-theme";
 
 interface Source {
   id: string;
@@ -39,6 +40,15 @@ export default function ScreenPickerPage() {
         });
     }
 
+    // Stored theme first (custom presets included); the accent color is layered on top of it.
+
+    window.ipc?.getAccountTheme?.()
+
+      .then((theme: unknown) => applyDesktopTheme(sanitizeDesktopTheme(theme)))
+
+      .catch(() => { /* keep default palette */ });
+
+
     if (window.ipc?.getAccountAccentColor) {
       window.ipc
         .getAccountAccentColor()
@@ -47,6 +57,14 @@ export default function ScreenPickerPage() {
           /* keep default Argon-blue palette */
         });
     }
+
+    // Thumbnails stream in after the instant list: merge them into the matching tiles.
+    const offThumbs = window.ipc?.onScreenThumbnails?.((batch) => {
+      const byId = new Map(batch.map((b) => [b.id, b.thumbnail]));
+      setSources((prev) =>
+        prev.map((s) => (byId.has(s.id) ? { ...s, thumbnail: byId.get(s.id) || s.thumbnail } : s)),
+      );
+    });
 
     // Request sources from main process
     if (window.ipc?.getScreenSources) {
@@ -64,6 +82,7 @@ export default function ScreenPickerPage() {
         setLoading(false);
       });
     }
+    return () => offThumbs?.();
   }, []);
 
   const handleShare = () => {
@@ -80,7 +99,7 @@ export default function ScreenPickerPage() {
   );
 
   return (
-    <div className="flex flex-col h-screen bg-[#111C44] text-white font-sans overflow-hidden select-none">
+    <div className="flex flex-col h-screen bg-background text-foreground font-sans overflow-hidden select-none">
       <Head>
         <title>{d.title}</title>
       </Head>
@@ -97,7 +116,7 @@ export default function ScreenPickerPage() {
       </div>
 
       {/* Tabs */}
-      <div className="flex gap-1 px-3 pb-2 shrink-0 border-b border-white/5">
+      <div className="flex gap-1 px-3 pb-2 shrink-0 border-b border-foreground/10">
         {(["screens", "windows"] as const).map((t) => (
           <button
             key={t}
@@ -105,7 +124,7 @@ export default function ScreenPickerPage() {
             className={`px-4 py-1.5 rounded-full text-xs font-bold transition-all ${
               tab === t
                 ? "bg-primary/20 text-primary border border-primary/30"
-                : "text-white/40 hover:text-white/70"
+                : "text-foreground/40 hover:text-foreground/70"
             }`}
           >
             {t === "screens" ? d.screens : d.windows}
@@ -116,11 +135,11 @@ export default function ScreenPickerPage() {
       {/* Sources grid */}
       <div className="flex-1 overflow-y-auto p-3">
         {loading ? (
-          <div className="flex items-center justify-center h-full text-white/30 text-sm">
+          <div className="flex items-center justify-center h-full text-foreground/30 text-sm">
             {d.loading}
           </div>
         ) : filtered.length === 0 ? (
-          <div className="flex items-center justify-center h-full text-white/30 text-sm">
+          <div className="flex items-center justify-center h-full text-foreground/30 text-sm">
             {d.noSources}
           </div>
         ) : (
@@ -130,10 +149,10 @@ export default function ScreenPickerPage() {
                 key={source.id}
                 onClick={() => setSelected(source.id)}
                 onDoubleClick={handleShare}
-                className={`group relative rounded-xl overflow-hidden border-2 transition-all bg-black/30 text-left ${
+                className={`group relative rounded-xl overflow-hidden border-2 transition-all bg-foreground/10 text-left ${
                   selected === source.id
                     ? "border-primary shadow-lg shadow-primary/20 scale-[1.02]"
-                    : "border-white/5 hover:border-white/20"
+                    : "border-foreground/10 hover:border-foreground/25"
                 }`}
               >
                 {/* Thumbnail */}
@@ -167,7 +186,7 @@ export default function ScreenPickerPage() {
                   {selected === source.id && (
                     <div className="w-2 h-2 rounded-full bg-primary shrink-0 animate-pulse" />
                   )}
-                  <span className="text-xs font-medium truncate text-white/80 group-hover:text-white transition-colors">
+                  <span className="text-xs font-medium truncate text-foreground/80 group-hover:text-foreground transition-colors">
                     {source.name}
                   </span>
                 </div>
@@ -179,12 +198,12 @@ export default function ScreenPickerPage() {
 
       {/* Footer actions */}
       <div
-        className="shrink-0 flex items-center justify-end gap-2 px-3 py-3 border-t border-white/5"
+        className="shrink-0 flex items-center justify-end gap-2 px-3 py-3 border-t border-foreground/10"
         style={{ WebkitAppRegion: "no-drag" } as React.CSSProperties}
       >
         <button
           onClick={handleCancel}
-          className="px-5 py-2 rounded-full text-sm font-bold text-white/50 hover:text-white hover:bg-white/5 transition-all"
+          className="px-5 py-2 rounded-full text-sm font-bold text-foreground/50 hover:text-foreground hover:bg-foreground/5 transition-all"
         >
           {d.cancel}
         </button>
