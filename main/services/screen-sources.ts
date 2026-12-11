@@ -9,49 +9,90 @@ export interface PickerSource {
 }
 
 /**
- * Capturing every window thumbnail is the slow part of starting a screen share (hundreds of ms to
- * several seconds with many windows). Two things made it feel much slower than it had to be:
- *  - the capture only started AFTER the picker window had loaded and asked for it, and was
- *    repeated in full after the user clicked "share" just to find the chosen source again;
- *  - thumbnails were PNG-encoded and every window icon was fetched although the UI never shows them.
- * So: start capturing the moment the share is requested (in parallel with the picker window
- * loading), encode as JPEG, skip icons, and keep the captured sources to resolve the choice.
+ * Capturing window thumbnails is the slow part of starting a screen share (up to ~10 s with many
+ * windows) — it must never block the picker. So it is split in two:
+ *  1. the LIST (ids + names, no thumbnails) is near-instant and is what the picker waits for;
+ *  2. thumbnails are captured in the background — screens first (fast), windows after — and pushed to
+ *     the picker as they become ready (`screen-thumbnails` event), tile by tile filling in.
+ * Everything starts the moment the share is requested, in parallel with the picker window loading,
+ * and the captured sources are kept to resolve the user's choice.
  */
-let cache = new Map<string, Electron.DesktopCapturerSource>();
-let inflight: Promise<PickerSource[]> | null = null;
+export interface PickerThumbnail {
+  id: string;
+  thumbnail: string;
+}
 
-async function captureAll(): Promise<PickerSource[]> {
+let cache = new Map<string, Electron.DesktopCapturerSource>();
+let listInflight: Promise<PickerSource[]> | null = null;
+let thumbInflight: Promise<PickerThumbnail[]>[] | null = null;
+
+async function captureList(): Promise<PickerSource[]> {
   try {
     const sources = await desktopCapturer.getSources({
       types: ["window", "screen"],
-      thumbnailSize: { width: 320, height: 180 },
+      thumbnailSize: { width: 0, height: 0 },
       fetchWindowIcons: false,
     });
     cache = new Map(sources.map((s) => [s.id, s]));
-    console.log(`[ScreenShare] Captured ${sources.length} sources.`);
+    console.log(`[ScreenShare] Listed ${sources.length} sources.`);
+    return sources.map((s) => ({ id: s.id, name: s.name, thumbnail: "" }));
+  } catch (err) {
+    console.error("[ScreenShare] Failed to list sources:", err);
+    return [];
+  }
+}
+
+async function captureThumbnails(
+  type: "screen" | "window",
+  size: { width: number; height: number },
+): Promise<PickerThumbnail[]> {
+  try {
+    const sources = await desktopCapturer.getSources({
+      types: [type],
+      thumbnailSize: size,
+      fetchWindowIcons: false,
+    });
     return sources.map((s) => ({
       id: s.id,
-      name: s.name,
       thumbnail: s.thumbnail.isEmpty()
         ? ""
         : `data:image/jpeg;base64,${s.thumbnail.toJPEG(70).toString("base64")}`,
     }));
   } catch (err) {
-    console.error("[ScreenShare] Failed to get sources:", err);
+    console.error(`[ScreenShare] Failed to capture ${type} thumbnails:`, err);
     return [];
   }
 }
 
-/** Starts capturing in the background; the picker's request then awaits this same promise. */
+/** Starts the list and the thumbnails in the background; the picker's request then reuses them. */
 export function prefetchScreenSources(): void {
-  if (!inflight) inflight = captureAll();
+  if (!listInflight) listInflight = captureList();
+  if (!thumbInflight) {
+    thumbInflight = [
+      captureThumbnails("screen", { width: 320, height: 180 }),
+      captureThumbnails("window", { width: 256, height: 144 }),
+    ];
+  }
 }
 
-/** Sources for the picker UI — reuses the prefetch when there is one. */
-export async function getScreenSourcesForPicker(): Promise<PickerSource[]> {
-  const pending = inflight ?? captureAll();
-  inflight = null;
-  return pending;
+/**
+ * Sources for the picker UI: resolves with the instant list, then calls `onThumbnails` for each batch
+ * of thumbnails (screens, then windows) as soon as it is captured.
+ */
+export async function getScreenSourcesForPicker(
+  onThumbnails: (batch: PickerThumbnail[]) => void,
+): Promise<PickerSource[]> {
+  prefetchScreenSources();
+  const list = await (listInflight as Promise<PickerSource[]>);
+  const jobs = thumbInflight ?? [];
+  listInflight = null;
+  thumbInflight = null;
+  for (const job of jobs) {
+    void job.then((batch) => {
+      if (batch.length > 0) onThumbnails(batch);
+    });
+  }
+  return list;
 }
 
 /** The source the user picked: from the captured list when possible, else a cheap (no thumbnail) lookup. */
