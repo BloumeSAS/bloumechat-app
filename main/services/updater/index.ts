@@ -34,6 +34,12 @@ export interface UpdaterDeps {
 }
 
 let deps: UpdaterDeps | null = null;
+/** While the launch splash handles an update itself, the "ready to install" toast would be noise. */
+let launchUpdateMode = false;
+
+export function setLaunchUpdateMode(value: boolean): void {
+  launchUpdateMode = value;
+}
 
 /** Restarts into the downloaded update. No-op when nothing is ready. */
 export function installUpdateNow(): void {
@@ -82,6 +88,7 @@ export function initUpdater(d: UpdaterDeps): void {
   } else {
     configureEngine({
       onDownloaded: (version) =>
+        !launchUpdateMode &&
         notifyUpdateReady(
           version,
           d.settingsStore,
