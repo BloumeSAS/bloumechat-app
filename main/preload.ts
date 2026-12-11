@@ -86,6 +86,26 @@ const handler = {
   getScreenSources: (): Promise<
     { id: string; name: string; thumbnail: string }[]
   > => ipcRenderer.invoke("get-screen-sources"),
+  /** Thumbnails arrive progressively after the instant source list; returns an unsubscribe function. */
+  onScreenThumbnails: (
+    cb: (batch: { id: string; thumbnail: string }[]) => void,
+  ) => {
+    const handler = (
+      _e: unknown,
+      batch: { id: string; thumbnail: string }[],
+    ) => cb(batch);
+    ipcRenderer.on("screen-thumbnails", handler);
+    return () => ipcRenderer.removeListener("screen-thumbnails", handler);
+  },
+  // --- Launch splash ---
+  getSplashState: (): Promise<unknown> => ipcRenderer.invoke("get-splash-state"),
+  onSplashState: (cb: (state: unknown) => void) => {
+    const handler = (_e: unknown, s: unknown) => cb(s);
+    ipcRenderer.on("splash-state", handler);
+    return () => ipcRenderer.removeListener("splash-state", handler);
+  },
+  splashAction: (action: "continue" | "retry") =>
+    ipcRenderer.send("splash-action", action),
   selectScreenSource: (sourceId: string) =>
     ipcRenderer.send("select-screen-source", sourceId),
   cancelScreenSource: () => ipcRenderer.send("cancel-screen-source"),
@@ -148,7 +168,9 @@ const handler = {
   openExternal: (url: string) => ipcRenderer.send("open-external", url),
 
   // --- External link confirm window (renderer/pages/external-link-confirm.tsx) ---
-  confirmExternalLink: () => ipcRenderer.send("confirm-external-link"),
+  confirmExternalLink: (trust?: boolean) =>
+    ipcRenderer.send("confirm-external-link", { trust: trust === true }),
+  scanExternalLink: (url: string) => ipcRenderer.invoke("scan-external-link", url),
   cancelExternalLink: () => ipcRenderer.send("cancel-external-link"),
 
   // --- Account language sync (webapp -> desktop shell) ---
@@ -165,6 +187,10 @@ const handler = {
     ipcRenderer.invoke("get-account-accent-color"),
   setAccountAccentColor: (color: string) =>
     ipcRenderer.send("set-account-accent-color", color),
+
+  // --- Account theme sync (webapp -> desktop shell), incl. custom theme presets ---
+  getAccountTheme: (): Promise<unknown> => ipcRenderer.invoke("get-account-theme"),
+  setAccountTheme: (theme: unknown) => ipcRenderer.send("set-account-theme", theme),
 };
 
 contextBridge.exposeInMainWorld("ipc", handler);
