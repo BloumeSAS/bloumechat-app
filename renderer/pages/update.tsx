@@ -192,12 +192,14 @@ export default function UpdatePage() {
 
     // Stored theme first (custom presets included); the accent color is layered on top of it.
 
-    window.ipc?.getAccountTheme?.()
+    window.ipc
+      ?.getAccountTheme?.()
 
       .then((theme: unknown) => applyDesktopTheme(sanitizeDesktopTheme(theme)))
 
-      .catch(() => { /* keep default palette */ });
-
+      .catch(() => {
+        /* keep default palette */
+      });
 
     if (typeof window !== "undefined" && window.ipc?.getAccountAccentColor) {
       window.ipc
