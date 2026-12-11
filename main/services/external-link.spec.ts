@@ -119,17 +119,35 @@ describe("confirmAndOpenExternal", () => {
   });
 
   it("opens a trusted host straight away, without any confirm window", async () => {
-    await confirmAndOpenExternal("https://app.trusted.example/x", () => null, settingsStore, getPort, false);
+    await confirmAndOpenExternal(
+      "https://app.trusted.example/x",
+      () => null,
+      settingsStore,
+      getPort,
+      false,
+    );
     expect(ipcMain.on).not.toHaveBeenCalled();
-    expect(shell.openExternal).toHaveBeenCalledWith("https://app.trusted.example/x");
+    expect(shell.openExternal).toHaveBeenCalledWith(
+      "https://app.trusted.example/x",
+    );
   });
 
   it("remembers the host when the user picks 'open and trust'", async () => {
     const store = { get: jest.fn(() => []), set: jest.fn() } as any;
-    const pending = confirmAndOpenExternal("https://unknown.example/p", () => null, store, getPort, false);
+    const pending = confirmAndOpenExternal(
+      "https://unknown.example/p",
+      () => null,
+      store,
+      getPort,
+      false,
+    );
     await fireIpcHandler("confirm-external-link", { trust: true });
     await pending;
-    expect(store.set).toHaveBeenCalledWith("trustedLinkHosts", ["unknown.example"]);
-    expect(shell.openExternal).toHaveBeenCalledWith("https://unknown.example/p");
+    expect(store.set).toHaveBeenCalledWith("trustedLinkHosts", [
+      "unknown.example",
+    ]);
+    expect(shell.openExternal).toHaveBeenCalledWith(
+      "https://unknown.example/p",
+    );
   });
 });
