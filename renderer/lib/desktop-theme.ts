@@ -39,11 +39,17 @@ const TRIPLET_RE = /^\d{1,3}(\.\d+)?\s+\d{1,3}(\.\d+)?%\s+\d{1,3}(\.\d+)?%$/;
 export function sanitizeDesktopTheme(input: unknown): DesktopTheme | null {
   if (!input || typeof input !== "object") return null;
   const raw = input as { isDark?: unknown; vars?: unknown };
-  if (typeof raw.isDark !== "boolean" || !raw.vars || typeof raw.vars !== "object") return null;
+  if (
+    typeof raw.isDark !== "boolean" ||
+    !raw.vars ||
+    typeof raw.vars !== "object"
+  )
+    return null;
   const vars: Record<string, string> = {};
   for (const key of THEME_VAR_KEYS) {
     const value = (raw.vars as Record<string, unknown>)[key];
-    if (typeof value === "string" && TRIPLET_RE.test(value.trim())) vars[key] = value.trim();
+    if (typeof value === "string" && TRIPLET_RE.test(value.trim()))
+      vars[key] = value.trim();
   }
   return Object.keys(vars).length > 0 ? { isDark: raw.isDark, vars } : null;
 }
@@ -52,5 +58,6 @@ export function applyDesktopTheme(theme: DesktopTheme | null): void {
   if (typeof document === "undefined" || !theme) return;
   const root = document.documentElement;
   root.classList.toggle("dark", theme.isDark);
-  for (const [key, value] of Object.entries(theme.vars)) root.style.setProperty(key, value);
+  for (const [key, value] of Object.entries(theme.vars))
+    root.style.setProperty(key, value);
 }
