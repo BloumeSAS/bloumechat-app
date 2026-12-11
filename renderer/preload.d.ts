@@ -89,6 +89,12 @@ interface WindowIpc {
   getScreenSources(): Promise<
     Array<{ id: string; name: string; thumbnail: string }>
   >;
+  onScreenThumbnails(
+    cb: (batch: Array<{ id: string; thumbnail: string }>) => void,
+  ): () => void;
+  getSplashState(): Promise<unknown>;
+  onSplashState(cb: (state: unknown) => void): () => void;
+  splashAction(action: "continue" | "retry"): void;
   selectScreenSource(sourceId: string): void;
   cancelScreenSource(): void;
   setVoiceActive(active: boolean): void;
@@ -109,12 +115,15 @@ interface WindowIpc {
   getRpcEnabledCategories(): Promise<string[]>;
   setRpcEnabledCategories(v: string[]): void;
   openExternal(url: string): void;
-  confirmExternalLink(): void;
+  confirmExternalLink(trust?: boolean): void;
+  scanExternalLink(url: string): Promise<{ verdict: string; reasons: string[]; host: string } | null>;
   cancelExternalLink(): void;
   getAccountLanguage(): Promise<string | null>;
   setAccountLanguage(lang: string): void;
   getAccountAccentColor(): Promise<string | null>;
   setAccountAccentColor(color: string): void;
+  getAccountTheme(): Promise<unknown>;
+  setAccountTheme(theme: unknown): void;
 }
 
 declare global {
