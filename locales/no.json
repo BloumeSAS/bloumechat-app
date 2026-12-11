@@ -45,7 +45,13 @@
         "title": "Åpne en ekstern lenke?",
         "message": "Denne koblingen åpnes i nettleseren din (standarden, eller et vindu som allerede er åpent).",
         "openButton": "Åpne",
-        "cancelButton": "Kansellere"
+        "cancelButton": "Kansellere",
+        "scanning": "Analyserer lenken nå…",
+        "verdictSafe": "Det er ikke oppdaget noen kjente trusler.",
+        "verdictSuspicious": "Advarsel: Dette nettstedet kan være et phishing-forsøk eller inneholde skadelig programvare.",
+        "verdictMalicious": "Fare: Dette nettstedet er rapportert som skadelig.",
+        "trustButton": "Åpne opp og ha tillit",
+        "openAnywayButton": "Åpne likevel"
     },
     "tray": {
         "trayOpen": "Åpne BloumeChat",
@@ -59,5 +65,18 @@
         "trayDeafen": "Demp lyden",
         "trayUndeafen": "Slå på lyden",
         "trayInstallUpdate": "Start på nytt for å oppdatere ({{version}})"
+    },
+    "splash": {
+        "title": "BloumeChat",
+        "starting": "Start…",
+        "downloadingTitle": "Oppdatering av BloumeChat",
+        "downloadingDetail": "Nedlasting… {{percent}} %",
+        "versions": "{{from}} → {{to}}",
+        "installingTitle": "Installering av oppdateringen",
+        "installingHint": "BloumeChat starter automatisk på nytt.",
+        "errorTitle": "Oppdatering umulig",
+        "errorHint": "Sjekk tilkoblingen din. Du kan fortsette med den nåværende versjonen.",
+        "continue": "Fortsett",
+        "retry": "Prøv på nytt"
     }
 }
