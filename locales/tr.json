@@ -45,7 +45,13 @@
         "title": "Harici bir bağlantı açılsın mı?",
         "message": "Bu bağlantı tarayıcınızda açılacaktır (varsayılan bağlantı veya zaten açık olan bir pencere).",
         "openButton": "Açık",
-        "cancelButton": "İptal etmek"
+        "cancelButton": "İptal etmek",
+        "scanning": "Bağlantı analizi devam ediyor…",
+        "verdictSafe": "Bilinen herhangi bir tehdit tespit edilmedi.",
+        "verdictSuspicious": "Dikkat: Bu site bir kimlik avı sitesi veya kötü amaçlı yazılım olabilir.",
+        "verdictMalicious": "Tehlike: Bu site zararlı olarak işaretlenmiştir.",
+        "trustButton": "Açılmak ve güvenmek",
+        "openAnywayButton": "Yine de aç"
     },
     "tray": {
         "trayOpen": "BloumeChat'ı aç",
@@ -59,5 +65,18 @@
         "trayDeafen": "Sesi kapat",
         "trayUndeafen": "Sesini açmak",
         "trayInstallUpdate": "Güncellemek için yeniden başlat ({{version}})"
+    },
+    "splash": {
+        "title": "BloumeChat",
+        "starting": "Starting…",
+        "downloadingTitle": "Updating BloumeChat",
+        "downloadingDetail": "Downloading… {{percent}}%",
+        "versions": "{{from}} → {{to}}",
+        "installingTitle": "Installing the update",
+        "installingHint": "BloumeChat will restart automatically.",
+        "errorTitle": "Couldn't update",
+        "errorHint": "Check your connection. You can keep using the current version.",
+        "continue": "Continue",
+        "retry": "Try again"
     }
 }
