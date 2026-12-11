@@ -45,7 +45,13 @@
         "title": "Megnyit egy külső hivatkozást?",
         "message": "Ez a hivatkozás megnyílik a böngészőjében (az alapértelmezett, vagy egy már nyitva lévő ablak).",
         "openButton": "Nyitott",
-        "cancelButton": "Mégsem"
+        "cancelButton": "Mégsem",
+        "scanning": "A link elemzése folyamatban…",
+        "verdictSafe": "Nem észleltek ismert fenyegetést.",
+        "verdictSuspicious": "Figyelem: ez az oldal adathalász-oldal vagy rosszindulatú szoftver lehet.",
+        "verdictMalicious": "Figyelem: ezt a webhelyet rosszindulatúnak jelölték.",
+        "trustButton": "Nyitottság és bizalom",
+        "openAnywayButton": "Mindenképpen nyisd meg"
     },
     "tray": {
         "trayOpen": "Megnyitás BloumeChat",
@@ -59,5 +65,18 @@
         "trayDeafen": "Elnémítja a hangot",
         "trayUndeafen": "Némítás feloldása",
         "trayInstallUpdate": "Újraindítás a frissítéshez ({{version}})"
+    },
+    "splash": {
+        "title": "BloumeChat",
+        "starting": "Indítás…",
+        "downloadingTitle": "A BloumeChat frissítése",
+        "downloadingDetail": "Letöltés… {{percent}} %",
+        "versions": "{{from}} → {{to}}",
+        "installingTitle": "A frissítés telepítése",
+        "installingHint": "A BloumeChat automatikusan újraindul.",
+        "errorTitle": "A frissítés nem lehetséges",
+        "errorHint": "Ellenőrizd az internetkapcsolatodat. A jelenlegi verzióval folytathatod.",
+        "continue": "Tovább",
+        "retry": "Újra megpróbálni"
     }
 }
