@@ -45,7 +45,13 @@
         "title": "打开外部链接？",
         "message": "此链接将在您的浏览器中打开（默认浏览器或已打开的窗口）。",
         "openButton": "打开",
-        "cancelButton": "取消"
+        "cancelButton": "取消",
+        "scanning": "正在分析链接……",
+        "verdictSafe": "未检测到已知的威胁。",
+        "verdictSuspicious": "注意：该网站可能是钓鱼网站或恶意软件。",
+        "verdictMalicious": "警告：该网站已被标记为恶意网站。",
+        "trustButton": "敞开心扉，相互信任",
+        "openAnywayButton": "还是打开吧"
     },
     "tray": {
         "trayOpen": "打开BloumeChat",
@@ -59,5 +65,18 @@
         "trayDeafen": "静音",
         "trayUndeafen": "取消静音",
         "trayInstallUpdate": "重启以更新 ({{version}})"
+    },
+    "splash": {
+        "title": "BloumeChat",
+        "starting": "Starting…",
+        "downloadingTitle": "Updating BloumeChat",
+        "downloadingDetail": "Downloading… {{percent}}%",
+        "versions": "{{from}} → {{to}}",
+        "installingTitle": "Installing the update",
+        "installingHint": "BloumeChat will restart automatically.",
+        "errorTitle": "Couldn't update",
+        "errorHint": "Check your connection. You can keep using the current version.",
+        "continue": "Continue",
+        "retry": "Try again"
     }
 }
