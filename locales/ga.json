@@ -1,0 +1,82 @@
+{
+    "home": {
+        "loading": "Á lódáil BloumeChat...",
+        "back": "Roimhe seo",
+        "forward": "An chéad cheann eile",
+        "offline_title": "Ní féidir teagmháil a dhéanamh le BloumeChat",
+        "offline_desc": "Seiceáil do nasc idirlín, le do thoil. Tá iarracht uathoibríoch ar siúl.",
+        "offline_retry": "Bain triail eile as"
+    },
+    "screen_picker": {
+        "title": "Comhroinnt scáileáin | BloumeChat",
+        "heading": "Ag roghnú cad atá le roinnt",
+        "screens": "Scáileáin",
+        "windows": "Fuinneoga",
+        "share": "Roinn",
+        "cancel": "Cealaigh",
+        "loading": "Ag lódáil foinsí...",
+        "noSources": "Níl aon fhoinsí ar fáil."
+    },
+    "update": {
+        "title": "Nuashonrú | Bloumechat",
+        "system_update": "Nuashonrú an chórais",
+        "checking": "Ag seiceáil...",
+        "available": "Nuashonrú!",
+        "uptodate": "Nuashonraithe",
+        "downloading": "Íoslódáil",
+        "ready": "Réidh le suiteáil",
+        "error": "Aich!",
+        "general_title": "Nuashonruithe",
+        "checking_desc": "Táimid ag seiceáil ár bhfreastalaithe don leagan is déanaí de Bloumechat.",
+        "available_desc": "Tá leagan nua de Bloumechat ({{version}}) ar fáil.",
+        "uptodate_desc": "Comhghairdeas! Tá an leagan is déanaí de Bloumechat á úsáid agat.",
+        "downloading_desc": "Ag athsholáthar comhad nua... Le do thoil, ná dún an feidhmchlár.",
+        "ready_desc": "Tá gach rud réidh! Cliceáil ar an gcnaipe thíos chun an t-uasdátú a shuiteáil.",
+        "idle_desc": "Coinnigh d'aip cothrom le dáta chun sult a bhaint as na gnéithe is déanaí.",
+        "restart_button": "Atosaigh agus Suiteáil",
+        "check_button": "Seiceáil anois",
+        "download_button": "Íoslódáil an nuashonrú",
+        "recheck_button": "Seiceáil faoi dhó",
+        "ignore_button": "Neamhaird ar feadh an ama",
+        "footer": "BLOUME SAS • Bunaíodh in 2026",
+        "bar_ready": "Tá an nuashonrú {{version}} réidh. Atosaigh, le do thoil, chun é a shuiteáil."
+    },
+    "externalLink": {
+        "title": "Nasc seachtrach a oscailt?",
+        "message": "Osclófar an nasc seo i do bhrabhsálaí (i do bhrabhsálaí réamhshocraithe nó i bhfuinneog atá oscailte cheana féin).",
+        "openButton": "Oscailte",
+        "cancelButton": "Cealaigh",
+        "scanning": "Ag anailísiú na nasc…",
+        "verdictSafe": "Níor braitheadh aon bhagairtí aitheanta.",
+        "verdictSuspicious": "Rabhadh: d'fhéadfadh suíomh iascaireachta a bheith sa suíomh gréasáin seo nó d'fhéadfadh bogearraí mailíseacha a bheith ann.",
+        "verdictMalicious": "Rabhadh: marcáladh an suíomh gréasáin seo mar shuíomh mailíseach.",
+        "trustButton": "Bí oscailte agus bíodh muinín agat",
+        "openAnywayButton": "Oscail é ar aon nós"
+    },
+    "tray": {
+        "trayOpen": "Oscail BloumeChat",
+        "trayAutoLaunch": "Rith ag tosú",
+        "trayCheckUpdates": "Seiceáil le haghaidh nuashonruithe (Stór)",
+        "trayReload": "Athluchtaigh",
+        "trayQuit": "Scoir",
+        "trayNotice": "Leanann BloumeChat ag rith sa chúlra. Cliceáil ar an deilbhín chun é a athoscailt.",
+        "trayMuteMic": "Múchtáil an micreafóin",
+        "trayUnmuteMic": "Cuir an micreafón ar siúl",
+        "trayDeafen": "Múchtáil an fhuaime",
+        "trayUndeafen": "Cuir an fhuaim ar siúl arís",
+        "trayInstallUpdate": "Athchuir chun nuashonrú ({{version}})"
+    },
+    "splash": {
+        "title": "BloumeChat",
+        "starting": "Tosaímis…",
+        "downloadingTitle": "Nuashonrú do BloumeChat",
+        "downloadingDetail": "Á íoslódáil… {{percent}} %",
+        "versions": "{{from}} → {{to}}",
+        "installingTitle": "An t-uasdátú á shuiteáil",
+        "installingHint": "Atosóidh BloumeChat go huathoibríoch.",
+        "errorTitle": "Theip ar an nuashonrú",
+        "errorHint": "Seiceáil do nasc. Is féidir leat leanúint ort ag úsáid an leagain reatha.",
+        "continue": "Lean ar aghaidh",
+        "retry": "Bain triail eile as"
+    }
+}
