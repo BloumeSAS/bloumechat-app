@@ -12,7 +12,9 @@ describe("themed icon drawing", () => {
     const base = Buffer.alloc(16 * 16 * 4);
     const out = drawDot(base, 16, 8, 8, 7, [255, 0, 0]);
     const centre = (8 * 16 + 8) * 4;
-    expect(Array.from(out.subarray(centre, centre + 4))).toEqual([0, 0, 255, 255]);
+    expect(Array.from(out.subarray(centre, centre + 4))).toEqual([
+      0, 0, 255, 255,
+    ]);
     expect(out[3]).toBe(0);
     expect(base[centre + 3]).toBe(0);
   });
