@@ -1,0 +1,82 @@
+{
+    "home": {
+        "loading": "Inapakia BloumeChat...",
+        "back": "Iliyopita",
+        "forward": "Inayofuata",
+        "offline_title": "Hakuwezi kuwasiliana na BloumeChat",
+        "offline_desc": "Tafadhali angalia muunganisho wako wa intaneti. Jaribio la kiotomatiki linaendelea.",
+        "offline_retry": "Jaribu tena"
+    },
+    "screen_picker": {
+        "title": "Kushiriki skrini | BloumeChat",
+        "heading": "Kuchagua cha kushiriki",
+        "screens": "Skrini",
+        "windows": "Madirisha",
+        "share": "Shiriki",
+        "cancel": "Futa",
+        "loading": "Inapakia vyanzo...",
+        "noSources": "Hakuna vyanzo vinavyopatikana."
+    },
+    "update": {
+        "title": "Sasisha | Bloumechat",
+        "system_update": "Sasisho la mfumo",
+        "checking": "Inakaguliwa...",
+        "available": "Sasisho!",
+        "uptodate": "Sasisho",
+        "downloading": "Pakua",
+        "ready": "Tayari kusakinisha",
+        "error": "Lo!",
+        "general_title": "Sasisho",
+        "checking_desc": "Tunapitia seva zetu ili kupata toleo la hivi karibuni la Bloumechat.",
+        "available_desc": "Toleo jipya la Bloumechat ({{version}}) linapatikana.",
+        "uptodate_desc": "Hongera! Unatumia toleo la hivi karibuni la Bloumechat.",
+        "downloading_desc": "Inapakia faili mpya... Tafadhali usifunge programu.",
+        "ready_desc": "Kila kitu kiko tayari! Bonyeza kitufe hapa chini ili kusakinisha sasisho.",
+        "idle_desc": "Endelea kusasisha programu yako ili kufurahia vipengele vya hivi karibuni.",
+        "restart_button": "Anzisha upya na Sakinisha",
+        "check_button": "Angalia sasa",
+        "download_button": "Pakua sasisho",
+        "recheck_button": "Hakikisha tena",
+        "ignore_button": "Puuza kwa sasa",
+        "footer": "BLOUME SAS • Ilianzishwa mwaka 2026",
+        "bar_ready": "Sasisho la {{version}} limekamilika. Tafadhali washa upya ili kusakinisha."
+    },
+    "externalLink": {
+        "title": "Ufungue kiungo cha nje?",
+        "message": "Kiungo hiki kitafunguka kwenye kivinjari chako (iwe kivinjari chako chaguo-msingi au dirisha ambalo tayari limefunguliwa).",
+        "openButton": "Fungua",
+        "cancelButton": "Futa",
+        "scanning": "Kuchambua kiungo…",
+        "verdictSafe": "Hatari zozote zinazojulikana hazijagunduliwa.",
+        "verdictSuspicious": "Onyo: tovuti hii inaweza kuwa tovuti ya ulaghai au ina programu hasidi.",
+        "verdictMalicious": "Onyo: tovuti hii imewekewa alama kama hatari.",
+        "trustButton": "Kuwa wazi na uamini",
+        "openAnywayButton": "Ifungue tu"
+    },
+    "tray": {
+        "trayOpen": "Fungua BloumeChat",
+        "trayAutoLaunch": "Endesha wakati wa kuanzisha",
+        "trayCheckUpdates": "Angalia masasisho (Duka)",
+        "trayReload": "Kujaza tena nguvu",
+        "trayQuit": "Toka",
+        "trayNotice": "BloumeChat inaendelea kufanya kazi kwa nyuma. Bofya ikoni ili kuifungua tena.",
+        "trayMuteMic": "Zima kipaza sauti",
+        "trayUnmuteMic": "Washa kipaza sauti",
+        "trayDeafen": "Zima sauti",
+        "trayUndeafen": "Washa tena sauti",
+        "trayInstallUpdate": "Anza upya kusasisha ({{version}})"
+    },
+    "splash": {
+        "title": "BloumeChat",
+        "starting": "Tuanze…",
+        "downloadingTitle": "Sasisha hadi BloumeChat",
+        "downloadingDetail": "Inapakia… {{percent}} %",
+        "versions": "{{from}} → {{to}}",
+        "installingTitle": "Kusanidi sasisho",
+        "installingHint": "BloumeChat itaanzishwa upya kiotomatiki.",
+        "errorTitle": "Usasishaji umeshindikana",
+        "errorHint": "Angalia muunganisho wako. Unaweza kuendelea kutumia toleo la sasa.",
+        "continue": "Endelea",
+        "retry": "Jaribu tena"
+    }
+}
