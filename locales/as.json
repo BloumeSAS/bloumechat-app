@@ -1,0 +1,82 @@
+{
+    "home": {
+        "loading": "লোড হৈ আছে BloumeChat...",
+        "back": "পূৰ্বৱৰ্তী",
+        "forward": "পৰৱৰ্তী",
+        "offline_title": "BloumeChat-ৰ সৈতে যোগাযোগ কৰিব পৰা নাই",
+        "offline_desc": "অনুগ্ৰহ কৰি আপোনাৰ ইণ্টাৰনেট সংযোগ পৰীক্ষা কৰক। এটা স্বয়ংক্ৰিয় পুনৰ প্ৰচেষ্টা চলি আছে।",
+        "offline_retry": "পুনৰ চেষ্টা কৰক"
+    },
+    "screen_picker": {
+        "title": "স্ক্ৰীণ শ্বেয়াৰিং | BloumeChat",
+        "heading": "কি ভাগ-বতৰা কৰিব",
+        "screens": "স্ক্ৰীণসমূহ",
+        "windows": "উইণ্ড'জ",
+        "share": "শ্বেয়াৰ",
+        "cancel": "বাতিল কৰক",
+        "loading": "উৎসসমূহ লোড হৈ আছে...",
+        "noSources": "কোনো উৎস উপলব্ধ নহয়।"
+    },
+    "update": {
+        "title": "আপডেট | Bloumechat",
+        "system_update": "প্ৰণালী আপডেট",
+        "checking": "পৰীক্ষা কৰি আছে...",
+        "available": "আপডেট!",
+        "uptodate": "শেহতীয়া",
+        "downloading": "ডাউনলোড",
+        "ready": "স্থাপনৰ বাবে সাজু",
+        "error": "উফ!",
+        "general_title": "আপডেটসমূহ",
+        "checking_desc": "আমি Bloumechat-ৰ শেহতীয়া সংস্কৰণৰ বাবে আমাৰ ছাৰ্ভাৰসমূহ পৰীক্ষা কৰি আছোঁ।",
+        "available_desc": "Bloumechat ({{version}})-ৰ এটা নতুন সংস্কৰণ উপলব্ধ হৈছে।",
+        "uptodate_desc": "অভিনন্দন! আপুনি Bloumechat-ৰ শেহতীয়া সংস্কৰণ ব্যৱহাৰ কৰি আছে।",
+        "downloading_desc": "নতুন ফাইলসমূহ আহৰণ কৰা হৈছে... অনুগ্ৰহ কৰি এপ্লিকেচনটো বন্ধ নকৰিব।",
+        "ready_desc": "সকলো সাজু হৈছে! আপডেটটো ইনষ্টল কৰিবলৈ তলৰ বুটামটোত ক্লিক কৰক।",
+        "idle_desc": "শেহতীয়া সুবিধাসমূহ উপভোগ কৰিবলৈ আপোনাৰ এপটো আপ টু ডেট কৰি ৰাখক।",
+        "restart_button": "পুনৰাৰম্ভ আৰু ইনষ্টল",
+        "check_button": "এতিয়াই চাওক",
+        "download_button": "আপডেটটো ডাউনলোড কৰক",
+        "recheck_button": "দ্বিগুণ পৰীক্ষা",
+        "ignore_button": "এতিয়াৰ বাবে আওকাণ কৰক",
+        "footer": "ব্লুম এছ এ এছ • স্থাপিত ২০২৬",
+        "bar_ready": "{{version}} আপডেটটো সাজু হৈছে। ইয়াক ইনষ্টল কৰিবলৈ অনুগ্ৰহ কৰি ৰিষ্টাৰ্ট কৰক।"
+    },
+    "externalLink": {
+        "title": "বাহ্যিক লিংক এটা খুলিব নেকি?",
+        "message": "এই লিংকটো আপোনাৰ ব্ৰাউজাৰত (আপোনাৰ ডিফল্ট ব্ৰাউজাৰ বা ইতিমধ্যে খোলা থকা এটা উইণ্ডোত) খোল খাব।",
+        "openButton": "মুকলি",
+        "cancelButton": "বাতিল কৰক",
+        "scanning": "লিংকটো বিশ্লেষণ কৰা হৈছে…",
+        "verdictSafe": "কোনো জ্ঞাত ভাবুকি ধৰা পৰা নাই।",
+        "verdictSuspicious": "সতৰ্কবাণী: এই ৱেবছাইটটো এটা ফিছিং চাইট হ'ব পাৰে বা ইয়াত মেলৱেৰ থাকিব পাৰে।",
+        "verdictMalicious": "সতৰ্কবাণী: এই ৱেবছাইটটোক ক্ষতিকাৰক বুলি চিহ্নিত কৰা হৈছে।",
+        "trustButton": "মুক্ত হোৱা আৰু বিশ্বাস কৰা",
+        "openAnywayButton": "যিয়েই নহওক, খোলক"
+    },
+    "tray": {
+        "trayOpen": "খোলক BloumeChat",
+        "trayAutoLaunch": "চালু হোৱাৰ লগে লগে চলাওক",
+        "trayCheckUpdates": "আপডেটৰ বাবে পৰীক্ষা কৰক (ষ্ট'ৰ)",
+        "trayReload": "পুনৰ্জীৱিত",
+        "trayQuit": "বহির্গমন",
+        "trayNotice": "BloumeChat পটভূমিত চলি থাকে। ইয়াক পুনৰ খুলিবলৈ আইকনটোত ক্লিক কৰক।",
+        "trayMuteMic": "মাইক্ৰ'ফ'নটো নীৰৱ কৰক",
+        "trayUnmuteMic": "মাইক্ৰ'ফোনটো অন কৰক",
+        "trayDeafen": "শব্দ বন্ধ কৰক",
+        "trayUndeafen": "শব্দটো পুনৰ অন কৰক",
+        "trayInstallUpdate": "আপডেট কৰিবলৈ পুনৰাৰম্ভ কৰক ({{version}})"
+    },
+    "splash": {
+        "title": "BloumeChat",
+        "starting": "আহক আৰম্ভ কৰোঁ…",
+        "downloadingTitle": "BloumeChat লৈ আপডেট কৰক",
+        "downloadingDetail": "ডাউনল'ড হৈ আছে… {{percent}} %",
+        "versions": "{{from}} → {{to}}",
+        "installingTitle": "আপডেট ইনষ্টল কৰা",
+        "installingHint": "BloumeChat স্বয়ংক্ৰিয়ভাৱে পুনৰাৰম্ভ হ'ব।",
+        "errorTitle": "আপডেট বিফল হ'ল",
+        "errorHint": "আপোনাৰ সংযোগ পৰীক্ষা কৰক। আপুনি বৰ্তমানৰ সংস্কৰণটো ব্যৱহাৰ কৰি থাকিব পাৰে।",
+        "continue": "অব্যাহত ৰাখক",
+        "retry": "পুনৰ চেষ্টা কৰক"
+    }
+}
