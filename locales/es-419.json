@@ -1,0 +1,82 @@
+{
+    "home": {
+        "loading": "Cargando BloumeChat...",
+        "back": "Anterior",
+        "forward": "Siguiente",
+        "offline_title": "No se pudo contactar a BloumeChat",
+        "offline_desc": "Revisa tu conexión a Internet. Se está realizando un nuevo intento automático.",
+        "offline_retry": "Inténtalo de nuevo"
+    },
+    "screen_picker": {
+        "title": "Compartir pantalla | BloumeChat",
+        "heading": "Elegir qué compartir",
+        "screens": "Pantallas",
+        "windows": "Ventanas",
+        "share": "Compartir",
+        "cancel": "Cancelar",
+        "loading": "Cargando las fuentes...",
+        "noSources": "No hay fuentes disponibles."
+    },
+    "update": {
+        "title": "Actualización | Bloumechat",
+        "system_update": "Actualización del sistema",
+        "checking": "Verificando...",
+        "available": "¡Actualización!",
+        "uptodate": "Actualizado",
+        "downloading": "Descarga",
+        "ready": "Listo para instalar",
+        "error": "¡Ups!",
+        "general_title": "Actualizaciones",
+        "checking_desc": "Estamos buscando la última versión de Bloumechat en nuestros servidores.",
+        "available_desc": "Ya está disponible una nueva versión de Bloumechat ({{version}}).",
+        "uptodate_desc": "¡Felicidades! Estás usando la versión más reciente de Bloumechat.",
+        "downloading_desc": "Recuperando los archivos nuevos... No cierres la aplicación.",
+        "ready_desc": "¡Ya está todo listo! Haz clic en el botón de abajo para instalar la actualización.",
+        "idle_desc": "Mantén tu aplicación actualizada para disfrutar de las últimas funciones.",
+        "restart_button": "Reiniciar e instalar",
+        "check_button": "Verificar ahora",
+        "download_button": "Descargar la actualización",
+        "recheck_button": "Volver a verificar",
+        "ignore_button": "Ignorar por ahora",
+        "footer": "BLOUME SAS • Fundada en 2026",
+        "bar_ready": "La actualización {{version}} ya está lista. Reinicia para instalarla."
+    },
+    "externalLink": {
+        "title": "¿Abrir un enlace externo?",
+        "message": "Este enlace se abrirá en tu navegador (el predeterminado o en una ventana que ya esté abierta).",
+        "openButton": "Abrir",
+        "cancelButton": "Cancelar",
+        "scanning": "Se está analizando el enlace…",
+        "verdictSafe": "No se ha detectado ninguna amenaza conocida.",
+        "verdictSuspicious": "Atención: este sitio podría ser una estafa de phishing o contener malware.",
+        "verdictMalicious": "Peligro: este sitio ha sido reportado como malicioso.",
+        "trustButton": "Abrirse y confiar",
+        "openAnywayButton": "Abrir de todos modos"
+    },
+    "tray": {
+        "trayOpen": "Abrir BloumeChat",
+        "trayAutoLaunch": "Iniciar al arrancar el sistema",
+        "trayCheckUpdates": "Buscar actualizaciones (Store)",
+        "trayReload": "Recargar",
+        "trayQuit": "Salir",
+        "trayNotice": "BloumeChat sigue ejecutándose en segundo plano. Haz clic en el ícono para volver a abrirlo.",
+        "trayMuteMic": "Apagar el micrófono",
+        "trayUnmuteMic": "Activar el micrófono",
+        "trayDeafen": "Silenciar el sonido",
+        "trayUndeafen": "Reactivar el sonido",
+        "trayInstallUpdate": "Reiniciar para actualizar ({{version}})"
+    },
+    "splash": {
+        "title": "BloumeChat",
+        "starting": "Comienzo…",
+        "downloadingTitle": "Actualización de BloumeChat",
+        "downloadingDetail": "Descargando… {{percent}} %",
+        "versions": "{{from}} → {{to}}",
+        "installingTitle": "Instalación de la actualización",
+        "installingHint": "BloumeChat se reiniciará automáticamente.",
+        "errorTitle": "No se puede actualizar",
+        "errorHint": "Revisa tu conexión. Puedes seguir usando la versión actual.",
+        "continue": "Continuar",
+        "retry": "Inténtalo de nuevo"
+    }
+}
