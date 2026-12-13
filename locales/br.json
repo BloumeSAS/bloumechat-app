@@ -1,0 +1,82 @@
+{
+    "home": {
+        "loading": "O kargañ BloumeChat...",
+        "back": "Kent",
+        "forward": "Da heul",
+        "offline_title": "N'haller ket mont e darempred gant BloumeChat",
+        "offline_desc": "Gwiriekait ho kennask internet, mar plij. Un adkrogad emgefreek zo o vont en-dro.",
+        "offline_retry": "Adkrogit"
+    },
+    "screen_picker": {
+        "title": "Rannañ ar skramm | BloumeChat",
+        "heading": "Dibab petra da rannañ",
+        "screens": "Skrammoù",
+        "windows": "Gwiskelloù",
+        "share": "Rannañ",
+        "cancel": "Riklañ",
+        "loading": "O kargañ ar mammennoù...",
+        "noSources": "Mammenn ebet hegerz."
+    },
+    "update": {
+        "title": "Hizivadur | Bloumechat",
+        "system_update": "Hizivadur ar reizhiad",
+        "checking": "O wiriañ...",
+        "available": "Hizivadur!",
+        "uptodate": "Diouzh an deiz",
+        "downloading": "Pellgargañ",
+        "ready": "Prest da staliañ",
+        "error": "A-oups!",
+        "general_title": "Hizivadennoù",
+        "checking_desc": "O wiriañ hor servijerioù emaomp evit kaout stumm diwezhañ Bloumechat.",
+        "available_desc": "Ur stumm nevez eus Bloumechat ({{version}}) zo hegerz.",
+        "uptodate_desc": "Gourc'hemennoù ! O implijout emaoc'h an doare diwezhañ eus Bloumechat.",
+        "downloading_desc": "O pellgargañ restroù nevez... Arabat serriñ an arload, mar plij.",
+        "ready_desc": "Pep tra zo prest! Klikit war ar bouton a-is evit staliañ an hizivadur.",
+        "idle_desc": "Mirit ho arload a-nevez evit profitañ eus an arc'hwelioù diwezhañ.",
+        "restart_button": "Adloc'hañ ha staliañ",
+        "check_button": "Gwiriañ bremañ",
+        "download_button": "Pellgargañ an hizivadur",
+        "recheck_button": "Gwiriañ adarre",
+        "ignore_button": "Lezel a-gostez evit ar poent",
+        "footer": "BLOUME SAS • Krouet e 2026",
+        "bar_ready": "Hizivadur {{version}} a zo prest. Adloc'hit mar plij evit e staliañ."
+    },
+    "externalLink": {
+        "title": "Digoriñ ul liamm diavaez ?",
+        "message": "Al liamm-mañ a zigoro en ho merdeer (pe en ho merdeer dre ziouer, pe en ur prenestr a zo digor dija).",
+        "openButton": "Digor",
+        "cancelButton": "Riklañ",
+        "scanning": "O dielfennañ al liamm…",
+        "verdictSafe": "Gwallzifenn : N'eus bet detektet gourdrouz anavezet ebet.",
+        "verdictSuspicious": "Diwallit : al lec'hienn-mañ a c'hall bezañ ul lec'hienn farsañ pe kaout enni ur vammel-veziant.",
+        "verdictMalicious": "Diwallit : merket eo bet al lec'hienn-mañ evel unan noazus.",
+        "trustButton": "Bez digor ha fiz",
+        "openAnywayButton": "Digor anezhañ memes tra"
+    },
+    "tray": {
+        "trayOpen": "Digoriñ BloumeChat",
+        "trayAutoLaunch": "Lañsañ pa vez loc'het",
+        "trayCheckUpdates": "Gwiriañ an hizivadurioù (Stal)",
+        "trayReload": "Adkargañ",
+        "trayQuit": "Mont er-maez",
+        "trayNotice": "BloumeChat a gendalc'h da vont en-dro en diadreñv. Klikit war an arlunell evit e addigeriñ.",
+        "trayMuteMic": "Mouezhiañ ar mikro",
+        "trayUnmuteMic": "Gweredekaat ar mikrofon",
+        "trayDeafen": "Mouezh-didrouz ar son",
+        "trayUndeafen": "Adlañs ar son",
+        "trayInstallUpdate": "Adlañs evit hizivaat ({{version}})"
+    },
+    "splash": {
+        "title": "BloumeChat",
+        "starting": "Krogomp...",
+        "downloadingTitle": "Hizivaat da BloumeChat",
+        "downloadingDetail": "O pellgargañ… {{percent}} %",
+        "versions": "{{from}} → {{to}}",
+        "installingTitle": "Staliañ an hizivadur",
+        "installingHint": "Adloc'hañ a raio BloumeChat ent emgefre.",
+        "errorTitle": "C'hwitet war an hizivadur",
+        "errorHint": "Gwiriekait ho kennask. Gallout a rit kenderc'hel da implijout ar stumm a-vremañ.",
+        "continue": "Kenderc'hel",
+        "retry": "Adkrogit"
+    }
+}
