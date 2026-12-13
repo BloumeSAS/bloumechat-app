@@ -1,0 +1,82 @@
+{
+    "home": {
+        "loading": "Qed jitgħabba BloumeChat...",
+        "back": "Preċedenti",
+        "forward": "Li jmiss",
+        "offline_title": "Ma jistax jikkuntattja BloumeChat",
+        "offline_desc": "Jekk jogħġbok iċċekkja l-konnessjoni tiegħek mal-internet. Qed isir tentattiv awtomatiku mill-ġdid.",
+        "offline_retry": "Ippruva mill-ġdid"
+    },
+    "screen_picker": {
+        "title": "Qsim tal-iskrin | BloumeChat",
+        "heading": "Il-għażla ta' x'se taqsam",
+        "screens": "Is-sħab",
+        "windows": "twieqi",
+        "share": "Aqsam",
+        "cancel": "Ħassar",
+        "loading": "Qed jitgħabbew is-sorsi...",
+        "noSources": "L-ebda sors mhuwiex disponibbli."
+    },
+    "update": {
+        "title": "Aġġornament | Bloumechat",
+        "system_update": "Aġġornament tas-sistema",
+        "checking": "Qed jiċċekkja...",
+        "available": "Aġġornament!",
+        "uptodate": "Aġġornat",
+        "downloading": "Niżżel",
+        "ready": "Lest għall-installazzjoni",
+        "error": "Ups!",
+        "general_title": "Aġġornamenti",
+        "checking_desc": "Qed niċċekkjaw is-servers tagħna għall-aħħar verżjoni ta' Bloumechat.",
+        "available_desc": "Verżjoni ġdida ta' Bloumechat ({{version}}) hija disponibbli.",
+        "uptodate_desc": "Prosit! Int qed tuża l-aħħar verżjoni ta' Bloumechat.",
+        "downloading_desc": "Qed jiġu rkuprati fajls ġodda... Jekk jogħġbok, ma tagħlaqx l-applikazzjoni.",
+        "ready_desc": "Kollox hu lest! Ikklikkja l-buttuna hawn taħt biex tinstalla l-aġġornament.",
+        "idle_desc": "Żomm l-app tiegħek aġġornata biex tgawdi l-aħħar karatteristiċi.",
+        "restart_button": "Irrisettja u installa",
+        "check_button": "Iċċekkja issa",
+        "download_button": "Niżżel l-aġġornament",
+        "recheck_button": "Iċċekkja darbtejn",
+        "ignore_button": "Injorah għalissa",
+        "footer": "BLOUME SAS • Imwaqqfa fl-2026",
+        "bar_ready": "L-aġġornament {{version}} huwa lest. Jekk jogħġbok erġa' ibda biex tinstallah."
+    },
+    "externalLink": {
+        "title": "Tiftaħ rabta esterna?",
+        "message": "Din il-link se tiftaħ fil-browser tiegħek (jew fil-browser default tiegħek, jew f'tieqa li diġà tinsab miftuħa).",
+        "openButton": "Miftuħ",
+        "cancelButton": "Ħassar",
+        "scanning": "Qed tanalizza l-link…",
+        "verdictSafe": "Ma nstabu l-ebda theddid magħruf.",
+        "verdictSuspicious": "Twissija: dan is-sit jista' jkun sit ta' phishing jew fih malware.",
+        "verdictMalicious": "Twissija: dan is-sit web ġie mmarkat bħala malizzjuż.",
+        "trustButton": "Kun miftuħ u emmen",
+        "openAnywayButton": "Ftaħha xorta waħda"
+    },
+    "tray": {
+        "trayOpen": "Ftaħ BloumeChat",
+        "trayAutoLaunch": "Esegwixxi fil-bidu",
+        "trayCheckUpdates": "Iċċekkja għal aġġornamenti (Ħanut)",
+        "trayReload": "Irriċarġja",
+        "trayQuit": "ħruġ",
+        "trayNotice": "BloumeChat jibqa' jaħdem fl-isfond. Ikklikkja fuq l-ikona biex terġa' tiftaħha.",
+        "trayMuteMic": "Ippjana l-mikrofonu",
+        "trayUnmuteMic": "Aqbad il-mikrofonu",
+        "trayDeafen": "Iddisattiva l-ħoss",
+        "trayUndeafen": "Erġa' ħaddem il-ħoss",
+        "trayInstallUpdate": "Irrisettja biex taġġorna ({{version}})"
+    },
+    "splash": {
+        "title": "BloumeChat",
+        "starting": "Ejja nibdew…",
+        "downloadingTitle": "Aġġornament għal BloumeChat",
+        "downloadingDetail": "Qed jitniżżel… {{percent}} %",
+        "versions": "{{from}} → {{to}}",
+        "installingTitle": "L-installazzjoni tal-aġġornament",
+        "installingHint": "BloumeChat se jerġa' jibda awtomatikament.",
+        "errorTitle": "L-aġġornament ma rnexxiex",
+        "errorHint": "Iċċekkja l-konnessjoni tiegħek. Tista' tkompli tuża l-verżjoni attwali.",
+        "continue": "Kompli",
+        "retry": "Ippruva mill-ġdid"
+    }
+}
