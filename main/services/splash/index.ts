@@ -17,6 +17,17 @@ let state: SplashState = {
   currentVersion: app.getVersion(),
 };
 let pendingContinue: (() => void) | null = null;
+let shownAt = 0;
+
+/** Long enough to actually see the launch animation. */
+const MIN_VISIBLE_MS = 2600;
+const FADE_MS = 320;
+
+/** How much longer the splash should stay before the main window replaces it. */
+export function splashRemainingMs(): number {
+  if (!win || win.isDestroyed()) return 0;
+  return Math.max(0, shownAt + MIN_VISIBLE_MS - Date.now());
+}
 let ipcRegistered = false;
 
 function fromSplash(
@@ -61,7 +72,10 @@ export function showSplash(deps: SplashDeps): void {
     center: true,
     skipTaskbar: false,
     icon: deps.iconPath,
-    backgroundColor: deps.isDark === false ? "#ffffff" : "#111C44",
+    // Transparent so the page can draw its own rounded card.
+    transparent: true,
+    backgroundColor: "#00000000",
+    hasShadow: false,
     webPreferences: {
       preload: path.join(__dirname, "preload.js"),
       devTools: !deps.isPackaged,
@@ -69,7 +83,9 @@ export function showSplash(deps: SplashDeps): void {
   });
   const splash = win;
   splash.once("ready-to-show", () => {
-    if (!splash.isDestroyed()) splash.show();
+    if (splash.isDestroyed()) return;
+    shownAt = Date.now();
+    splash.show();
   });
   splash.on("closed", () => {
     if (win === splash) win = null;
@@ -104,8 +120,20 @@ export function waitForSplashContinue(): Promise<void> {
 }
 
 export function closeSplash(): void {
-  if (win && !win.isDestroyed()) win.close();
+  const closing = win;
   win = null;
+  if (!closing || closing.isDestroyed()) return;
+  let step = 0;
+  const steps = 16;
+  const timer = setInterval(() => {
+    step += 1;
+    if (closing.isDestroyed()) return clearInterval(timer);
+    closing.setOpacity(1 - step / steps);
+    if (step >= steps) {
+      clearInterval(timer);
+      closing.close();
+    }
+  }, FADE_MS / steps);
 }
 
 export { runLaunchSequence } from "./launch-sequence";
