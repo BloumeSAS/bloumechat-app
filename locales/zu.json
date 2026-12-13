@@ -1,0 +1,82 @@
+{
+    "home": {
+        "loading": "Kulayishwa i-BloumeChat...",
+        "back": "Okwedlule",
+        "forward": "Okulandelayo",
+        "offline_title": "Angikwazi ukuxhumana no BloumeChat",
+        "offline_desc": "Sicela uhlole uxhumano lwakho lwe-inthanethi. Kuyazama kabusha ngokuzenzakalelayo.",
+        "offline_retry": "Zama futhi"
+    },
+    "screen_picker": {
+        "title": "Ukwabelana ngesikrini | BloumeChat",
+        "heading": "Ukukhetha ukuthi yini okwabelwana ngayo",
+        "screens": "Izikrini",
+        "windows": "Amawindi",
+        "share": "Yabelana",
+        "cancel": "Khansela",
+        "loading": "Kulayishwa imithombo...",
+        "noSources": "Akukho imithombo etholakalayo."
+    },
+    "update": {
+        "title": "Isibuyekezo | Bloumechat",
+        "system_update": "Isibuyekezo senhlelo",
+        "checking": "Kuyahlolwa...",
+        "available": "Isibuyekezo!",
+        "uptodate": "Kusekuhambisana nezikhathi",
+        "downloading": "Landa",
+        "ready": "Sekulungele ukufakwa",
+        "error": "Hawu!",
+        "general_title": "Izibuyekezo",
+        "checking_desc": "Sihlola amaseva ethu ukuze sithole inguqulo yakamuva ye-Bloumechat.",
+        "available_desc": "Inguqulo entsha ye-Bloumechat ({{version}}) iyatholakala.",
+        "uptodate_desc": "Halala! Usebenzisa inguqulo yakamuva ye-Bloumechat.",
+        "downloading_desc": "Ukuthola amafayela amasha... Sicela ungavaleli uhlelo lokusebenza.",
+        "ready_desc": "Konke sekulungile! Chofoza inkinobho engezansi ukuze ufake isibuyekezo.",
+        "idle_desc": "Gcina uhlelo lwakho lokusebenza lusebusikweni ukuze ujabulele izici zakamuva.",
+        "restart_button": "Qala kabusha futhi ufake",
+        "check_button": "Bheka manje",
+        "download_button": "Landa isibuyekezo",
+        "recheck_button": "Qinisekisa futhi",
+        "ignore_button": "Ungayinaki okwamanje",
+        "footer": "BLOUME SAS • Yasungulwa ngo-2026",
+        "bar_ready": "Isibuyekezo se-{{version}} sesilungile. Sicela uqalise kabusha ukuze usifake."
+    },
+    "externalLink": {
+        "title": "Uvule isixhumanisi sangaphandle?",
+        "message": "Leli khonkco lizovulwa kusiphequluli sakho (kungaba isiphequluli sakho esijwayelekile noma iwindi esivele sivuliwe).",
+        "openButton": "Vula",
+        "cancelButton": "Khansela",
+        "scanning": "Ukuhlaziya isixhumanisi…",
+        "verdictSafe": "Akukho izinsongo ezaziwayo ezitholwe.",
+        "verdictSuspicious": "Isixwayiso: le webhusayithi ingase ibe yisayithi lokukopela noma iqukethe isoftware eyingozi.",
+        "verdictMalicious": "Isixwayiso: le webhusayithi ibhalwe njengobungozi.",
+        "trustButton": "Vuleka futhi uthembe",
+        "openAnywayButton": "Yivule noma kunjalo"
+    },
+    "tray": {
+        "trayOpen": "Vula BloumeChat",
+        "trayAutoLaunch": "Qalisa ekuqaleni kokuqalisa",
+        "trayCheckUpdates": "Hlola izibuyekezo (Isitolo)",
+        "trayReload": "Phinda ugcwalise",
+        "trayQuit": "Phuma",
+        "trayNotice": "BloumeChat iyaqhubeka isebenza ngemuva kwesikrini. Chofoza ku-ayikhoni ukuze uyivule futhi.",
+        "trayMuteMic": "Thulisa umakrofoni",
+        "trayUnmuteMic": "Vula imakrofoni",
+        "trayDeafen": "Thulisa umsindo",
+        "trayUndeafen": "Buyisela umsindo",
+        "trayInstallUpdate": "Qala kabusha ukuze uvuselele ({{version}})"
+    },
+    "splash": {
+        "title": "BloumeChat",
+        "starting": "Ake siqale…",
+        "downloadingTitle": "Vuselela ku-BloumeChat",
+        "downloadingDetail": "Ukudawuniloda… {{percent}} %",
+        "versions": "{{from}} → {{to}}",
+        "installingTitle": "Ukufaka isibuyekezo",
+        "installingHint": "BloumeChat izoqala kabusha ngokuzenzakalelayo.",
+        "errorTitle": "Isibuyekezo asiphumelelanga",
+        "errorHint": "Hlola uxhumano lwakho. Ungaqhubeka usebenzisa inguqulo yamanje.",
+        "continue": "Qhubeka",
+        "retry": "Zama futhi"
+    }
+}
