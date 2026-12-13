@@ -1,0 +1,82 @@
+{
+    "home": {
+        "loading": "Q'ipichaskiwa BloumeChat...",
+        "back": "Nayrïri",
+        "forward": "Qhipa",
+        "offline_title": "BloumeChat-mpi janiw jikthapt'asiñjamäkiti",
+        "offline_desc": "Ampi, internet uñakipañama. Jupa pachpat wasitat yant'asiskiwa.",
+        "offline_retry": "Wastata yant'am"
+    },
+    "screen_picker": {
+        "title": "Pantalla uñacht'ayaña | BloumeChat",
+        "heading": "Kunsa ch'iqiyañatak ajlliña",
+        "screens": "Pantallanaka",
+        "windows": "Ventananaka",
+        "share": "Chiqiyaña",
+        "cancel": "Q'al chhaqtayaña",
+        "loading": "Qalltanaka apkataski...",
+        "noSources": "Janiw kuna qalltanakas utjkiti."
+    },
+    "update": {
+        "title": "Machaqaptäwi | Bloumechat",
+        "system_update": "Sistima machaqaptäwi",
+        "checking": "Uñakipkasina...",
+        "available": "Machaqaptäwi!",
+        "uptodate": "Jichhakama",
+        "downloading": "Apaqaña",
+        "ready": "Uchantañataki wakicht'ata",
+        "error": "¡Ay!",
+        "general_title": "Machaqaptayawinaka",
+        "checking_desc": "Jiwasanakax Bloumechat ukan qhipa versión uñakipaskapxtanwa jiwasan servidoranakasanxa.",
+        "available_desc": "Mä machaq Bloumechat ({{version}}) uñstayatawa.",
+        "uptodate_desc": "Jallalla! Jumax Bloumechat ukan qhipa versión ukampiw apnaqaskta.",
+        "downloading_desc": "Machaqa qillqatanaka apthapisina... Aka wakichäwi jan jist'antapxamti.",
+        "ready_desc": "¡Taqi kunas wakicht'ataxiwa! Machaqaptäwi uchañatakix, aynachankir botón ch'iqt'am.",
+        "idle_desc": "Machaq lurawinakapamp kusisiñatakix, aplicacionamax machaqaptayatäpan.",
+        "restart_button": "Wasitat qalltayaña ukat uchaña",
+        "check_button": "Jichhax uñakipt'am",
+        "download_button": "Machaqaptäwi apaqaña",
+        "recheck_button": "Pä kuti uñakipaña",
+        "ignore_button": "Jichhax jan amuyt'añäni",
+        "footer": "BLOUME SAS • 2026 maran utt'ayata",
+        "bar_ready": "{{version}} machaqaptäwix wakicht'ataxiwa. Uka uchañatakix, ampi, wasitat qalltayam."
+    },
+    "externalLink": {
+        "title": "Anqäx chinu jist'arañati?",
+        "message": "Aka chinuqa navegadoraman jist'arasini (jan ukax nayrïr navegadoraman jan ukax mä jist'arat ventanan).",
+        "openButton": "Justaraña",
+        "cancelButton": "Q'al chhaqtayaña",
+        "scanning": "Chinuñ uñakipaskiwa…",
+        "verdictSafe": "Janiw kuna uñt'at axsarayirinakas jikxatatakiti.",
+        "verdictSuspicious": "Amuyasiñataki: aka web qamawixa lunthatañataki jan ukax jan wali software ukhamaniwa.",
+        "verdictMalicious": "Amuyasiñataki: aka web qamawixa jan waliwa sasaw uñt'ayata.",
+        "trustButton": "Llumpaqa chuymanïñani, iyawsañaniraki.",
+        "openAnywayButton": "Ukhamäkipansa jist'araña"
+    },
+    "tray": {
+        "trayOpen": "Justaraña BloumeChat",
+        "trayAutoLaunch": "Qalltañan t'ijuña",
+        "trayCheckUpdates": "Machaqaptäwinaka uñakipaña (Aljañawi)",
+        "trayReload": "Ch'amañcht'asiña",
+        "trayQuit": "Mistuña",
+        "trayNotice": "BloumeChat ukax qhipäxan irnaqaskakiwa. Wasitat justuntañatakix uka chimpuru llap'taña.",
+        "trayMuteMic": "Micrófono amukt'ayaña",
+        "trayUnmuteMic": "Micrófono naktayaña",
+        "trayDeafen": "Jawq'a amukt'ayaña",
+        "trayUndeafen": "Arux wasitat naktayaña",
+        "trayInstallUpdate": "Machaqaptayañataki wasitat qalltaña ({{version}})"
+    },
+    "splash": {
+        "title": "Mä qillqata",
+        "starting": "Qalltañäni…",
+        "downloadingTitle": "BloumeChat-aru machaqaptayaña",
+        "downloadingDetail": "Apaqaski… {{percent}} %",
+        "versions": "Mä pH ukax yaqha pH ukaru",
+        "installingTitle": "Machaqaptäwi uchaña",
+        "installingHint": "BloumeChat jupapachaw wasitat qalltani.",
+        "errorTitle": "Machaqaptäwix janiw phuqhaskänti",
+        "errorHint": "Conexiónama uñakipam. Jichha versión ukampix apnaqaskakismawa.",
+        "continue": "Sarantaskakim",
+        "retry": "Wastata yant'am"
+    }
+}
