@@ -1,0 +1,82 @@
+{
+    "home": {
+        "loading": "Учитавање BloumeChat...",
+        "back": "Претходно",
+        "forward": "Следеће",
+        "offline_title": "Немогуће је контактирати BloumeChat",
+        "offline_desc": "Молимо проверите вашу интернет везу. У току је аутоматско поновно покретање.",
+        "offline_retry": "Покушај поново"
+    },
+    "screen_picker": {
+        "title": "Дељење екрана | BloumeChat",
+        "heading": "Избор онога што ћете поделити",
+        "screens": "Екрани",
+        "windows": "Виндоус",
+        "share": "Подели",
+        "cancel": "Откажи",
+        "loading": "Учитавање извора...",
+        "noSources": "Ниједан извор није доступан."
+    },
+    "update": {
+        "title": "Ажурирање | Bloumechat",
+        "system_update": "Ажурирање система",
+        "checking": "Провера...",
+        "available": "Ажурирање!",
+        "uptodate": "Ажурирано",
+        "downloading": "Преузми",
+        "ready": "Спремно за инсталацију",
+        "error": "Упс!",
+        "general_title": "Ажурирања",
+        "checking_desc": "Проверавамо наше сервере за најновију верзију Bloumechat.",
+        "available_desc": "Доступна је нова верзија Bloumechat ({{version}}).",
+        "uptodate_desc": "Честитамо! Користите најновију верзију Bloumechat.",
+        "downloading_desc": "Преузимање нових датотека... Молимо вас да не затварате апликацију.",
+        "ready_desc": "Све је спремно! Кликните на дугме испод да инсталирате ажурирање.",
+        "idle_desc": "Ажурирајте своју апликацију да бисте уживали у најновијим функцијама.",
+        "restart_button": "Поново покрени и инсталирај",
+        "check_button": "Провери сада",
+        "download_button": "Преузмите ажурирање",
+        "recheck_button": "Провери још једном",
+        "ignore_button": "Занемари за сада",
+        "footer": "BLOUME SAS • Основана 2026. године",
+        "bar_ready": "Ажурирање {{version}} је спремно. Молимо поново покрените уређај да бисте га инсталирали."
+    },
+    "externalLink": {
+        "title": "Отвори спољни линк?",
+        "message": "Ова веза ће се отворити у вашем прегледачу (у подразумеваном прегледачу или у већ отвореном прозору).",
+        "openButton": "Отвори",
+        "cancelButton": "Откажи",
+        "scanning": "Анализира се веза…",
+        "verdictSafe": "Није открићена ниједна позната претња.",
+        "verdictSuspicious": "Упозорење: ова веб-страница може бити фишинг сајт или садржати малвер.",
+        "verdictMalicious": "Упозорење: ова веб-страница је означена као злонамерна.",
+        "trustButton": "Буди отворен и веруј",
+        "openAnywayButton": "Отвори га ипак"
+    },
+    "tray": {
+        "trayOpen": "Отвори BloumeChat",
+        "trayAutoLaunch": "Покрените при покретању",
+        "trayCheckUpdates": "Провери ажурирања (Продавница)",
+        "trayReload": "Напуни",
+        "trayQuit": "Излаз",
+        "trayNotice": "BloumeChat наставља да ради у позадини. Кликните на икону да бисте га поново отворили.",
+        "trayMuteMic": "Искључите микрофон",
+        "trayUnmuteMic": "Укључите микрофон",
+        "trayDeafen": "Утишај звук",
+        "trayUndeafen": "Поново укључите звук",
+        "trayInstallUpdate": "Поново покренути за ажурирање ({{version}})"
+    },
+    "splash": {
+        "title": "BloumeChat",
+        "starting": "Хајде да почнемо…",
+        "downloadingTitle": "Ажурирање до BloumeChat",
+        "downloadingDetail": "Преузимање… {{percent}} %",
+        "versions": "{{from}} → {{to}}",
+        "installingTitle": "Инсталирање ажурирања",
+        "installingHint": "BloumeChat ће се аутоматски поново покренути.",
+        "errorTitle": "Ажурирање није успело",
+        "errorHint": "Проверите везу. Можете наставити да користите тренутну верзију.",
+        "continue": "Настави",
+        "retry": "Покушај поново"
+    }
+}
