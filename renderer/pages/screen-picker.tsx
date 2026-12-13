@@ -216,7 +216,7 @@ export default function ScreenPickerPage() {
         <button
           onClick={handleShare}
           disabled={!selected}
-          className="px-6 py-2 rounded-full text-sm font-bold bg-primary hover:bg-primary/90 text-white shadow-lg shadow-primary/20 transition-all disabled:opacity-40 disabled:cursor-not-allowed"
+          className="px-6 py-2 rounded-full text-sm font-bold bg-primary hover:bg-primary/90 text-primary-foreground shadow-lg shadow-primary/20 transition-all disabled:opacity-40 disabled:cursor-not-allowed"
         >
           {d.share}
         </button>
