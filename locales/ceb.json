@@ -1,0 +1,82 @@
+{
+    "home": {
+        "loading": "Nag-load BloumeChat...",
+        "back": "Kaniadto",
+        "forward": "Sunod",
+        "offline_title": "Dili makontak si BloumeChat",
+        "offline_desc": "Palihug susiha ang imong koneksyon sa internet. Nagpadayon ang awtomatikong pag-uswag.",
+        "offline_retry": "Sulayi pag-usab"
+    },
+    "screen_picker": {
+        "title": "Pagbahin sa screen | BloumeChat",
+        "heading": "Pagpili kung unsay ipaambit",
+        "screens": "Mga screen",
+        "windows": "Windows",
+        "share": "Ibahin",
+        "cancel": "Ikansela",
+        "loading": "Nag-load sa mga tinubdan...",
+        "noSources": "Walay magamit nga tinubdan."
+    },
+    "update": {
+        "title": "Pag-update | Bloumechat",
+        "system_update": "Pag-update sa sistema",
+        "checking": "Gisusi...",
+        "available": "Bag-o!",
+        "uptodate": "Pinakabag-o",
+        "downloading": "I-download",
+        "ready": "Andam na i-install",
+        "error": "Ay!",
+        "general_title": "Mga bag-ong impormasyon",
+        "checking_desc": "Gisusi namo ang among mga server alang sa pinakabag-ong bersyon sa Bloumechat.",
+        "available_desc": "Magamit na ang bag-ong bersyon sa Bloumechat ({{version}}).",
+        "uptodate_desc": "Congratulations! Gamit nimo ang pinakabag-ong bersyon sa Bloumechat.",
+        "downloading_desc": "Gikuha ang mga bag-ong file... Palihug ayaw siradi ang aplikasyon.",
+        "ready_desc": "Andam na ang tanan! I-klik ang buton sa ubos aron i-install ang update.",
+        "idle_desc": "I-update kanunay ang imong app aron malingaw ka sa pinakabag-ong mga feature.",
+        "restart_button": "I-restart ug i-install",
+        "check_button": "Susiha karon",
+        "download_button": "I-download ang update",
+        "recheck_button": "Susiha pag-usab",
+        "ignore_button": "Pasagdi lang sa pagkakaron",
+        "footer": "BLOUME SAS • Gitukod niadtong 2026",
+        "bar_ready": "Andam na ang {{version}} update. Palihug i-restart aron ma-install kini."
+    },
+    "externalLink": {
+        "title": "Ablihan ba ang eksternal nga link?",
+        "message": "Kini nga link ablihan sa imong browser (bisan sa imong default nga browser o sa usa ka bintana nga abli na).",
+        "openButton": "Abli",
+        "cancelButton": "Ikansela",
+        "scanning": "Gina-analisa ang link…",
+        "verdictSafe": "Walay natuklasang hulga.",
+        "verdictSuspicious": "Pahimangno: kining website mahimong usa ka phishing site o adunay malware.",
+        "verdictMalicious": "Pahimangno: kini nga website gipahibalo nga malisyoso.",
+        "trustButton": "Pag-abli ug pagsalig",
+        "openAnywayButton": "Bukas lang gihapon kini."
+    },
+    "tray": {
+        "trayOpen": "Ablihi ang BloumeChat",
+        "trayAutoLaunch": "Padagan sa pagsugod",
+        "trayCheckUpdates": "Susiha ang mga update (Tindahan)",
+        "trayReload": "Pag-recharge",
+        "trayQuit": "Gawas",
+        "trayNotice": "Ang BloumeChat nagpadayon sa pagdagan sa background. I-klik ang icon aron ablihan kini pag-usab.",
+        "trayMuteMic": "Patya ang mikropono",
+        "trayUnmuteMic": "I-on ang mikropono",
+        "trayDeafen": "Patya ang tunog",
+        "trayUndeafen": "Ibalik ang tunog",
+        "trayInstallUpdate": "I-restart aron i-update ({{version}})"
+    },
+    "splash": {
+        "title": "BloumeChat",
+        "starting": "Sugdan na nato…",
+        "downloadingTitle": "I-update ang BloumeChat",
+        "downloadingDetail": "Nag-download… {{percent}} %",
+        "versions": "{{from}} → {{to}}",
+        "installingTitle": "Pag-instalar sa pag-update",
+        "installingHint": "Ang BloumeChat mobalik sa pagdagan sa kaugalingon.",
+        "errorTitle": "Napakyas ang pag-update",
+        "errorHint": "Susiha ang imong koneksyon. Mahimo ka magpadayon sa paggamit sa kasamtangang bersyon.",
+        "continue": "Padayon",
+        "retry": "Sulayi pag-usab"
+    }
+}
