@@ -1,0 +1,82 @@
+{
+    "home": {
+        "loading": "Ana loda BloumeChat...",
+        "back": "Na baya",
+        "forward": "Na gaba",
+        "offline_title": "Ba a iya tuntuɓar BloumeChat",
+        "offline_desc": "Don Allah duba haɗin intanet ɗinka. Ana sake gwadawa ta atomatik.",
+        "offline_retry": "Ka sake gwadawa"
+    },
+    "screen_picker": {
+        "title": "Raba allo | BloumeChat",
+        "heading": "Zaɓar abin da za a raba",
+        "screens": "Alluna",
+        "windows": "Taga",
+        "share": "Raba",
+        "cancel": "Soke",
+        "loading": "Ana loda majiyoyi...",
+        "noSources": "Babu majiyoyi da ake da su."
+    },
+    "update": {
+        "title": "Sabuntawa | Bloumechat",
+        "system_update": "Sabunta tsarin",
+        "checking": "Ana duba...",
+        "available": "Sabuntawa!",
+        "uptodate": "Har zuwa yanzu",
+        "downloading": "Zazzage",
+        "ready": "A shirye don girkawa",
+        "error": "Ai!",
+        "general_title": "Sabuntawa",
+        "checking_desc": "Muna duba sabobinmu don samun sabon sigar Bloumechat.",
+        "available_desc": "An samu sabon sigar Bloumechat ({{version}}).",
+        "uptodate_desc": "Taya murna! Kuna amfani da sabon sigar Bloumechat.",
+        "downloading_desc": "Ana ɗaukar sabbin fayiloli... Don Allah kada a rufe manhajar.",
+        "ready_desc": "Komai ya shirya! Danna maɓallin da ke ƙasa don girka sabuntawa.",
+        "idle_desc": "Ka ci gaba da sabunta manhajarka don jin daɗin sabbin fasaloli.",
+        "restart_button": "Sake farawa da girkawa",
+        "check_button": "Duba yanzu",
+        "download_button": "Zazzage sabuntawa",
+        "recheck_button": "Duba sau biyu",
+        "ignore_button": "Ka yi watsi da shi a yanzu",
+        "footer": "BLOUME SAS • An kafa a shekarar 2026",
+        "bar_ready": "An shirya sabuntawa na {{version}}. Don Allah sake kunnawa don girka shi."
+    },
+    "externalLink": {
+        "title": "A buɗe mahaɗin waje?",
+        "message": "Za a buɗe wannan mahaɗin a burauzarka (ko burauzarka na tsoho ko wani taga da aka riga aka buɗe).",
+        "openButton": "Buɗe",
+        "cancelButton": "Soke",
+        "scanning": "Ana nazarin mahaɗin…",
+        "verdictSafe": "Ba a gano wata barazana ba.",
+        "verdictSuspicious": "Gargaɗi: wannan shafin yanar gizo na iya zama shafin zamba ko kuma yana ɗauke da malware.",
+        "verdictMalicious": "Gargaɗi: An yi wa wannan gidan yanar gizo alamar mugunta.",
+        "trustButton": "Kasance mai buɗe zuciya kuma ka yi amana",
+        "openAnywayButton": "Buɗe shi duk da haka"
+    },
+    "tray": {
+        "trayOpen": "Buɗe BloumeChat",
+        "trayAutoLaunch": "Gudana a lokacin farawa",
+        "trayCheckUpdates": "Duba sabuntawa (Kudin sayi)",
+        "trayReload": "Cika ƙarfi",
+        "trayQuit": "Fita",
+        "trayNotice": "BloumeChat na ci gaba da gudana a bango. Danna alamar don sake buɗe shi.",
+        "trayMuteMic": "Kashe maɓallin magana na makirufo",
+        "trayUnmuteMic": "Kunna makirufo",
+        "trayDeafen": "Kashe sautin",
+        "trayUndeafen": "Dawo da sauti",
+        "trayInstallUpdate": "Fara sake don sabuntawa ({{version}})"
+    },
+    "splash": {
+        "title": "BloumeChat",
+        "starting": "Mu fara…",
+        "downloadingTitle": "Sabunta zuwa BloumeChat",
+        "downloadingDetail": "Ana saukarwa… {{percent}} %",
+        "versions": "{{from}} → {{to}}",
+        "installingTitle": "Sanya sabuntawa",
+        "installingHint": "BloumeChat zai sake farawa ta atomatik.",
+        "errorTitle": "An gaza sabuntawa",
+        "errorHint": "Duba haɗinka. Za ka iya ci gaba da amfani da sigar da ke akwai yanzu.",
+        "continue": "Ci gaba",
+        "retry": "Ka sake gwadawa"
+    }
+}
