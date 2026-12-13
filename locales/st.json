@@ -1,0 +1,82 @@
+{
+    "home": {
+        "loading": "E kenya BloumeChat...",
+        "back": "E fetileng",
+        "forward": "E latelang",
+        "offline_title": "Ha ho kgonehe ho ikopanya le BloumeChat",
+        "offline_desc": "Ka kopo hlahloba kgokahano ya hao ya inthanete. Ho ntse ho lekoa hape ka boiketsi.",
+        "offline_retry": "Leka hape"
+    },
+    "screen_picker": {
+        "title": "Ho arolelana sekirini | BloumeChat",
+        "heading": "Ho kgetha seo o tla se arolelana",
+        "screens": "Li-skrini",
+        "windows": "Lifensetere",
+        "share": "Arolelana",
+        "cancel": "Hlakola",
+        "loading": "Ho laela mehlodi...",
+        "noSources": "Ha ho mehlodi e fumanehang."
+    },
+    "update": {
+        "title": "Nchafatso | Bloumechat",
+        "system_update": "Ntlafatso ea sistimi",
+        "checking": "Ho ntse ho hlahloboa...",
+        "available": "Nchafatso!",
+        "uptodate": "Ho fihlela jwale",
+        "downloading": "Khoasolla",
+        "ready": "E loketse ho kenngoa",
+        "error": "Ao!",
+        "general_title": "Lintlafatso",
+        "checking_desc": "Re ntse re hlahloba li-server tsa rona bakeng sa mofuta oa morao-rao oa Bloumechat.",
+        "available_desc": "Mofuta o mocha oa Bloumechat ({{version}}) o teng.",
+        "uptodate_desc": "Liteboho! U sebelisa mofuta oa morao-rao oa Bloumechat.",
+        "downloading_desc": "Ho ntšoa ha lifaele tse ncha... Ka kopo, u se ke oa koala sesebelisoa.",
+        "ready_desc": "Tsohle li lokile! Tobetsa konopo e ka tlase ho kenya ntlafatso.",
+        "idle_desc": "Boloka app ea hau e le nakong hore o natefeloe ke likarolo tsa morao-rao.",
+        "restart_button": "Qala hape le ho kenya",
+        "check_button": "Sheba hona joale",
+        "download_button": "Khoasolla ntjhafatso",
+        "recheck_button": "Netefatsa hape",
+        "ignore_button": "Tlohela hajoale",
+        "footer": "BLOUME SAS • E thehiloe ka 2026",
+        "bar_ready": "Ntlafatso ea {{version}} e se e lokile. Ka kopo, qala sesha ho e kenya."
+    },
+    "externalLink": {
+        "title": "Bula sehokelo sa kantle?",
+        "message": "Sehokelo sena se tla buloa sebatling sa hau (ebang ke sebatli sa hau se tloaelehileng kapa fensetere e seng e butsoe).",
+        "openButton": "Bula",
+        "cancelButton": "Hlakola",
+        "scanning": "Ho hlahloba sehokelo…",
+        "verdictSafe": "Ha ho ditsokelo tse tsebahalang tse fumanweng.",
+        "verdictSuspicious": "Temoso: websaete ena e kanna ea ba ea bomenemene kapa e be le malware.",
+        "verdictMalicious": "Temoso: websaete ena e tšoaetsoe e le kotsi.",
+        "trustButton": "Bula pelo 'me u tšepe",
+        "openAnywayButton": "E-re ka hona-hona"
+    },
+    "tray": {
+        "trayOpen": "Bula BloumeChat",
+        "trayAutoLaunch": "Qala ka ho itlhophisa",
+        "trayCheckUpdates": "Lekola lintlafatso (Lebenkele)",
+        "trayReload": "Tlatsetsa matla",
+        "trayQuit": "Tsoa",
+        "trayNotice": "BloumeChat e ntse e sebetsa ka morao. Tobetsa lets'oao ho e bula hape.",
+        "trayMuteMic": "Thibela maekrofounu",
+        "trayUnmuteMic": "Bulela maekrofounu.",
+        "trayDeafen": "Thola modumo",
+        "trayUndeafen": "Bulela molumo hape",
+        "trayInstallUpdate": "Qala hape ho ntjhafatsa ({{version}})"
+    },
+    "splash": {
+        "title": "BloumeChat",
+        "starting": "Ha re qaleng…",
+        "downloadingTitle": "Nchafatso ho BloumeChat",
+        "downloadingDetail": "Ho laolla… {{percent}} %",
+        "versions": "{{from}} → {{to}}",
+        "installingTitle": "Ho kenya ntlafatso",
+        "installingHint": "BloumeChat e tla qala bocha ka bo eona.",
+        "errorTitle": "Ntlafatso e hlolehile",
+        "errorHint": "Lekola kgokahano ya hao. O ka tswelapele ho sebedisa mofuta ona wa hajwale.",
+        "continue": "Tsoela pele",
+        "retry": "Leka hape"
+    }
+}
