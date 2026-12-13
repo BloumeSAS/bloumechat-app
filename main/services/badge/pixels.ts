@@ -145,28 +145,3 @@ export function micOverlayPixels(): Buffer {
   ].forEach(([x, y]) => white(x, y));
   return pixels;
 }
-
-/**
- * Draws a small green "live" dot with a white core in the bottom-right corner of a BGRA
- * bitmap (the format Electron's `toBitmap()` returns) — the tray icon while in a call.
- */
-export function addLiveDot(bgra: Buffer, size: number): Buffer {
-  const out = Buffer.from(bgra);
-  const radius = Math.max(4, Math.round(size * 0.22));
-  const cx = size - radius - 1;
-  const cy = size - radius - 1;
-  for (let y = 0; y < size; y++) {
-    for (let x = 0; x < size; x++) {
-      const d2 = (x + 0.5 - cx) ** 2 + (y + 0.5 - cy) ** 2;
-      if (d2 > radius * radius) continue;
-      const core = d2 <= (radius * 0.45) ** 2;
-      const [r, g, b] = core ? WHITE : GREEN;
-      const i = (y * size + x) * 4;
-      out[i] = b;
-      out[i + 1] = g;
-      out[i + 2] = r;
-      out[i + 3] = 255;
-    }
-  }
-  return out;
-}
