@@ -1,0 +1,82 @@
+{
+    "home": {
+        "loading": "Caricamentu di BloumeChat...",
+        "back": "Anteriori",
+        "forward": "Doppu",
+        "offline_title": "Nun si pò cuntattari BloumeChat",
+        "offline_desc": "Pi favuri, cuntròlla la tò cunnissioni a Internet. Un ritentu automaticu è in cursu.",
+        "offline_retry": "Pruva n'autra vota"
+    },
+    "screen_picker": {
+        "title": "Spartuta dû schermu | BloumeChat",
+        "heading": "Scegliri chiddu ca spartiri",
+        "screens": "Schirmi",
+        "windows": "Finèstri",
+        "share": "Cundividi",
+        "cancel": "Annulla",
+        "loading": "Caricannu i sursi...",
+        "noSources": "Nenti fonti dispunìbbili."
+    },
+    "update": {
+        "title": "Aggiornamentu | Bloumechat",
+        "system_update": "Aggiornamentu dû sistema",
+        "checking": "Stannu verificannu...",
+        "available": "Aggiornamentu!",
+        "uptodate": "Aggiornatu",
+        "downloading": "Scarrica",
+        "ready": "Prontu pi installari",
+        "error": "Ups!",
+        "general_title": "Aggiornamenti",
+        "checking_desc": "Stamu cuntrullannu i nostri server pi la versione cchiù nova di Bloumechat.",
+        "available_desc": "Na nova virsioni di Bloumechat ({{version}}) è dispunìbbili.",
+        "uptodate_desc": "Complimenti! Stai usannu l'ùrtima virsioni di Bloumechat.",
+        "downloading_desc": "Stannu scaricannu novi file... Pi favuri, nun chiudiri l'applicazzioni.",
+        "ready_desc": "Tuttu è prontu! Clicca u buttuni ccà sutta pi installari l'aggiornamentu.",
+        "idle_desc": "Manteni l'app aggiornata pi godiri di l'ùrtimi funziunalità.",
+        "restart_button": "Riparti e installa",
+        "check_button": "Controlla ora",
+        "download_button": "Scarrica l'aggiornamentu",
+        "recheck_button": "Controlla ancora",
+        "ignore_button": "Ignora pi ora",
+        "footer": "BLOUME SAS • Funnata ntô 2026",
+        "bar_ready": "L'aggiornamentu {{version}} è prontu. Pi favuri riavvia pi installallu."
+    },
+    "externalLink": {
+        "title": "Apriri un ligami esternu?",
+        "message": "Stu ligami si aprirà ntô tò navigaturi (o ntô navigaturi predefinitu o ntâ finestra già aperta).",
+        "openButton": "Aperutu",
+        "cancelButton": "Annulla",
+        "scanning": "Analizzannu u link…",
+        "verdictSafe": "Nenti minacci canusciuti rilevati.",
+        "verdictSuspicious": "Avvirtimentu: stu situ web putissi èssiri un situ di phishing o cunteniri malware.",
+        "verdictMalicious": "Avvirtimentu: stu situ web è statu segnatu comu maliziosu.",
+        "trustButton": "Sii apertu e fida",
+        "openAnywayButton": "Avrillu comunque"
+    },
+    "tray": {
+        "trayOpen": "Apri BloumeChat",
+        "trayAutoLaunch": "Fari curriri a l'avviu",
+        "trayCheckUpdates": "Verifica l'aggiornamenti (Negozio)",
+        "trayReload": "Ricarica",
+        "trayQuit": "Sortita",
+        "trayNotice": "BloumeChat cuntìnua a curriri in sfunnu. Clicca supra l'icona pi riaprirlu.",
+        "trayMuteMic": "Mùtari u micròfonu",
+        "trayUnmuteMic": "Accinni u micròfonu",
+        "trayDeafen": "Mùti u sonu",
+        "trayUndeafen": "Mèttici di novu u sonu",
+        "trayInstallUpdate": "Riparti pi aghjurnari ({{version}})"
+    },
+    "splash": {
+        "title": "BloumeChat",
+        "starting": "Accuminciamu…",
+        "downloadingTitle": "Aggiornamentu a BloumeChat",
+        "downloadingDetail": "Scarricannu… {{percent}} %",
+        "versions": "{{from}} → {{to}}",
+        "installingTitle": "Installannu l'aggiornamentu",
+        "installingHint": "BloumeChat si riavviarà automaticamenti.",
+        "errorTitle": "Aggiornamentu fallutu",
+        "errorHint": "Verifica la tò cunnissioni. Pò cuntinuari a usari la versione attuali.",
+        "continue": "Continua",
+        "retry": "Pruva n'autra vota"
+    }
+}
