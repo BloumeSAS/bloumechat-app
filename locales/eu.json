@@ -1,0 +1,82 @@
+{
+    "home": {
+        "loading": "Kargatzen BloumeChat...",
+        "back": "Aurrekoa",
+        "forward": "Hurrengoa",
+        "offline_title": "BloumeChatrekin harremanetan jartzerik ezinezkoa",
+        "offline_desc": "Mesedez, egiaztatu zure Interneteko konexioa. Berreskuratze automatiko bat martxan dago.",
+        "offline_retry": "Berriro saiatu"
+    },
+    "screen_picker": {
+        "title": "Pantaila partekatzea | BloumeChat",
+        "heading": "Zer partekatu hautatzea",
+        "screens": "Pantailak",
+        "windows": "Leihoak",
+        "share": "Partekatu",
+        "cancel": "Ezeztatu",
+        "loading": "Iturriak kargatzen...",
+        "noSources": "Iturri eskuragarririk ez dago."
+    },
+    "update": {
+        "title": "Eguneratzea | Bloumechat",
+        "system_update": "Sistemaren eguneratzea",
+        "checking": "Egiaztatzen...",
+        "available": "Eguneratzea!",
+        "uptodate": "Eguneratuta",
+        "downloading": "Jaistea",
+        "ready": "Instalatzeko prest",
+        "error": "Ai!",
+        "general_title": "Eguneratzeak",
+        "checking_desc": "Gure zerbitzariak Bloumechat-ren azken bertsioaren bila egiaztatzen ari gara.",
+        "available_desc": "Bloumechat-en ({{version}}-en) bertsio berri bat eskuragarri dago.",
+        "uptodate_desc": "Zorionak! Bloumechat-ren azken bertsioa erabiltzen ari zara.",
+        "downloading_desc": "Fitxategi berriak berreskuratzen... Mesedez, ez itxi aplikazioa.",
+        "ready_desc": "Dena prest dago! Eguneratzea instalatzeko, sakatu beheko botoia.",
+        "idle_desc": "Eguneratu zure aplikazioa azken ezaugarriak gozatzeko.",
+        "restart_button": "Berriro hasi eta instalatu",
+        "check_button": "Orain egiaztatu",
+        "download_button": "Eguneratzea deskargatu",
+        "recheck_button": "Berrikusi",
+        "ignore_button": "Oraindik alde batera utzi",
+        "footer": "BLOUME SAS • 2026an sortua",
+        "bar_ready": "{{version}} eguneratzea prest dago. Mesedez, berrabiarazi instalatzeko."
+    },
+    "externalLink": {
+        "title": "Kanpoko esteka bat ireki?",
+        "message": "Esteka hau zure nabigatzailean irekiko da (zure lehenetsitako nabigatzailean edo dagoeneko irekita dagoen leiho batean).",
+        "openButton": "Irekita",
+        "cancelButton": "Ezeztatu",
+        "scanning": "Esteka aztertzen…",
+        "verdictSafe": "Ez da mehatxu ezagunik detektatu.",
+        "verdictSuspicious": "Abisua: webgune honek phishing-gune bat izan daiteke edo malwarea izan dezake.",
+        "verdictMalicious": "Abisua: webgune hau kaltegarritzat markatu da.",
+        "trustButton": "Irekita egon eta fidatu",
+        "openAnywayButton": "Ireki hala ere"
+    },
+    "tray": {
+        "trayOpen": "Ireki BloumeChat",
+        "trayAutoLaunch": "Abiaraztean exekutatu",
+        "trayCheckUpdates": "Eguneratzeak egiaztatu (Denda)",
+        "trayReload": "Kargatu berriro",
+        "trayQuit": "Irten",
+        "trayNotice": "BloumeChat atzealdean exekuzitzen jarraitzen du. Ikonan klik egin berriro irekitzeko.",
+        "trayMuteMic": "Isilarazi mikrofonoa",
+        "trayUnmuteMic": " piztu mikrofonoa",
+        "trayDeafen": "Isilarazi soinua",
+        "trayUndeafen": "Itzali den soinua berriro piztu",
+        "trayInstallUpdate": "Eguneratzeko berrabiarazi ({{version}})"
+    },
+    "splash": {
+        "title": "BloumeChat",
+        "starting": "Hasi gaitezen…",
+        "downloadingTitle": "Eguneratu BloumeChat",
+        "downloadingDetail": "Jaisten ari da… {{percent}} %",
+        "versions": "{{from}} → {{to}}",
+        "installingTitle": "Eguneratzea instalatzen",
+        "installingHint": "BloumeChat automatikoki berrabiaraziko da.",
+        "errorTitle": "Eguneratzea huts egin du",
+        "errorHint": "Egiaztatu zure konexioa. Uneko bertsioa erabiltzen jarrai dezakezu.",
+        "continue": "Jarraitu",
+        "retry": "Berriro saiatu"
+    }
+}
