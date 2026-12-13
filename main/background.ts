@@ -17,7 +17,10 @@ import {
   initPermissions,
   initTray,
   initUpdater,
-  initBadge,
+  initAppIcon,
+  setIconTheme,
+  setIconPremium,
+  refreshIcons,
   registerIpcHandlers,
   checkForUpdatesNow,
   installUpdateNow,
@@ -30,6 +33,7 @@ import { setAppQuitting } from "./services/app-state";
 import {
   showSplash,
   closeSplash,
+  splashRemainingMs,
   setSplashState,
   waitForSplashContinue,
   runLaunchSequence,
@@ -129,7 +133,9 @@ async function start() {
   const trayIconPath = resourcePath(
     process.platform === "win32" ? "icon.ico" : "icon.png",
   );
-  initBadge(trayIconPath);
+  initAppIcon(getAppIconPath(), resourcePath("mascot-premium.png"));
+  setIconTheme(settingsStore.get("accountTheme", null));
+  setIconPremium(settingsStore.get("accountPremium", false) === true);
   prewarmBadgeCache();
 
   if (app.isPackaged && isProd) {
@@ -204,6 +210,11 @@ async function start() {
   let launchGateOpen = startHidden; // hidden starts have no splash and no gate
   const reveal = () => {
     if (revealed || win.isDestroyed() || !painted || !launchGateOpen) return;
+    const remaining = splashRemainingMs();
+    if (remaining > 0) {
+      setTimeout(reveal, remaining);
+      return;
+    }
     revealed = true;
     if (settingsStore.get("wasMaximized", false)) win.maximize();
     if (!startHidden) win.show();
@@ -231,6 +242,10 @@ async function start() {
     setAutoLaunch,
     setAppQuitting,
   );
+  // Themed icon from the start, and again whenever the window comes back (Windows drops overlays).
+  refreshIcons(win, getTray());
+  win.on("show", () => refreshIcons(win, getTray()));
+  win.on("restore", () => refreshIcons(win, getTray()));
   applyJumpList();
 
   registerIpcHandlers(
