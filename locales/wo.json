@@ -1,0 +1,82 @@
+{
+    "home": {
+        "loading": "Yebbi BloumeChat...",
+        "back": "Bi jiitu",
+        "forward": "Li ci topp",
+        "offline_title": "Mënuloo jookkoo ak BloumeChat",
+        "offline_desc": "Xoolal sa koneksiyoŋ internet. Moo ngiy jéemaaat boppam.",
+        "offline_retry": "Jéemaat"
+    },
+    "screen_picker": {
+        "title": "Séddoo ekran | BloumeChat",
+        "heading": "Tànn li ñu war a séddoo",
+        "screens": "Ekran yi",
+        "windows": "Pencuër",
+        "share": "Séddoo",
+        "cancel": "Dindi",
+        "loading": "Yebbi ay source...",
+        "noSources": "Amul benn cëslaay."
+    },
+    "update": {
+        "title": "Yeesal | Bloumechat",
+        "system_update": "Yeesalu sistem bi",
+        "checking": "Di seet...",
+        "available": "Yeesal!",
+        "uptodate": "Ci jamono jii",
+        "downloading": "Yebbi",
+        "ready": "Paré ngir samp",
+        "error": "Ay waay!",
+        "general_title": "Yeesal yi",
+        "checking_desc": "Ñu ngiy seet sunuy serwëer ngir gis wersiyoŋ bu mujj bi ci Bloumechat.",
+        "available_desc": "Am na wersiyoŋ bu bees bu Bloumechat ({{version}}).",
+        "uptodate_desc": "Mbañ! Yaay jëfandikoo wersiyoŋ bu mujj bi ci Bloumechat.",
+        "downloading_desc": "Muy jële ay fisiye yu bees... Buleen tëj aplikasion bi.",
+        "ready_desc": "Lépp pare na! Bësal butoŋ bi ci suuf ngir samp yeesal gi.",
+        "idle_desc": "Yeesal sa aplikasioŋ ngir mën a jëfandikoo solo yu yees yi.",
+        "restart_button": "Delloosi te samp",
+        "check_button": "Seetal léegi",
+        "download_button": "Yebbil yeesal gi",
+        "recheck_button": "Seetlaat bu baax",
+        "ignore_button": "Bàyyil léegi",
+        "footer": "BLOUME SAS • Sosoon ci atum 2026",
+        "bar_ready": "Yeesal {{version}} bi pare na. Ngalax, taalatal sa aparey ngir samp ko."
+    },
+    "externalLink": {
+        "title": "Ubbi lëkkalekaay bi ci biti?",
+        "message": "Lëkkalekaay bii dina ubbeeku ci sa joowukaay (ci sa joowukaay bu ñu tëral walla ci palanteer bu ubbeeku ba noppi).",
+        "openButton": "Ubbi",
+        "cancelButton": "Dindi",
+        "scanning": "Ñu ngiy seet lëkkalekaay bi…",
+        "verdictSafe": "Amul benn xët-xët buñ xam buñ gis.",
+        "verdictSuspicious": "Moytul: daluweb bii mën na nekk daluwebu nax (phishing) walla mu am ay program yu bon.",
+        "verdictMalicious": "Aartu: Dal bii dañu ko jàppee ne dafa bon.",
+        "trustButton": "Ubbi sa xol te wóolu",
+        "openAnywayButton": "Ubbi ko rekk"
+    },
+    "tray": {
+        "trayOpen": "Ubbi BloumeChat",
+        "trayAutoLaunch": "Doxal ci ubbité",
+        "trayCheckUpdates": "Seetal yeesal yi (Butik)",
+        "trayReload": "Duggalaat",
+        "trayQuit": "Génn",
+        "trayNotice": "BloumeChat dafa wéy di dox ci ginnaaw. Bësal ci màndarga bi ngir ubbiwaat ko.",
+        "trayMuteMic": "Noppil mikoro bi",
+        "trayUnmuteMic": "Tàllal mikoro bi",
+        "trayDeafen": "Dëkkël kàddu gi",
+        "trayUndeafen": "Tëggalaat son bi",
+        "trayInstallUpdate": "Delloosi ngir yeesal ({{version}})"
+    },
+    "splash": {
+        "title": "BloumeChat",
+        "starting": "Nañu tàmbali…",
+        "downloadingTitle": "Yeesal BloumeChat",
+        "downloadingDetail": "Yebbi... {{percent}} %",
+        "versions": "{{from}} → {{to}}",
+        "installingTitle": "Duggal yeesal gi",
+        "installingHint": "BloumeChat dina tàmbliwaat boppam.",
+        "errorTitle": "Yeesal gi jàllul",
+        "errorHint": "Seetal sa koneksiyoŋ. Mën ngaa wéy di jëfandikoo wersiyoŋ bii fi nekk.",
+        "continue": "Wéyal",
+        "retry": "Jéemaat"
+    }
+}
