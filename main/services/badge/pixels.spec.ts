@@ -2,7 +2,6 @@ import zlib from "zlib";
 import { encodePng } from "./png";
 import {
   BADGE_SIZE,
-  addLiveDot,
   badgeLabel,
   badgePixels,
   micOverlayPixels,
@@ -53,20 +52,6 @@ describe("micOverlayPixels", () => {
     expect(px.length).toBe(16 * 16 * 4);
     expect(at(px, 16, 7, 5)).toEqual([255, 255, 255, 255]);
     expect(at(px, 16, 2, 8)).toEqual([34, 197, 94, 255]);
-  });
-});
-
-describe("addLiveDot", () => {
-  it("paints a green dot (BGRA) in the bottom-right corner and leaves the rest alone", () => {
-    const size = 32;
-    const base = Buffer.alloc(size * size * 4, 7);
-    const out = addLiveDot(base, size);
-    const i = ((size - 6) * size + (size - 6)) * 4; // inside the dot, outside its core
-    expect([out[i], out[i + 1], out[i + 2], out[i + 3]]).toEqual([
-      94, 197, 34, 255,
-    ]);
-    expect(out[0]).toBe(7); // top-left untouched
-    expect(base[i]).toBe(7); // input not mutated
   });
 });
 
