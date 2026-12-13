@@ -1,0 +1,82 @@
+{
+    "home": {
+        "loading": "Po ngarkohet BloumeChat...",
+        "back": "Paraprak",
+        "forward": "Më pas",
+        "offline_title": "Nuk mund të kontaktohet BloumeChat",
+        "offline_desc": "Ju lutemi kontrolloni lidhjen tuaj me internetin. Një përpjekje automatike përsëritjeje është në zhvillim.",
+        "offline_retry": "Provo përsëri"
+    },
+    "screen_picker": {
+        "title": "Ndajimi i ekranit | BloumeChat",
+        "heading": "Zgjedhja e asaj që do të ndani",
+        "screens": "Ekranet",
+        "windows": "Dritare",
+        "share": "Ndaj",
+        "cancel": "Shfuqizo",
+        "loading": "Po ngarkohen burimet...",
+        "noSources": "Nuk ka burime të disponueshme."
+    },
+    "update": {
+        "title": "Përditësim | Bloumechat",
+        "system_update": "Përditësimi i sistemit",
+        "checking": "Po kontrollon...",
+        "available": "Përditësim!",
+        "uptodate": "Përditësuar",
+        "downloading": "Shkarko",
+        "ready": "Gati për instalim",
+        "error": "Ups!",
+        "general_title": "Përditësime",
+        "checking_desc": "Po kontrollojmë serverët tanë për versionin më të fundit të Bloumechat.",
+        "available_desc": "Një version i ri i Bloumechat ({{version}}) është i disponueshëm.",
+        "uptodate_desc": "Urime! Ju po përdorni versionin më të fundit të Bloumechat.",
+        "downloading_desc": "Po merren skedarë të rinj... Ju lutemi mos e mbyllni aplikacionin.",
+        "ready_desc": "Gjithçka është gati! Klikoni butonin më poshtë për të instaluar përditësimin.",
+        "idle_desc": "Mbani aplikacionin tuaj të përditësuar për të shijuar veçoritë më të fundit.",
+        "restart_button": "Rinisni dhe instaloni",
+        "check_button": "Kontrollo tani",
+        "download_button": "Shkarko përditësimin",
+        "recheck_button": "Kontrollo dy herë",
+        "ignore_button": "Injoroni për tani",
+        "footer": "BLOUME SAS • E themeluar në vitin 2026",
+        "bar_ready": "Azhurnimi {{version}} është gati. Ju lutemi rinisni për ta instaluar."
+    },
+    "externalLink": {
+        "title": "Të hapësh një lidhje të jashtme?",
+        "message": "Ky lidhje do të hapet në shfletuesin tuaj (ose në shfletuesin tuaj të paracaktuar, ose në një dritare që tashmë është e hapur).",
+        "openButton": "Hapur",
+        "cancelButton": "Shfuqizo",
+        "scanning": "Analizimi i lidhjes…",
+        "verdictSafe": "Nuk u zbuluan kërcënime të njohura.",
+        "verdictSuspicious": "Kujdes: ky uebsajt mund të jetë një faqe phishing ose të përmbajë malware.",
+        "verdictMalicious": "Kujdes: ky uebsajt është shënuar si i dëmshëm.",
+        "trustButton": "Ji i hapur dhe beso",
+        "openAnywayButton": "Hape gjithsesi"
+    },
+    "tray": {
+        "trayOpen": "Hape BloumeChat",
+        "trayAutoLaunch": "Ekzekuto në nisje",
+        "trayCheckUpdates": "Kontrolloni për përditësime (Dyqan)",
+        "trayReload": "Rikariko",
+        "trayQuit": "Dalja",
+        "trayNotice": "BloumeChat vazhdon të funksionojë në sfond. Klikoni në ikonë për ta rihapur.",
+        "trayMuteMic": "Zhduk mikrofonin",
+        "trayUnmuteMic": "Ndizni mikrofonin",
+        "trayDeafen": "Zhduke zërin",
+        "trayUndeafen": "Rihapni tingullin",
+        "trayInstallUpdate": "Rinisni për të përditësuar ({{version}})"
+    },
+    "splash": {
+        "title": "BloumeChat",
+        "starting": "Le të fillojmë…",
+        "downloadingTitle": "Përditëso në BloumeChat",
+        "downloadingDetail": "Po shkarkohet… {{percent}} %",
+        "versions": "{{from}} → {{to}}",
+        "installingTitle": "Instalimi i përditësimit",
+        "installingHint": "BloumeChat do të rifillojë automatikisht.",
+        "errorTitle": "Përditësimi dështoi",
+        "errorHint": "Kontrolloni lidhjen tuaj. Mund të vazhdoni të përdorni versionin aktual.",
+        "continue": "Vazhdo",
+        "retry": "Provo përsëri"
+    }
+}
