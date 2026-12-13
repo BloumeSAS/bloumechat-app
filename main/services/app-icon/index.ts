@@ -54,7 +54,14 @@ export function buildAppIcon(inCall: boolean): Electron.NativeImage | null {
 export function createThemeOverlay(): Electron.NativeImage | null {
   if (!themeColor) return null;
   const size = 16;
-  const pixels = drawDot(Buffer.alloc(size * size * 4), size, 8, 8, 7, themeColor);
+  const pixels = drawDot(
+    Buffer.alloc(size * size * 4),
+    size,
+    8,
+    8,
+    7,
+    themeColor,
+  );
   return nativeImage.createFromBitmap(pixels, { width: size, height: size });
 }
 
