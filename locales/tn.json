@@ -1,0 +1,82 @@
+{
+    "home": {
+        "loading": "Go laotsa BloumeChat...",
+        "back": "Pele",
+        "forward": "Se se latelang",
+        "offline_title": "Ga go kgonege go ikgolaganya le BloumeChat",
+        "offline_desc": "Tsweetswee tlhatlhoba kgokagano ya gago ya inthanete. Go lekelediwa gape ka boyone.",
+        "offline_retry": "Leka gape"
+    },
+    "screen_picker": {
+        "title": "Go abelana sekerine | BloumeChat",
+        "heading": "Go tlhopha se o se abelanang",
+        "screens": "Ditshwantsho",
+        "windows": "Difensetere",
+        "share": "Abelana",
+        "cancel": "Hlakola",
+        "loading": "Go laisolwa metswedi...",
+        "noSources": "Ga gona metswedi e e leng teng."
+    },
+    "update": {
+        "title": "Ntšhwafatso | Bloumechat",
+        "system_update": "Ntšhwafatso ya thulaganyo",
+        "checking": "Go tlhatlhoba...",
+        "available": "Ntšhwafatso!",
+        "uptodate": "Go fitlha jaanong",
+        "downloading": "Kopolola",
+        "ready": "E siametse go tsenngwa",
+        "error": "Ao!",
+        "general_title": "Dintšhwafatso",
+        "checking_desc": "Re tlhatlhoba di-server tsa rona go bona kgatiso ya bosheng ya Bloumechat.",
+        "available_desc": "Mofuta o mosha wa Bloumechat ({{version}}) o teng.",
+        "uptodate_desc": "Ditebogo! O dirisa kgatiso ya bosheng ya Bloumechat.",
+        "downloading_desc": "Go tsaya difaele tse disha... Tsweetswee se tswaleng porokeramo.",
+        "ready_desc": "Sengwe le sengwe se siametse! Tobetsa konopo e e kwa tlase go tsenya ntšhwafatso.",
+        "idle_desc": "Nna o ntšhafatsa app ya gago gore o itumelele dikarolo tsa bosheng.",
+        "restart_button": "Simolola gape le go tsenya",
+        "check_button": "Tlhola jaanong",
+        "download_button": "Kopolola ntšhwafatso",
+        "recheck_button": "Tlhatlhoba gape",
+        "ignore_button": "Itlhokomolose ga jaana",
+        "footer": "BLOUME SAS • E tlhomilwe ka 2026",
+        "bar_ready": "Ntšhwafatso ya {{version}} e siametse. Tsweetswee simolola sesha go e tsenya."
+    },
+    "externalLink": {
+        "title": "Bula kgolagano ya kwa ntle?",
+        "message": "Kgolagano eno e tla bulwa mo sebatling sa gago (e ka nna mo sebatling sa gago se se tlwaelegileng kgotsa mo letlapeng le le setseng le butswe).",
+        "openButton": "Bula",
+        "cancelButton": "Hlakola",
+        "scanning": "Go sekaseka kgolagano…",
+        "verdictSafe": "Ga go na ditshosetso tse di itsegeng tse di fitlhetsweng.",
+        "verdictSuspicious": "Tlhagiso: Webosaete eno e ka tswa e le ya boferefere kgotsa e na le malware.",
+        "verdictMalicious": "Tlhagiso: Webosaete eno e supilwe e le kotsi.",
+        "trustButton": "Bula pelo mme o tshepe",
+        "openAnywayButton": "Bula fela le fa go ntse jalo"
+    },
+    "tray": {
+        "trayOpen": "Bula BloumeChat",
+        "trayAutoLaunch": "Tshameka fa go simololwa",
+        "trayCheckUpdates": "Tlhola diintšhwafatso (Lebenkele)",
+        "trayReload": "Tshela gape",
+        "trayQuit": "Tswa",
+        "trayNotice": "BloumeChat e tswelela go bereka kwa morago. Tobetsa letshwao go le bula gape.",
+        "trayMuteMic": "Didimatsa maekerofounu",
+        "trayUnmuteMic": "Bulela maekerofounu",
+        "trayDeafen": "Didimatsa modumo",
+        "trayUndeafen": "Busetsa modumo gape",
+        "trayInstallUpdate": "Simolola gape go ntšhwafatsa ({{version}})"
+    },
+    "splash": {
+        "title": "BloumeChat",
+        "starting": "A re simololeng…",
+        "downloadingTitle": "Ntšhwafatsa go BloumeChat",
+        "downloadingDetail": "Go folosa… {{percent}} %",
+        "versions": "{{from}} → {{to}}",
+        "installingTitle": "Go tsenya ntšhwafatso",
+        "installingHint": "BloumeChat e tla simolola gape ka boyone.",
+        "errorTitle": "Ntšhwafatso e paletswe",
+        "errorHint": "Tlhola kgolagano ya gago. O ka tswelela go dirisa kgatiso e e leng teng.",
+        "continue": "Tswelela pele",
+        "retry": "Leka gape"
+    }
+}
