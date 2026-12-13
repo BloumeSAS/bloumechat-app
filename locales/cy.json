@@ -1,0 +1,82 @@
+{
+    "home": {
+        "loading": "Llwytho BloumeChat...",
+        "back": "Blaenorol",
+        "forward": "nesaf",
+        "offline_title": "Analluog i gysylltu â BloumeChat",
+        "offline_desc": "Gwiriwch eich cysylltiad rhyngrwyd. Mae ailgais awtomatig ar y gweill.",
+        "offline_retry": "Ceisio eto"
+    },
+    "screen_picker": {
+        "title": "Rhannu sgrin | BloumeChat",
+        "heading": "Dewis beth i'w rannu",
+        "screens": "Sgriniau",
+        "windows": "Ffenestri",
+        "share": "Rhannu",
+        "cancel": "Canslo",
+        "loading": "Llwytho ffynonellau...",
+        "noSources": "Dim ffynonellau ar gael."
+    },
+    "update": {
+        "title": "Diweddariad | Bloumechat",
+        "system_update": "Diweddariad system",
+        "checking": "Gwirio...",
+        "available": "Diweddariad!",
+        "uptodate": "Yn gyfredol",
+        "downloading": "Lawrlwytho",
+        "ready": "Yn barod i'w osod",
+        "error": "Wps!",
+        "general_title": "Diweddariadau",
+        "checking_desc": "Rydym yn gwirio ein gweinyddion am fersiwn ddiweddaraf Bloumechat.",
+        "available_desc": "Mae fersiwn newydd o Bloumechat ({{version}}) ar gael.",
+        "uptodate_desc": "Llongyfarchiadau! Rydych chi'n defnyddio'r fersiwn ddiweddaraf o Bloumechat.",
+        "downloading_desc": "Adalw ffeiliau newydd... Peidiwch â chau'r rhaglen, os gwelwch yn dda.",
+        "ready_desc": "Mae popeth yn barod! Cliciwch y botwm isod i osod y diweddariad.",
+        "idle_desc": "Cadwch eich ap yn gyfredol i fwynhau'r nodweddion diweddaraf.",
+        "restart_button": "Ailgychwyn a gosod",
+        "check_button": "Gwiriwch nawr",
+        "download_button": "Lawrlwythwch y diweddariad",
+        "recheck_button": "Gwirio eto",
+        "ignore_button": "Anwybyddu am y tro",
+        "footer": "BLOUME SAS • Sefydlwyd yn 2026",
+        "bar_ready": "Mae'r diweddariad {{version}} yn barod. Ailgychwynnwch i'w osod."
+    },
+    "externalLink": {
+        "title": "Agor dolen allanol?",
+        "message": "Bydd y ddolen hon yn agor yn eich porwr (naill ai eich porwr diofyn neu ffenestr sydd eisoes ar agor).",
+        "openButton": "Agored",
+        "cancelButton": "Canslo",
+        "scanning": "Yn dadansoddi'r ddolen…",
+        "verdictSafe": "Ni chanfuwyd unrhyw fygythiadau hysbys.",
+        "verdictSuspicious": "Rhybudd: gall y wefan hon fod yn wefan gwe-rwydo neu gynnwys meddalwedd faleisus.",
+        "verdictMalicious": "Rhybudd: mae'r wefan hon wedi'i nodi fel un maleisus.",
+        "trustButton": "Bydd yn agored a chyda ffydd",
+        "openAnywayButton": "Agor e beth bynnag"
+    },
+    "tray": {
+        "trayOpen": "Agor BloumeChat",
+        "trayAutoLaunch": "Rhedeg wrth gychwyn",
+        "trayCheckUpdates": "Gwirio am ddiweddariadau (Stor)",
+        "trayReload": "Ailgodi",
+        "trayQuit": "Allan",
+        "trayNotice": "Mae BloumeChat yn parhau i redeg yn y cefndir. Cliciwch ar yr eicon i'w ailagor.",
+        "trayMuteMic": "Tawelu'r meicroffon",
+        "trayUnmuteMic": "Trowch y meicroffon ymlaen",
+        "trayDeafen": "Tawelu'r sain",
+        "trayUndeafen": "Trowch y sain yn ôl ymlaen",
+        "trayInstallUpdate": "Ailgychwyn i ddiweddaru ({{version}})"
+    },
+    "splash": {
+        "title": "BloumeChat",
+        "starting": "Gadewch i ni ddechrau…",
+        "downloadingTitle": "Diweddariad i BloumeChat",
+        "downloadingDetail": "Lawrlwytho… {{percent}} %",
+        "versions": "{{from}} → {{to}}",
+        "installingTitle": "Gosod y diweddariad",
+        "installingHint": "Bydd BloumeChat yn ailgychwyn yn awtomatig.",
+        "errorTitle": "Methodd y diweddariad",
+        "errorHint": "Gwiriwch eich cysylltiad. Gallwch barhau i ddefnyddio'r fersiwn bresennol.",
+        "continue": "Parhau",
+        "retry": "Ceisio eto"
+    }
+}
