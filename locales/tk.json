@@ -1,0 +1,82 @@
+{
+    "home": {
+        "loading": "Ýükläp BloumeChat...",
+        "back": "Öňki",
+        "forward": "Indiki",
+        "offline_title": "BloumeChat bilen habarlaşyp bolmady",
+        "offline_desc": "Internet baglanyşygyňyzy barlaň. Awtomatiki gaýtadan synanyşyk dowam edýär.",
+        "offline_retry": "Täzeden synanyş"
+    },
+    "screen_picker": {
+        "title": "Ekran paýlaşmak | BloumeChat",
+        "heading": "Paýlaşjak zady saýlamak",
+        "screens": "Ekranlar",
+        "windows": "Windows",
+        "share": "Paýlaş",
+        "cancel": "Bygatlamak",
+        "loading": "Çeşmeleri ýükleýär...",
+        "noSources": "Çeşmeler ýok."
+    },
+    "update": {
+        "title": "Täzelik | Bloumechat",
+        "system_update": "Ulgamyň täzelenmesi",
+        "checking": "Barlaýar...",
+        "available": "Täzelik!",
+        "uptodate": "Häzirki wagt",
+        "downloading": "Ýüklä",
+        "ready": "Gurnamaga taýýar",
+        "error": "Wah!",
+        "general_title": "Täzelikler",
+        "checking_desc": "Biz Bloumechat-iň iň soňky wersiýasyny serverlerimizde barlaýarys.",
+        "available_desc": "Bloumechat-iň ({{version}}-iň) täze wersiýasy elýeterli.",
+        "uptodate_desc": "Gutly bolsun! Siz Bloumechat-iň iň soňky wersiýasyny ulanýarsyňyz.",
+        "downloading_desc": "Täze faýllary alýar... Programmany ýapmaň.",
+        "ready_desc": "Her zat taýýar! Täzelenişi gurnamak üçin aşakdaky düwmä basyň.",
+        "idle_desc": "Iň soňky aýratynlyklardan peýdalanmak üçin programmyňyzy hemişe täzeläň.",
+        "restart_button": "Täzeden işe giriziň we gurnap goýuň",
+        "check_button": "Häzir barlaň",
+        "download_button": "Täzelenişi ýükläň",
+        "recheck_button": "Ýene bir gezek barlag",
+        "ignore_button": "Häzirlikçe ünsden düşür",
+        "footer": "BLOUME SAS • 2026-njy ýylda esaslandyryldy",
+        "bar_ready": "{{version}} täzelenmesi taýýar. Ony gurnamak üçin ulgamy gaýtadan işe giriziň."
+    },
+    "externalLink": {
+        "title": "Daşarky baglanyşygy açmak?",
+        "message": "Bu baglanyşyk brauzeriňizde (ýa-da standart brauzeriňizde ýa-da eýýäm açylan penjiräde) açylar.",
+        "openButton": "Açyk",
+        "cancelButton": "Bygatlamak",
+        "scanning": "Baglanyşygy seljerýärin…",
+        "verdictSafe": "Mälim howp-hatarlar anyklanmady.",
+        "verdictSuspicious": "Duýduryş: bu web sahypasy phishing sahypasy bolup biler ýa-da zyýanly programma içerip biler.",
+        "verdictMalicious": "Duýduryş: bu web sahypasy zyýanly diýip bellendi.",
+        "trustButton": "Açyk bol we ynan",
+        "openAnywayButton": "Ony şonda-da aç"
+    },
+    "tray": {
+        "trayOpen": "BloumeChat aç",
+        "trayAutoLaunch": "Işga düşende işledin",
+        "trayCheckUpdates": "Täzelenmeleri barlaň (Dükkan)",
+        "trayReload": "Gaýtadan doldurmak",
+        "trayQuit": "Çykmak",
+        "trayNotice": "BloumeChat fon režiminde işlemegini dowam etdirýär. Ony gaýtadan açmak üçin ikonka basyň.",
+        "trayMuteMic": "Mikrofony sessizleşdiriň",
+        "trayUnmuteMic": "Mikrofony ýak",
+        "trayDeafen": "Sesini öçür",
+        "trayUndeafen": "Sesini gaýtadan ýak",
+        "trayInstallUpdate": "Täzelenmek üçin gaýtadan başlamak ({{version}})"
+    },
+    "splash": {
+        "title": "BloumeChat",
+        "starting": "Başlalyň…",
+        "downloadingTitle": "BloumeChat-e täzelik",
+        "downloadingDetail": "Ýükläp… {{percent}} %",
+        "versions": "{{from}} → {{to}}",
+        "installingTitle": "Täzelenişi gurnamak",
+        "installingHint": "BloumeChat awtomatik täzeden işe girer.",
+        "errorTitle": "Täzeleniş şowsuz boldy",
+        "errorHint": "Baglanşygyňyzy barlaň. Häzirki wersiýany ulanmagy dowam etdirip bilersiňiz.",
+        "continue": "Dowam et",
+        "retry": "Täzeden synanyş"
+    }
+}
