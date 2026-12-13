@@ -1,0 +1,82 @@
+{
+    "home": {
+        "loading": "Įkeliama BloumeChat...",
+        "back": "Ankstesnis",
+        "forward": "Toliau",
+        "offline_title": "Nepavyko susisiekti su BloumeChat",
+        "offline_desc": "Patikrinkite savo interneto ryšį. Vyksta automatinis pakartotinis bandymas.",
+        "offline_retry": "Pabandyti dar kartą"
+    },
+    "screen_picker": {
+        "title": "Ekrano dalijimasis | BloumeChat",
+        "heading": "Pasirinkti, ką pasidalinti",
+        "screens": "Ekranai",
+        "windows": "Langai",
+        "share": "Dalintis",
+        "cancel": "Atšaukti",
+        "loading": "Įkeliami šaltiniai...",
+        "noSources": "Šaltinių nėra."
+    },
+    "update": {
+        "title": "Atnaujinimas | Bloumechat",
+        "system_update": "Sistemos atnaujinimas",
+        "checking": "Tikrinama...",
+        "available": "Atnaujinimas!",
+        "uptodate": "Atnaujinta",
+        "downloading": "Atsisiuntimas",
+        "ready": "Paruošta montavimui",
+        "error": "Oi!",
+        "general_title": "Atnaujinimai",
+        "checking_desc": "Mūsų serveriuose ieškome naujausios Bloumechat versijos.",
+        "available_desc": "Pasirodė nauja Bloumechat ({{version}}) versija.",
+        "uptodate_desc": "Sveikiname! Jūs naudojate naujausią Bloumechat versiją.",
+        "downloading_desc": "Įkeliami nauji failai... Neuždarykite programos.",
+        "ready_desc": "Viskas paruošta! Spustelėkite žemiau esantį mygtuką, kad įdiegtumėte atnaujinimą.",
+        "idle_desc": "Nuolat atnaujinkite savo programą, kad galėtumėte naudotis naujausiomis funkcijomis.",
+        "restart_button": "Perkrauti ir įdiegti",
+        "check_button": "Patikrinti dabar",
+        "download_button": "Atsisiųsti atnaujinimą",
+        "recheck_button": "Dar kartą patikrinti",
+        "ignore_button": "Kol kas ignoruoti",
+        "footer": "BLOUME SAS • Įkurta 2026 m.",
+        "bar_ready": "Atnaujinimas {{version}} yra paruoštas. Norėdami jį įdiegti, perkraukite kompiuterį."
+    },
+    "externalLink": {
+        "title": "Atidaryti išorinę nuorodą?",
+        "message": "Ši nuoroda bus atidaryta jūsų naršyklėje (numatytojoje arba jau atidarytame lange).",
+        "openButton": "Atidaryti",
+        "cancelButton": "Atšaukti",
+        "scanning": "Vykdoma nuorodos analizė…",
+        "verdictSafe": "Nenustatyta jokių žinomų grėsmių.",
+        "verdictSuspicious": "Įspėjimas: ši svetainė gali būti sukčiavimo ar kenkėjiškos programos svetainė.",
+        "verdictMalicious": "Pavojus: ši svetainė pranešta kaip kenkėjiška.",
+        "trustButton": "Atvirumas ir pasitikėjimas",
+        "openAnywayButton": "Vis tiek atidaryti"
+    },
+    "tray": {
+        "trayOpen": "Atidaryti BloumeChat",
+        "trayAutoLaunch": "Paleisti paleidžiant sistemą",
+        "trayCheckUpdates": "Patikrinti atnaujinimus („Store“)",
+        "trayReload": "Įkrauti",
+        "trayQuit": "Išeiti",
+        "trayNotice": "BloumeChat toliau veikia fone. Spustelėkite piktogramą, kad vėl atidarytumėte.",
+        "trayMuteMic": "Išjungti mikrofoną",
+        "trayUnmuteMic": "Įjungti mikrofoną",
+        "trayDeafen": "Išjungti garsą",
+        "trayUndeafen": "Vėl įjungti garsą",
+        "trayInstallUpdate": "Perkraukite, kad atnaujintumėte ({{version}})"
+    },
+    "splash": {
+        "title": "BloumeChat",
+        "starting": "Pradžia…",
+        "downloadingTitle": "BloumeChat atnaujinimas",
+        "downloadingDetail": "Atsisiuntimas… {{percent}} %",
+        "versions": "{{from}} → {{to}}",
+        "installingTitle": "Atnaujinimo įdiegimas",
+        "installingHint": "BloumeChat bus automatiškai paleistas iš naujo.",
+        "errorTitle": "Atnaujinti neįmanoma",
+        "errorHint": "Patikrink savo prisijungimą. Gali tęsti naudodamasis dabartine versija.",
+        "continue": "Tęsti",
+        "retry": "Pabandyti dar kartą"
+    }
+}
