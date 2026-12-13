@@ -1,0 +1,82 @@
+{
+    "home": {
+        "loading": "Chaje BloumeChat...",
+        "back": "Anvan",
+        "forward": "Apre",
+        "offline_title": "Enkapab kontakte BloumeChat",
+        "offline_desc": "Tanpri tcheke koneksyon entènèt ou. Yon rekou otomatik ap fèt.",
+        "offline_retry": "Eseye ankò"
+    },
+    "screen_picker": {
+        "title": "Pataj ekran | BloumeChat",
+        "heading": "Chwazi sa pou pataje",
+        "screens": "Ekran",
+        "windows": "Windows",
+        "share": "Pataje",
+        "cancel": "Anile",
+        "loading": "Chaje sous yo...",
+        "noSources": "Pa gen sous ki disponib."
+    },
+    "update": {
+        "title": "Mizajou | Bloumechat",
+        "system_update": "Mizajou sistèm",
+        "checking": "Ap verifye...",
+        "available": "Mizajou!",
+        "uptodate": "Ajou",
+        "downloading": "Telechaje",
+        "ready": "Pare pou enstale",
+        "error": "Oups!",
+        "general_title": "Mizajou",
+        "checking_desc": "N ap tcheke sèvè nou yo pou dènye vèsyon Bloumechat.",
+        "available_desc": "Yon nouvo vèsyon Bloumechat ({{version}}) disponib.",
+        "uptodate_desc": "Felisitasyon! Ou ap itilize dènye vèsyon Bloumechat.",
+        "downloading_desc": "Ap chèche nouvo fichye... Tanpri pa fèmen aplikasyon an.",
+        "ready_desc": "Tout bagay pare! Klike sou bouton ki anba a pou enstale mizajou a.",
+        "idle_desc": "Kenbe aplikasyon ou ajou pou w ka jwi dènye fonksyonalite yo.",
+        "restart_button": "Rekòmanse epi Enstale",
+        "check_button": "Tcheke kounye a",
+        "download_button": "Telechaje mizajou a",
+        "recheck_button": "Tcheke ankò",
+        "ignore_button": "Inegore pou kounye a",
+        "footer": "BLOUME SAS • Etabli an 2026",
+        "bar_ready": "Mizajou {{version}} la pare. Tanpri rekòmanse pou enstale li."
+    },
+    "externalLink": {
+        "title": "Ouvri yon lyen ekstèn?",
+        "message": "Lyen sa a pral louvri nan navigatè ou (swa navigatè pa defo ou a oswa yon fenèt ki deja louvri).",
+        "openButton": "Ouvè",
+        "cancelButton": "Anile",
+        "scanning": "Analize lyen an…",
+        "verdictSafe": "Pa gen okenn menas ki detekte.",
+        "verdictSuspicious": "Avètisman: sitwèb sa a ka yon sitwèb fouchaj oswa li ka gen malveyan.",
+        "verdictMalicious": "Avètisman: yo make sitwèb sa a kòm malveyan.",
+        "trustButton": "Dwe ouvè epi fè konfyans",
+        "openAnywayButton": "Ouvri l kanmenm"
+    },
+    "tray": {
+        "trayOpen": "Ouvri BloumeChat",
+        "trayAutoLaunch": "Kouri lè demaraj",
+        "trayCheckUpdates": "Tcheke pou mizajou (Magazen)",
+        "trayReload": "Chaje ankò",
+        "trayQuit": "Sòti",
+        "trayNotice": "BloumeChat kontinye kouri an background. Klike sou ikòn nan pou louvri li ankò.",
+        "trayMuteMic": "Mete mikwofòn nan sou mò",
+        "trayUnmuteMic": "Mete mikwofòn nan sou.",
+        "trayDeafen": "Mete son an an silans",
+        "trayUndeafen": "Remete son an sou.",
+        "trayInstallUpdate": "Rekòmanse pou mete ajou ({{version}})"
+    },
+    "splash": {
+        "title": "BloumeChat",
+        "starting": "Ann kòmanse…",
+        "downloadingTitle": "Mizajou pou BloumeChat",
+        "downloadingDetail": "Ap telechaje… {{percent}} %",
+        "versions": "{{from}} → {{to}}",
+        "installingTitle": "Enstale mizajou a",
+        "installingHint": "BloumeChat ap rekòmanse otomatikman.",
+        "errorTitle": "Mizajou echwe",
+        "errorHint": "Tcheke koneksyon ou. Ou ka kontinye itilize vèsyon aktyèl la.",
+        "continue": "Kontinye",
+        "retry": "Eseye ankò"
+    }
+}
