@@ -1,0 +1,82 @@
+{
+    "home": {
+        "loading": "Caricament de BloumeChat...",
+        "back": "Prima",
+        "forward": "El prossim",
+        "offline_title": "Impussibil de cuntatà BloumeChat",
+        "offline_desc": "Per piasé, verifica la tò connession a l'internet. Un tentativ automatic l'è in cors.",
+        "offline_retry": "Prova ancamò"
+    },
+    "screen_picker": {
+        "title": "Condivisiùn del scherm | BloumeChat",
+        "heading": "Scernì cossa spartì",
+        "screens": "Scherm",
+        "windows": "Finèster",
+        "share": "Spàrta",
+        "cancel": "Annulà",
+        "loading": "Chargement des sources...",
+        "noSources": "Nissuna sorgent dispunibila."
+    },
+    "update": {
+        "title": "Agiornament | Bloumechat",
+        "system_update": "Agiornament del sistema",
+        "checking": "Controll...",
+        "available": "Aggiornament!",
+        "uptodate": "A dì d'incoeu",
+        "downloading": "Descarega",
+        "ready": "Pront per installà",
+        "error": "Ops!",
+        "general_title": "Agiornament",
+        "checking_desc": "Stemm verificand i noster server per la version pussee recenta de Bloumechat.",
+        "available_desc": "Una növa versiun de Bloumechat ({{version}}) l'è dispunibila.",
+        "uptodate_desc": "Félicitations ! Vous utilisez la version la plus récente de Bloumechat.",
+        "downloading_desc": "El scaricament di file l'è in cors... Per piasè, serra no l'aplicazion.",
+        "ready_desc": "Töt l'è pront! Clica sul boton chì sota per installà l'aggiornament.",
+        "idle_desc": "Tegn l'app agiornada per godè di fonzionalità pussee noeuv.",
+        "restart_button": "Riaprì e installà",
+        "check_button": "Controlla adess",
+        "download_button": "Descarega l'aggiornament",
+        "recheck_button": "Controlla anmò",
+        "ignore_button": "Ignora per adess",
+        "footer": "BLOUME SAS • Fada su in del 2026",
+        "bar_ready": "L'aggiornament {{version}} l'è pront. Per piasè, riavvia per installàll."
+    },
+    "externalLink": {
+        "title": "Ouvrir un lien externe ?",
+        "message": "Sto link el se verta in del tò browser (o in del tò browser predefinì o in ona finestra che l'è già verta).",
+        "openButton": "Vèrt",
+        "cancelButton": "Annulà",
+        "scanning": "Analizand el link…",
+        "verdictSafe": "Nissuna minaccia cognossuda rilevada.",
+        "verdictSuspicious": "Atenzion: 'sto sit el podaria vess un sit de phishing o contegnì del malware.",
+        "verdictMalicious": "Danger : ce site est signalé comme malveillant.",
+        "trustButton": "Sii vert e fidèv",
+        "openAnywayButton": "Vèrtil istess"
+    },
+    "tray": {
+        "trayOpen": "Vèrta BloumeChat",
+        "trayAutoLaunch": "Fa partì al avvi",
+        "trayCheckUpdates": "Vérifier les mises à jour (Store)",
+        "trayReload": "Ricarica",
+        "trayQuit": "Sortida",
+        "trayNotice": "BloumeChat el va inanz in del sfond. Clica su l'icona per dervìll anmò.",
+        "trayMuteMic": "Muta el micròfon",
+        "trayUnmuteMic": "Accend el micròfon",
+        "trayDeafen": "Muta el son",
+        "trayUndeafen": "Tornà a impizzà el son",
+        "trayInstallUpdate": "Rimett in partenza per l'aggiornament ({{version}})"
+    },
+    "splash": {
+        "title": "BloumeChat",
+        "starting": "Cumencem…",
+        "downloadingTitle": "Agiornament a BloumeChat",
+        "downloadingDetail": "El scaricament l'è in cors… {{percent}} %",
+        "versions": "{{from}} → {{to}}",
+        "installingTitle": "L'installazion de l'aggiornament",
+        "installingHint": "BloumeChat el se riavviarà automaticament.",
+        "errorTitle": "L'aggiornament l'è fallii",
+        "errorHint": "Controlla la toa connession. Te pödet cuntinuà a doprà la versiun attual.",
+        "continue": "Continua",
+        "retry": "Prova ancamò"
+    }
+}
