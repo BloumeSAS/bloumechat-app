@@ -1,0 +1,82 @@
+{
+    "home": {
+        "loading": "Жүктөлүүдө BloumeChat...",
+        "back": "Мурунку",
+        "forward": "Кийинки",
+        "offline_title": "BloumeChat менен байланыш орнотулбай жатат",
+        "offline_desc": "Интернет байланышыңызды текшерип көрүңүз. Автоматтык кайра аракет жүрүп жатат.",
+        "offline_retry": "Кайра аракет кыл"
+    },
+    "screen_picker": {
+        "title": "Экран бөлүшүү | BloumeChat",
+        "heading": "Бөлүшө турган нерсени тандап алуу",
+        "screens": "Экрандар",
+        "windows": "Windows",
+        "share": "Бөлүшүү",
+        "cancel": "Жокко чыгаруу",
+        "loading": "Булактарды жүктөө...",
+        "noSources": "Булактар жеткиликтүү эмес."
+    },
+    "update": {
+        "title": "Жаңыртуу | Bloumechat",
+        "system_update": "Системаны жаңыртуу",
+        "checking": "Текшерилүүдө...",
+        "available": "Жаңыртуу!",
+        "uptodate": "Акыркы маалымат",
+        "downloading": "Жүктөө",
+        "ready": "Орнотууга даяр",
+        "error": "Ой!",
+        "general_title": "Жаңыртуулар",
+        "checking_desc": "Биз Bloumechatдун акыркы версиясын серверлерибизде текшерип жатабыз.",
+        "available_desc": "Bloumechat ({{version}}) версиясынын жаңы нускасы жеткиликтүү.",
+        "uptodate_desc": "Куттуктайбыз! Сиз Bloumechat программасынын акыркы версиясын колдонуп жатасыз.",
+        "downloading_desc": "Жаңы файлдарды жүктөп жатат... Колдонмону жаппаңыз.",
+        "ready_desc": "Баары даяр! Жаңыртууну орнотуу үчүн төмөнкү баскычты чыкылдатыңыз.",
+        "idle_desc": "Жаңы функциялардан ырахат алуу үчүн тиркемеңизди дайыма жаңыртып туруңуз.",
+        "restart_button": "Кайра баштап орнотуу",
+        "check_button": "Азыр текшериңиз",
+        "download_button": "Жаңыртууну жүктөп алыңыз",
+        "recheck_button": "Эки жолу текшер",
+        "ignore_button": "Азырынча көңүл бурба",
+        "footer": "BLOUME SAS • 2026-жылы түзүлгөн",
+        "bar_ready": "{{version}} жаңыртуусу даяр. Аны орнотуу үчүн тутумду кайра жүктөп чыгыңыз."
+    },
+    "externalLink": {
+        "title": "Сырткы шилтемени ачсамбы?",
+        "message": "Бул шилтеме сиздин браузериңизде (негизги браузериңизде же буга чейин ачылган терезеде) ачылат.",
+        "openButton": "Ачык",
+        "cancelButton": "Жокко чыгаруу",
+        "scanning": "Сыйланы талдап жатат…",
+        "verdictSafe": "Таанымал коркунучтар табылган жок.",
+        "verdictSuspicious": "Эскертүү: бул веб-сайт фишинг сайты болушу же зыяндуу программа камтышы мүмкүн.",
+        "verdictMalicious": "Эскертүү: бул веб-сайт зыяндуу деп белгиленген.",
+        "trustButton": "Ачык бол жана ишен",
+        "openAnywayButton": "Аны ачып көргүлө."
+    },
+    "tray": {
+        "trayOpen": "BloumeChat ачыңыз",
+        "trayAutoLaunch": "Ишке киргизүүдө иштетүү",
+        "trayCheckUpdates": "Жаңыртууларды текшериңиз (Дүкөн)",
+        "trayReload": "Кубаттоо",
+        "trayQuit": "Чыгуу",
+        "trayNotice": "BloumeChat фондо иштеп турат. Аны кайра ачуу үчүн иконкага чыкылдатыңыз.",
+        "trayMuteMic": "Микрофонду өчүрүңүз",
+        "trayUnmuteMic": "Микрофонду күйгүзүңүз",
+        "trayDeafen": "Үндү өчүрүңүз",
+        "trayUndeafen": "Үндү кайра күйгүзүңүз",
+        "trayInstallUpdate": "Жаңыртуу үчүн кайра баштоо ({{version}})"
+    },
+    "splash": {
+        "title": "BloumeChat",
+        "starting": "Баштайыз…",
+        "downloadingTitle": "BloumeChatге жаңыртуу",
+        "downloadingDetail": "Жүктөлүүдө… {{percent}} %",
+        "versions": "{{from}} → {{to}}",
+        "installingTitle": "Жаңыртууну орнотуу",
+        "installingHint": "BloumeChat автоматтык түрдө кайра ишке кирет.",
+        "errorTitle": "Mise à jour impossible",
+        "errorHint": "Туташууңузду текшериңиз. Азыркы версияны колдонууну уланта аласыз.",
+        "continue": "Улантуу",
+        "retry": "Кайра аракет кыл"
+    }
+}
