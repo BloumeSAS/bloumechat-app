@@ -1,0 +1,82 @@
+{
+    "home": {
+        "loading": "Načítavanie BloumeChat...",
+        "back": "Predchádzajúce",
+        "forward": "Ďalej",
+        "offline_title": "Nie je možné spojiť sa s BloumeChat",
+        "offline_desc": "Skontrolujte si pripojenie k internetu. Prebieha automatický nový pokus.",
+        "offline_retry": "Skúste to znova"
+    },
+    "screen_picker": {
+        "title": "Zdieľanie obrazovky | BloumeChat",
+        "heading": "Vybrať, čo zdieľať",
+        "screens": "Obrazovky",
+        "windows": "Okná",
+        "share": "Zdieľať",
+        "cancel": "Zrušiť",
+        "loading": "Načítavanie zdrojov...",
+        "noSources": "Žiadny zdroj nie je k dispozícii."
+    },
+    "update": {
+        "title": "Aktualizácia | Bloumechat",
+        "system_update": "Aktualizácia systému",
+        "checking": "Overovanie...",
+        "available": "Aktualizácia!",
+        "uptodate": "Aktuálne",
+        "downloading": "Stiahnutie",
+        "ready": "Pripravené na inštaláciu",
+        "error": "Ups!",
+        "general_title": "Aktualizácie",
+        "checking_desc": "Hľadáme najnovšiu verziu Bloumechat na našich serveroch.",
+        "available_desc": "Je k dispozícii nová verzia Bloumechat ({{version}}).",
+        "uptodate_desc": "Gratulujeme! Používate najnovšiu verziu Bloumechat.",
+        "downloading_desc": "Načítavanie nových súborov... Nezatvárajte aplikáciu.",
+        "ready_desc": "Všetko je pripravené! Kliknite na tlačidlo nižšie a nainštalujte aktualizáciu.",
+        "idle_desc": "Udržujte svoju aplikáciu aktualizovanú, aby ste mohli využívať najnovšie funkcie.",
+        "restart_button": "Reštartovať a nainštalovať",
+        "check_button": "Skontrolujte to teraz",
+        "download_button": "Stiahnuť aktualizáciu",
+        "recheck_button": "Ešte raz skontrolovať",
+        "ignore_button": "Zatiaľ ignorovať",
+        "footer": "BLOUME SAS • Založená v roku 2026",
+        "bar_ready": "Aktualizácia {{version}} je pripravená. Na jej inštaláciu reštartujte systém."
+    },
+    "externalLink": {
+        "title": "Otvoriť externý odkaz?",
+        "message": "Tento odkaz sa otvorí vo vašom prehliadači (v predvolenom prehliadači alebo v už otvorenom okne).",
+        "openButton": "Otvoriť",
+        "cancelButton": "Zrušiť",
+        "scanning": "Prebieha analýza odkazu…",
+        "verdictSafe": "Nebola zistená žiadna známa hrozba.",
+        "verdictSuspicious": "Upozornenie: táto stránka môže byť phishingová alebo obsahovať škodlivý softvér.",
+        "verdictMalicious": "Upozornenie: táto stránka je označená ako škodlivá.",
+        "trustButton": "Otvoriť sa a dôverovať",
+        "openAnywayButton": "Napriek tomu otvoriť"
+    },
+    "tray": {
+        "trayOpen": "Otvoriť BloumeChat",
+        "trayAutoLaunch": "Spustiť pri štarte",
+        "trayCheckUpdates": "Skontrolovať aktualizácie (Store)",
+        "trayReload": "Nabíjať",
+        "trayQuit": "Odísť",
+        "trayNotice": "BloumeChat naďalej beží na pozadí. Kliknutím na ikonu ho môžete opäť otvoriť.",
+        "trayMuteMic": "Vypnúť mikrofón",
+        "trayUnmuteMic": "Zapnúť mikrofón",
+        "trayDeafen": "Vypnúť zvuk",
+        "trayUndeafen": "Znovu zapnúť zvuk",
+        "trayInstallUpdate": "Reštartujte systém na aktualizáciu ({{version}})"
+    },
+    "splash": {
+        "title": "BloumeChat",
+        "starting": "Štart…",
+        "downloadingTitle": "Aktualizácia BloumeChat",
+        "downloadingDetail": "Sťahovanie… {{percent}} %",
+        "versions": "{{from}} → {{to}}",
+        "installingTitle": "Inštalácia aktualizácie",
+        "installingHint": "BloumeChat sa automaticky reštartuje.",
+        "errorTitle": "Aktualizácia nie je možná",
+        "errorHint": "Skontroluj si pripojenie. Môžeš pokračovať s aktuálnou verziou.",
+        "continue": "Pokračovať",
+        "retry": "Skúste to znova"
+    }
+}
