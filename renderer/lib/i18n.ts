@@ -233,9 +233,14 @@ export const SUPPORTED_LANGS = Object.keys(LOCALES) as SupportedLang[];
 function normalize(tag: string): string {
   const parts = tag.split(/[-_]/);
   const language = parts[0].toLowerCase();
-  if (language === "zh" && parts.slice(1).some((p) => /^(tw|hk|mo|hant)$/i.test(p))) return "zh-TW";
+  if (
+    language === "zh" &&
+    parts.slice(1).some((p) => /^(tw|hk|mo|hant)$/i.test(p))
+  )
+    return "zh-TW";
   // Spanish of any other country than Spain is the Latin American one (es-MX, es-AR…).
-  if (language === "es" && parts[1] && parts[1].toUpperCase() !== "ES") return "es-419";
+  if (language === "es" && parts[1] && parts[1].toUpperCase() !== "ES")
+    return "es-419";
   const regional = `${language}-${(parts[1] || "").toUpperCase()}`;
   return regional in LOCALES ? regional : language;
 }
