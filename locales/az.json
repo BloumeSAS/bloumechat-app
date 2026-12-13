@@ -1,0 +1,82 @@
+{
+    "home": {
+        "loading": "Yüklənir BloumeChat...",
+        "back": "Əvvəlki",
+        "forward": "Sonrakı",
+        "offline_title": "BloumeChat ilə əlaqə saxlamaq mümkün olmadı",
+        "offline_desc": "Zəhmət olmasa internet bağlantınızı yoxlayın. Avtomatik yenidən cəhd gedir.",
+        "offline_retry": "Yenidən cəhd edin"
+    },
+    "screen_picker": {
+        "title": "Ekran paylaşımı | BloumeChat",
+        "heading": "Paylaşmaq üçün nəyi seçmək",
+        "screens": "Ekranlar",
+        "windows": "Windows",
+        "share": "Paylaş",
+        "cancel": "Ləğv et",
+        "loading": "Mənbələri yükləyir...",
+        "noSources": "Heç bir mənbə mövcud deyil."
+    },
+    "update": {
+        "title": "Yeniləmə | Bloumechat",
+        "system_update": "Sistem yeniləməsi",
+        "checking": "Yoxlanılır...",
+        "available": "Yeniləmə!",
+        "uptodate": "Ən son",
+        "downloading": "Yüklə",
+        "ready": "Quraşdırmağa hazır",
+        "error": "Ay!",
+        "general_title": "Yeniləmələr",
+        "checking_desc": "Biz serverlərimizi Bloumechat-un ən son versiyası üçün yoxlayırıq.",
+        "available_desc": "Bloumechat-in ({{version}}-in) yeni versiyası mövcuddur.",
+        "uptodate_desc": "Təbriklər! Siz Bloumechat-un ən son versiyasından istifadə edirsiniz.",
+        "downloading_desc": "Yeni faylları yükləyir... Xahiş edirik tətbiqi bağlamayın.",
+        "ready_desc": "Hər şey hazırdır! Yeniləməni quraşdırmaq üçün aşağıdakı düyməni vurun.",
+        "idle_desc": "Ən son xüsusiyyətlərdən yararlanmaq üçün tətbiqinizi güncəl saxlayın.",
+        "restart_button": "Yenidən başladın və quraşdırın",
+        "check_button": "İndi yoxlayın",
+        "download_button": "Yeniləməni yükləyin",
+        "recheck_button": "Yenidən yoxlayın",
+        "ignore_button": "İndilikə görməzdən gəl",
+        "footer": "BLOUME SAS • 2026-cı ildə təsis edilib",
+        "bar_ready": "{{version}} yeniləməsi hazırdır. Quraşdırmaq üçün sistemi yenidən başladın."
+    },
+    "externalLink": {
+        "title": "Xarici linki açın?",
+        "message": "Bu keçid brauzerinizdə (ya standart brauzerinizdə, ya da artıq açıq olan pəncərədə) açılacaq.",
+        "openButton": "Açıq",
+        "cancelButton": "Ləğv et",
+        "scanning": "Linki təhlil edirəm…",
+        "verdictSafe": "Heç bir məlum təhdid aşkarlanmayıb.",
+        "verdictSuspicious": "Xəbərdarlıq: bu veb sayt phishing saytı ola bilər və ya zərərli proqram ehtiva edə bilər.",
+        "verdictMalicious": "Xəbərdarlıq: bu veb sayt zərərli kimi işarələnib.",
+        "trustButton": "Açıq ol və etibar et",
+        "openAnywayButton": "Onu hər halda aç"
+    },
+    "tray": {
+        "trayOpen": "Aç BloumeChat",
+        "trayAutoLaunch": "Başlanğıcda işə salın",
+        "trayCheckUpdates": "Yeniləmələri yoxlayın (Mağaza)",
+        "trayReload": "Yenidən doldurmaq",
+        "trayQuit": "Çıxış",
+        "trayNotice": "BloumeChat arxa planda işləməyə davam edir. Onu yenidən açmaq üçün ikonka üzərinə klikləyin.",
+        "trayMuteMic": "Mikrofonu səssiz edin",
+        "trayUnmuteMic": "Mikrofonu yandırın",
+        "trayDeafen": "Səsi susdurun",
+        "trayUndeafen": "Səsi yenidən açın",
+        "trayInstallUpdate": "Yeniləmə üçün yenidən başladın ({{version}})"
+    },
+    "splash": {
+        "title": "BloumeChat",
+        "starting": "Başlayaq…",
+        "downloadingTitle": "BloumeChat-ə yenilə",
+        "downloadingDetail": "Yüklənir… {{percent}} %",
+        "versions": "{{from}} → {{to}}",
+        "installingTitle": "Yeniləməni quraşdırın",
+        "installingHint": "BloumeChat avtomatik olaraq yenidən işə düşəcək.",
+        "errorTitle": "Yeniləmə uğursuz oldu",
+        "errorHint": "Əlaqənizi yoxlayın. Mövcud versiyadan istifadə etməyə davam edə bilərsiniz.",
+        "continue": "Davam et",
+        "retry": "Yenidən cəhd edin"
+    }
+}
