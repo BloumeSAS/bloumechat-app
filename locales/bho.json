@@ -1,0 +1,82 @@
+{
+    "home": {
+        "loading": "लोड हो रहल बा BloumeChat...",
+        "back": "पिछला",
+        "forward": "अगिला",
+        "offline_title": "संपर्क करे में असमर्थ BloumeChat",
+        "offline_desc": "कृपया आपन इंटरनेट कनेक्शन जाँच करीं। एक स्वचालित पुनः प्रयास चल रहल बा।",
+        "offline_retry": "फेर से कोशिश करीं"
+    },
+    "screen_picker": {
+        "title": "स्क्रीन शेयरिंग | BloumeChat",
+        "heading": "का साझा करे के चुनल",
+        "screens": "स्क्रीन",
+        "windows": "विंडोज",
+        "share": "साझा करीं",
+        "cancel": "रद्द करीं",
+        "loading": "स्रोत लोड हो रहल बा...",
+        "noSources": "कोनो स्रोत उपलब्ध नइखे।"
+    },
+    "update": {
+        "title": "अपडेट | Bloumechat",
+        "system_update": "सिस्टम अपडेट",
+        "checking": "जाँच करत बानी...",
+        "available": "अपडेट!",
+        "uptodate": "सब ताजा",
+        "downloading": "डाउनलोड",
+        "ready": "इंस्टॉल करे खातिर तैयार",
+        "error": "उफ़!",
+        "general_title": "अपडेट्स",
+        "checking_desc": "हमनी अपना सर्वरन में Bloumechat के लेटेस्ट वर्शन चेक करत बानी।",
+        "available_desc": "Bloumechat ({{version}}) के नया संस्करण उपलब्ध बा।",
+        "uptodate_desc": "बधाई हो! रउआ Bloumechat के नवीनतम संस्करण इस्तेमाल करत बानी।",
+        "downloading_desc": "नया फाइलन के डाउनलोड हो रहल बा... कृपया एप्लिकेशन मत बंद करीं।",
+        "ready_desc": "सब कुछ तैयार बा! अपडेट इंस्टॉल करे खातिर नीचे वाला बटन पर क्लिक करीं।",
+        "idle_desc": "नवीनतम फीचर के आनंद लेवे खातिर आपन ऐप के अपडेट रखीं।",
+        "restart_button": "फेर से शुरू करीं आ इंस्टॉल करीं",
+        "check_button": "अबहीं देखीं",
+        "download_button": "अपडेट डाउनलोड करीं",
+        "recheck_button": "दू बेर जाँच करीं",
+        "ignore_button": "अभी खातिर अनदेखा करीं",
+        "footer": "ब्लूम एसएएस • 2026 में स्थापित",
+        "bar_ready": "{{version}} अपडेट तैयार बा। एकरा के इंस्टॉल करे खातिर कृपया रिस्टार्ट करीं।"
+    },
+    "externalLink": {
+        "title": "बाहरी लिंक खोलल जाव?",
+        "message": "ई लिंक रउरा ब्राउज़र में खुल जाई (चाहे रउरा डिफ़ॉल्ट ब्राउज़र होखे या पहिले से खुलल खिड़की में)।",
+        "openButton": "खोलल",
+        "cancelButton": "रद्द करीं",
+        "scanning": "लिंक के विश्लेषण करत बानी…",
+        "verdictSafe": "कोनो जानल-मानल खतरा ना मिलल।",
+        "verdictSuspicious": "चेतावनी: ई वेबसाइट फिशिंग साइट हो सकेला या एह में मालवेयर हो सकेला।",
+        "verdictMalicious": "चेतावनी: ई वेबसाइट के खतरनाक बतावल गइल बा।",
+        "trustButton": "खुला रहऽ आ भरोसा करऽ",
+        "openAnywayButton": "फिर भी एकरा के खोलऽ"
+    },
+    "tray": {
+        "trayOpen": "खोलिं BloumeChat",
+        "trayAutoLaunch": "शुरुआत में चलावे",
+        "trayCheckUpdates": "अपडेट खातिर जाँच करीं (स्टोर)",
+        "trayReload": "फेर से चार्ज",
+        "trayQuit": "बाहर निकलीं",
+        "trayNotice": "BloumeChat पृष्ठभूमि में चलत रहेला। एकरा के फेर से खोलल खातिर आइकन पर क्लिक करीं।",
+        "trayMuteMic": "माइक्रोफोन के चुप कराईं",
+        "trayUnmuteMic": "माइक्रोफोन चालू करीं",
+        "trayDeafen": "ध्वनि म्यूट करीं",
+        "trayUndeafen": "ध्वनि फेर से चालू करीं",
+        "trayInstallUpdate": "अपडेट करे खातिर फेर से शुरू करीं ({{version}})"
+    },
+    "splash": {
+        "title": "BloumeChat",
+        "starting": "चलऽ शुरू करीं…",
+        "downloadingTitle": "BloumeChat के अपडेट",
+        "downloadingDetail": "डाउनलोड हो रहल बा… {{percent}} %",
+        "versions": "{{from}} → {{to}}",
+        "installingTitle": "अपडेट इंस्टॉल होत बा",
+        "installingHint": "BloumeChat अपने आप से फिर से शुरू हो जाई।",
+        "errorTitle": "अपडेट फेल हो गइल",
+        "errorHint": "अपना कनेक्शन जाँच करीं।   रउआ अभी के वर्जन के इस्तेमाल जारी रख सकत बानी।",
+        "continue": "जारी रखीं",
+        "retry": "फेर से कोशिश करीं"
+    }
+}
