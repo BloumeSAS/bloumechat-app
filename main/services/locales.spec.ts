@@ -17,7 +17,16 @@ describe("resolveSupportedLocale", () => {
   it("strips region/script subtags before matching (BCP-47)", () => {
     expect(resolveSupportedLocale("fr-FR")).toBe("fr");
     expect(resolveSupportedLocale("zh-Hans-CN")).toBe("zh");
-    expect(resolveSupportedLocale("pt_BR")).toBe("pt");
+    expect(resolveSupportedLocale("pt_BR")).toBe("pt-BR");
+    expect(resolveSupportedLocale("pt-PT")).toBe("pt");
+    expect(resolveSupportedLocale("zh-HK")).toBe("zh-TW");
+  });
+
+  it("gives Latin American Spanish outside Spain", () => {
+    expect(resolveSupportedLocale("es-MX")).toBe("es-419");
+    expect(resolveSupportedLocale("es-419")).toBe("es-419");
+    expect(resolveSupportedLocale("es-ES")).toBe("es");
+    expect(resolveSupportedLocale("es")).toBe("es");
   });
 
   it("is case-insensitive", () => {
@@ -64,7 +73,7 @@ describe("resolveMainProcessLocale", () => {
 
   it("normalizes a region-tagged cached value", () => {
     (app.getLocale as jest.Mock).mockReturnValue("en-US");
-    expect(resolveMainProcessLocale(makeStore("pt-BR"))).toBe("pt");
+    expect(resolveMainProcessLocale(makeStore("pt-BR"))).toBe("pt-BR");
   });
 
   it("falls back to the OS locale when nothing is cached", () => {
