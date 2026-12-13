@@ -1,0 +1,82 @@
+{
+    "home": {
+        "loading": "Ielādējas BloumeChat...",
+        "back": "Iepriekšējais",
+        "forward": "Tālāk",
+        "offline_title": "Nav iespējams sazināties ar BloumeChat",
+        "offline_desc": "Pārbaudiet savu interneta savienojumu. Notiek automātiska atkārtota mēģinājuma veikšana.",
+        "offline_retry": "Mēģināt vēlreiz"
+    },
+    "screen_picker": {
+        "title": "Ekrāna koplietošana | BloumeChat",
+        "heading": "Izvēlēties, ko dalīties",
+        "screens": "Ekrāni",
+        "windows": "Logi",
+        "share": "Dalīties",
+        "cancel": "Atcelt",
+        "loading": "Avotu ielāde...",
+        "noSources": "Nav pieejamu avotu."
+    },
+    "update": {
+        "title": "Atjauninājums | Bloumechat",
+        "system_update": "Sistēmas atjaunināšana",
+        "checking": "Pārbaude...",
+        "available": "Atjaunināts!",
+        "uptodate": "Atjaunināts",
+        "downloading": "Lejupielāde",
+        "ready": "Gatavs uzstādīšanai",
+        "error": "Ups!",
+        "general_title": "Atjauninājumi",
+        "checking_desc": "Mēs meklējam jaunāko Bloumechat versiju mūsu serveros.",
+        "available_desc": "Ir pieejama jauna Bloumechat ({{version}}) versija.",
+        "uptodate_desc": "Apsveicam! Jūs izmantojat jaunāko Bloumechat versiju.",
+        "downloading_desc": "Jauno failu lejupielāde... Nelietojiet aizvērt lietotni.",
+        "ready_desc": "Viss ir gatavs! Noklikšķiniet uz pogas zemāk, lai instalētu atjauninājumu.",
+        "idle_desc": "Regulāri atjauniniet savu lietotni, lai varētu izmantot jaunākās funkcijas.",
+        "restart_button": "Pārstartēt un instalēt",
+        "check_button": "Pārbaudīt tagad",
+        "download_button": "Lejupielādēt atjauninājumu",
+        "recheck_button": "Pārbaudīt vēlreiz",
+        "ignore_button": "Pagaidām ignorēt",
+        "footer": "BLOUME SAS • Dibināta 2026. gadā",
+        "bar_ready": "Atjauninājums {{version}} ir gatavs. Lai to instalētu, pārstartējiet sistēmu."
+    },
+    "externalLink": {
+        "title": "Atvērt ārējo saiti?",
+        "message": "Šī saite tiks atvērta jūsu pārlūkprogrammā (noklusējuma pārlūkprogrammā vai jau atvērtā logā).",
+        "openButton": "Atvērt",
+        "cancelButton": "Atcelt",
+        "scanning": "Saiknes analīze notiek…",
+        "verdictSafe": "Nav konstatēti nekādi zināmi draudi.",
+        "verdictSuspicious": "Uzmanību: šī vietne varētu būt pikšķerēšanas mēģinājums vai ļaunprogrammatūra.",
+        "verdictMalicious": "Briesmas: šī vietne ir atzīta par ļaunprātīgu.",
+        "trustButton": "Atvērties un uzticēties",
+        "openAnywayButton": "Atvērt tomēr"
+    },
+    "tray": {
+        "trayOpen": "Atvērt BloumeChat",
+        "trayAutoLaunch": "Palaižot sistēmu",
+        "trayCheckUpdates": "Pārbaudīt atjauninājumus (Store)",
+        "trayReload": "Atjaunot",
+        "trayQuit": "Iziet",
+        "trayNotice": "BloumeChat turpina darboties fonā. Noklikšķiniet uz ikonas, lai to atvērtu no jauna.",
+        "trayMuteMic": "Izslēgt mikrofonu",
+        "trayUnmuteMic": "Ieslēgt mikrofonu",
+        "trayDeafen": "Izslēgt skaņu",
+        "trayUndeafen": "Ieslēgt skaņu",
+        "trayInstallUpdate": "Pārstartējiet, lai veiktu atjaunināšanu ({{version}})"
+    },
+    "splash": {
+        "title": "BloumeChat",
+        "starting": "Sākums…",
+        "downloadingTitle": "BloumeChat atjauninājums",
+        "downloadingDetail": "Lejupielāde… {{percent}} %",
+        "versions": "{{from}} → {{to}}",
+        "installingTitle": "Atjauninājuma instalēšana",
+        "installingHint": "BloumeChat automātiski pārstartēsies.",
+        "errorTitle": "Atjaunināšana nav iespējama",
+        "errorHint": "Pārbaudi savu savienojumu. Tu vari turpināt izmantot pašreizējo versiju.",
+        "continue": "Turpināt",
+        "retry": "Mēģināt vēlreiz"
+    }
+}
