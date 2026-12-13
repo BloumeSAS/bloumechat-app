@@ -1,0 +1,82 @@
+{
+    "home": {
+        "loading": "Učitavanje BloumeChat...",
+        "back": "Prethodni",
+        "forward": "Sljedeće",
+        "offline_title": "Ne može se uspostaviti kontakt sa BloumeChat",
+        "offline_desc": "Molimo provjerite svoju internetsku vezu. U toku je automatski ponovni pokušaj.",
+        "offline_retry": "Pokušaj ponovo"
+    },
+    "screen_picker": {
+        "title": "Dijeljenje ekrana | BloumeChat",
+        "heading": "Odabir onoga što ćete podijeliti",
+        "screens": "Ekrani",
+        "windows": "Windowsi",
+        "share": "Podijeli",
+        "cancel": "Otkaži",
+        "loading": "Učitavanje izvora...",
+        "noSources": "Nema dostupnih izvora."
+    },
+    "update": {
+        "title": "Ažuriranje | Bloumechat",
+        "system_update": "Ažuriranje sistema",
+        "checking": "Provjerava...",
+        "available": "Ažuriranje!",
+        "uptodate": "Ažurirano",
+        "downloading": "Preuzmi",
+        "ready": "Spremno za instalaciju",
+        "error": "Ups!",
+        "general_title": "Ažuriranja",
+        "checking_desc": "Provjeravamo naše servere za najnoviju verziju Bloumechat.",
+        "available_desc": "Dostupna je nova verzija Bloumechat ({{version}}).",
+        "uptodate_desc": "Čestitamo! Koristite najnoviju verziju Bloumechat.",
+        "downloading_desc": "Preuzimanje novih datoteka... Molimo ne zatvarajte aplikaciju.",
+        "ready_desc": "Sve je spremno! Kliknite na dugme ispod da instalirate ažuriranje.",
+        "idle_desc": "Ažurirajte svoju aplikaciju kako biste uživali u najnovijim funkcijama.",
+        "restart_button": "Ponovo pokreni i instaliraj",
+        "check_button": "Provjeri sada",
+        "download_button": "Preuzmite ažuriranje",
+        "recheck_button": "Provjeri ponovo",
+        "ignore_button": "Zanemari za sada",
+        "footer": "BLOUME SAS • Osnovano 2026.",
+        "bar_ready": "Ažuriranje {{version}} je spremno. Molimo vas da ponovo pokrenete uređaj kako biste ga instalirali."
+    },
+    "externalLink": {
+        "title": "Otvoriti vanjsku poveznicu?",
+        "message": "Ova poveznica će se otvoriti u vašem pregledniku (bilo u zadanom pregledniku ili u prozoru koji je već otvoren).",
+        "openButton": "Otvoreno",
+        "cancelButton": "Otkaži",
+        "scanning": "Analizirajući poveznicu…",
+        "verdictSafe": "Nije detektovana nijedna poznata prijetnja.",
+        "verdictSuspicious": "Upozorenje: ova web stranica može biti phishing stranica ili sadržavati zlonamjerni softver.",
+        "verdictMalicious": "Upozorenje: ova web stranica je označena kao zlonamjerna.",
+        "trustButton": "Budi otvoren i vjeruj",
+        "openAnywayButton": "Otvori ga ionako"
+    },
+    "tray": {
+        "trayOpen": "Otvori BloumeChat",
+        "trayAutoLaunch": "Pokreni pri pokretanju",
+        "trayCheckUpdates": "Provjeri ažuriranja (Trgovina)",
+        "trayReload": "Punjenje",
+        "trayQuit": "Izlaz",
+        "trayNotice": "BloumeChat i dalje radi u pozadini. Kliknite na ikonu da biste ga ponovo otvorili.",
+        "trayMuteMic": "Utišajte mikrofon",
+        "trayUnmuteMic": "Uključite mikrofon",
+        "trayDeafen": "Utišaj zvuk",
+        "trayUndeafen": "Ponovo uključi zvuk",
+        "trayInstallUpdate": "Ponovo pokrenuti za ažuriranje ({{version}})"
+    },
+    "splash": {
+        "title": "BloumeChat",
+        "starting": "Počnimo…",
+        "downloadingTitle": "Ažuriraj na BloumeChat",
+        "downloadingDetail": "Preuzimanje… {{percent}} %",
+        "versions": "{{from}} → {{to}}",
+        "installingTitle": "Instaliranje ažuriranja",
+        "installingHint": "BloumeChat će se automatski ponovo pokrenuti.",
+        "errorTitle": "Ažuriranje nije uspjelo",
+        "errorHint": "Provjerite svoju vezu. Možete nastaviti koristiti trenutnu verziju.",
+        "continue": "Nastavi",
+        "retry": "Pokušaj ponovo"
+    }
+}
