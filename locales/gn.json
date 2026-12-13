@@ -1,0 +1,82 @@
+{
+    "home": {
+        "loading": "Oñemohendávo BloumeChat...",
+        "back": "Mboyvegua",
+        "forward": "Upéva rire",
+        "offline_title": "Ndaikatúi oñeñe'ẽ BloumeChat ndive",
+        "offline_desc": "Ejesarekomína ne ñanduti joajúre. Oñeha'ãjey ijeheguiete hína.",
+        "offline_retry": "Eha'ã jey"
+    },
+    "screen_picker": {
+        "title": "Pantálla ñemboja'o | BloumeChat",
+        "heading": "Oñemboja'óva jeporavo",
+        "screens": "Ta'angakuéra",
+        "windows": "Ventana",
+        "share": "Emyasãi",
+        "cancel": "Mboje'o",
+        "loading": "Oñemohendahína umi oñembohasáva...",
+        "noSources": "Ndaipóri moõguipa oñenohẽ."
+    },
+    "update": {
+        "title": "Moambue | Bloumechat",
+        "system_update": "Sistema ñembopyahu",
+        "checking": "Ojehechahína...",
+        "available": "Pyahu!",
+        "uptodate": "Ko'ág̃aite",
+        "downloading": "Emboguejy",
+        "ready": "Oĩma oñemoĩ hag̃ua",
+        "error": "¡Anive!",
+        "general_title": "Pyahurã",
+        "checking_desc": "Rohechahína ore servidorkuéra oĩpa ipype Bloumechat versión ipyahuvéva.",
+        "available_desc": "Oĩma peteĩ Bloumechat ({{version}}) pyahu.",
+        "uptodate_desc": "Vy'apavẽ! Reipuru hína pe Bloumechat versión ipyahuvéva.",
+        "downloading_desc": "Ojegueru hína kuatiarogue pyahu... Ani remboty pe tembiporu.",
+        "ready_desc": "Oĩmbáma! Ejopy pe votõ oĩva iguýpe remoinge hag̃ua pe ñembopyahu.",
+        "idle_desc": "Emoĩ ne app ipyahupávo reipuru hag̃ua umi mba'e pyahu ipyahuvéva.",
+        "restart_button": "Ñepyrũjey ha Ñemohenda",
+        "check_button": "Ehecha ko'ág̃a",
+        "download_button": "Emboguejy pe ñembopyahu",
+        "recheck_button": "Ejesareko jey",
+        "ignore_button": "Eheja rei ko'ág̃a",
+        "footer": "BLOUME SAS • Oñemoheñóiva'ekue 2026-pe",
+        "bar_ready": "Pe ñembopyahu {{version}} oĩma. Eñepyrũjey ikatu hag̃uáicha oñemoĩ."
+    },
+    "externalLink": {
+        "title": "Reipe'átapa peteĩ joajuha okára?",
+        "message": "Ko joajuha ojepe'áta ne ñanduti jehechahápe (taha'e pe reiporuvéva térã peteĩ ovetãma ojepe'apyréva).",
+        "openButton": "Ojepe'a",
+        "cancelButton": "Mboje'o",
+        "scanning": "Oñehesa'ỹijóvo pe joajuha…",
+        "verdictSafe": "Ndojejuhúi mba'eveichagua ñemongyhyje.",
+        "verdictSuspicious": "Ñe'ẽmondo: ko ñanduti renda ikatu ha'e peteĩ ñanduti renda japu térã oguereko mba'evai.",
+        "verdictMalicious": "Ñe'ẽmondo: ko ñanduti renda ojehechauka ivaiverãha.",
+        "trustButton": "Eipe'a nde korasõ ha ejerovia",
+        "openAnywayButton": "Eipe'a jepe"
+    },
+    "tray": {
+        "trayOpen": "Eipe'a BloumeChat",
+        "trayAutoLaunch": "Eñani oñepyrũvo",
+        "trayCheckUpdates": "Ehecha oĩpa ipyahuvéva (Ñemuha)",
+        "trayReload": "Ñemombarete jey",
+        "trayQuit": "Sẽ",
+        "trayNotice": "BloumeChat omba'apo gueteri tapykuépe. Ejopy pe ta'anga'i rehe emoñepyrũ jey hag̃ua.",
+        "trayMuteMic": "Emo'i pe micrófono",
+        "trayUnmuteMic": "Emyendy pe micrófono",
+        "trayDeafen": "Emo'i iñe'ẽ",
+        "trayUndeafen": "Emyendy jey pe pu",
+        "trayInstallUpdate": "Oñepyrũ jey oñembopyahu hag̃ua ({{version}})"
+    },
+    "splash": {
+        "title": "Mba'e oñemoĩva tenonderã",
+        "starting": "Ñañepyrũke…",
+        "downloadingTitle": "Moambue BloumeChat-pe",
+        "downloadingDetail": "Oguejyhína… {{percent}} %",
+        "versions": "Mokõi → Peteĩ",
+        "installingTitle": "Oñemoĩvo pe ñembopyahu",
+        "installingHint": "BloumeChat oñepyrũ jeýta ijeheguiete.",
+        "errorTitle": "Ñembopyahu ndosẽi",
+        "errorHint": "Ehecha ne ñembojoaju. Ikatúma reipuru gueteri ko versión oĩva.",
+        "continue": "Pesegi",
+        "retry": "Eha'ã jey"
+    }
+}
