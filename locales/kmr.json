@@ -1,0 +1,82 @@
+{
+    "home": {
+        "loading": "Bar kirin BloumeChat...",
+        "back": "Berê",
+        "forward": "Ya din",
+        "offline_title": "Ne mimkun e ku bi BloumeChat re têkilî bê danîn.",
+        "offline_desc": "Ji kerema xwe girêdana xwe ya înternetê kontrol bikin. Hewldanek ji nû ve ya otomatîk didome.",
+        "offline_retry": "Dîsa biceribîne"
+    },
+    "screen_picker": {
+        "title": "Parvekirina ekranê | BloumeChat",
+        "heading": "Hilbijartina tiştê ku were parvekirin",
+        "screens": "Ekran",
+        "windows": "Pencere",
+        "share": "Parve bike",
+        "cancel": "Betalkirin",
+        "loading": "Barkirina çavkaniyan...",
+        "noSources": "Çavkanî tune ne."
+    },
+    "update": {
+        "title": "Nûvekirin | Bloumechat",
+        "system_update": "Nûkirina pergalê",
+        "checking": "Tê kontrolkirin...",
+        "available": "Nûvekirin!",
+        "uptodate": "Heta roja îro",
+        "downloading": "Daxîne",
+        "ready": "Ji bo sazkirinê amade",
+        "error": "Ax!",
+        "general_title": "Nûvekirin",
+        "checking_desc": "Em serverên xwe ji bo guhertoya herî dawî ya Bloumechat kontrol dikin.",
+        "available_desc": "Guhertoyeke nû ya Bloumechat ({{version}}) berdest e.",
+        "uptodate_desc": "Pîroz be! Hûn guhertoya herî dawî ya Bloumechat bi kar tînin.",
+        "downloading_desc": "Pelên nû tên wergirtin... Ji kerema xwe sepanê negirin.",
+        "ready_desc": "Her tişt amade ye! Ji bo sazkirina nûvekirinê, li ser bişkojka jêrîn bitikîne.",
+        "idle_desc": "Sepana xwe rojane bihêlin da ku hûn ji taybetmendiyên herî nû kêfê werbigirin.",
+        "restart_button": "Ji nû ve bidin destpêkirin û saz bikin",
+        "check_button": "Niha kontrol bike",
+        "download_button": "Nûvekirinê daxin",
+        "recheck_button": "Du caran kontrol bike",
+        "ignore_button": "Niha paşguh bike",
+        "footer": "BLOUME SAS • Di sala 2026an de hatiye damezrandin",
+        "bar_ready": "Nûvekirina {{version}} amade ye. Ji kerema xwe ji nû ve bidin destpêkirin da ku wê saz bikin."
+    },
+    "externalLink": {
+        "title": "Girêdaneke derve veke?",
+        "message": "Ev girêdan dê di geroka we de vebe (yan di geroka we ya standard de yan jî di pencereyeke jixwe vekirî de).",
+        "openButton": "Veke",
+        "cancelButton": "Betalkirin",
+        "scanning": "Girêdanê analîz dike…",
+        "verdictSafe": "Tu gefên naskirî nehatin tespîtkirin.",
+        "verdictSuspicious": "Hişyarî: Dibe ku ev malper malperek fîşîngê be an jî nermalava xirab bihewîne.",
+        "verdictMalicious": "Hişyarî: ev malper wekî xerabkar hatiye nîşankirin.",
+        "trustButton": "Vekirî be û bawer bike.",
+        "openAnywayButton": "Jixwe veke"
+    },
+    "tray": {
+        "trayOpen": "Veke BloumeChat",
+        "trayAutoLaunch": "Di destpêkê de bixebite",
+        "trayCheckUpdates": "Ji bo nûvekirinan kontrol bike (Firoşgeh)",
+        "trayReload": "Ji nû ve şarj bike",
+        "trayQuit": "Derketin",
+        "trayNotice": "BloumeChat di paşperdeyê de berdewam dike. Ji bo ji nû ve vekirinê, li ser îkonê bitikîne.",
+        "trayMuteMic": "Mîkrofonê bêdeng bike",
+        "trayUnmuteMic": "Mîkrofonê veke",
+        "trayDeafen": "Dengê bêdeng bike",
+        "trayUndeafen": "Dengê ji nû ve veke",
+        "trayInstallUpdate": "Redémarrer pour mettre à jour ({{version}})"
+    },
+    "splash": {
+        "title": "BloumeChat",
+        "starting": "Werin em dest pê bikin…",
+        "downloadingTitle": "Nûvekirina ji bo BloumeChat",
+        "downloadingDetail": "Téléchargement… {{percent}} %",
+        "versions": "{{from}} → {{to}}",
+        "installingTitle": "Sazkirina nûvekirinê",
+        "installingHint": "BloumeChat dê bixweber ji nû ve dest pê bike.",
+        "errorTitle": "Nûvekirin bi ser neket",
+        "errorHint": "Pêwendiya xwe kontrol bike. Tu dikarî bi guhertoya heyî berdewam bikî.",
+        "continue": "Berdewam bike",
+        "retry": "Dîsa biceribîne"
+    }
+}
