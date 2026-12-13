@@ -1,0 +1,82 @@
+{
+    "home": {
+        "loading": "Yuklanmoqda BloumeChat...",
+        "back": "Oldingi",
+        "forward": "Keyingi",
+        "offline_title": "BloumeChat bilan bog'lanib bo'lmadi",
+        "offline_desc": "Iltimos, internet ulanishingizni tekshiring. Avtomatik qayta urinish amalga oshirilmoqda.",
+        "offline_retry": "Yana urinib ko'ring"
+    },
+    "screen_picker": {
+        "title": "Ekranni bo'lishish | BloumeChat",
+        "heading": "Nimani baham ko'rishni tanlash",
+        "screens": "Ekranlar",
+        "windows": "Windows",
+        "share": "Ulashish",
+        "cancel": "Bekor qilish",
+        "loading": "Manbalar yuklanmoqda...",
+        "noSources": "Manbalar mavjud emas."
+    },
+    "update": {
+        "title": "Yangilash | Bloumechat",
+        "system_update": "Tizim yangilanishi",
+        "checking": "Tekshirish...",
+        "available": "Yangilanish!",
+        "uptodate": "Eng so'nggi",
+        "downloading": "Yuklab olish",
+        "ready": "O'rnatishga tayyor",
+        "error": "Voy!",
+        "general_title": "Yangilanishlar",
+        "checking_desc": "Biz serverlarimizni Bloumechat ning eng so'nggi versiyasini tekshirmoqdamiz.",
+        "available_desc": "Bloumechat ({{version}}) ning yangi versiyasi mavjud.",
+        "uptodate_desc": "Tabriklaymiz! Siz Bloumechat-ning so'nggi versiyasidan foydalanmoqdasiz.",
+        "downloading_desc": "Yangi fayllarni yuklab olish... Iltimos, ilovani yopmang.",
+        "ready_desc": "Hammasi tayyor! Yangilanishni o'rnatish uchun quyidagi tugmani bosing.",
+        "idle_desc": "Ilovangizni yangilab turing va eng so'nggi xususiyatlardan bahramand bo'ling.",
+        "restart_button": "Qayta ishga tushirish va o'rnatish",
+        "check_button": "Hozir tekshiring",
+        "download_button": "Yangilanishni yuklab oling",
+        "recheck_button": "Ikki marta tekshirish",
+        "ignore_button": "Hozircha e'tiborsiz qoldiring",
+        "footer": "BLOUME SAS • 2026 yilda tashkil etilgan",
+        "bar_ready": "{{version}} yangilanishi tayyor. Uni o'rnatish uchun tizimni qayta ishga tushiring."
+    },
+    "externalLink": {
+        "title": "Tashqi havolani ochishmi?",
+        "message": "Ushbu havola brauzeringizda (asosiy brauzeringizda yoki allaqachon ochilgan oynada) ochiladi.",
+        "openButton": "Ochiq",
+        "cancelButton": "Bekor qilish",
+        "scanning": "Havo ulanishini tahlil qilmoqda…",
+        "verdictSafe": "Ma'lum bo'lgan tahdidlar aniqlanmadi.",
+        "verdictSuspicious": "Ogohlantirish: bu veb-sayt phish-sayt bo'lishi yoki zararli dasturlarni o'z ichiga olishi mumkin.",
+        "verdictMalicious": "Ogohlantirish: ushbu veb-sayt zararli deb belgilangan.",
+        "trustButton": "Ochiq bo'ling va ishoning",
+        "openAnywayButton": "Baribir oching"
+    },
+    "tray": {
+        "trayOpen": "Ochish BloumeChat",
+        "trayAutoLaunch": "Boshlanishda ishga tushirish",
+        "trayCheckUpdates": "Yangilanishlarni tekshiring (Do'kon)",
+        "trayReload": "Zaryad olish",
+        "trayQuit": "Chiqish",
+        "trayNotice": "BloumeChat fon rejimida ishlashda davom etadi. Uni qayta ochish uchun ikonka ustiga bosing.",
+        "trayMuteMic": "Mikrofonni o'chirib qo'ying",
+        "trayUnmuteMic": "Mikrofonni yoqing",
+        "trayDeafen": "Ovozni o'chirish",
+        "trayUndeafen": "Ovozni yana yoqing",
+        "trayInstallUpdate": "Yangilash uchun qayta ishga tushiring ({{version}})"
+    },
+    "splash": {
+        "title": "BloumeChat",
+        "starting": "Boshlaymiz…",
+        "downloadingTitle": "BloumeChat ga yangilash",
+        "downloadingDetail": "Yuklab olish… {{percent}} %",
+        "versions": "{{from}} → {{to}}",
+        "installingTitle": "Yangilanishni o'rnatish",
+        "installingHint": "BloumeChat avtomatik ravishda qayta ishga tushadi.",
+        "errorTitle": "Yangilash muvaffaqiyatsiz tugadi",
+        "errorHint": "Ulanishingizni tekshiring. Joriy versiyadan foydalanishni davom ettirishingiz mumkin.",
+        "continue": "Davom ettiring",
+        "retry": "Yana urinib ko'ring"
+    }
+}
