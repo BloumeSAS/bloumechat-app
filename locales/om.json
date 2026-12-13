@@ -1,0 +1,82 @@
+{
+    "home": {
+        "loading": "Fe'aa jira BloumeChat...",
+        "back": "Kan dura",
+        "forward": "Itti Aansu",
+        "offline_title": "BloumeChat quunnamuu hin dandeenye",
+        "offline_desc": "Maaloo qunnamtii interneetii keessanii ilaalaa. Irra deebiin ofumaan yaalamuun adeemsarra jira.",
+        "offline_retry": "Irra deebi'ii yaali"
+    },
+    "screen_picker": {
+        "title": "Iskiriinii hirmaachuu | BloumeChat",
+        "heading": "Waan qoodamu filachuu",
+        "screens": "Iskiriiniiwwan",
+        "windows": "Foddaawwan",
+        "share": "Hiri",
+        "cancel": "Haqi",
+        "loading": "Maddoota fe'aa jira...",
+        "noSources": "Maddi hin argamne."
+    },
+    "update": {
+        "title": "Haaromsa | Bloumechat",
+        "system_update": "Haaromsa sirnaa",
+        "checking": "Ilaalaa jira...",
+        "available": "Haaromsa!",
+        "uptodate": "Hanga yeroo ammaa",
+        "downloading": "Buufadhu",
+        "ready": "Instoolii gochuuf qophaa'e",
+        "error": "Yaa!",
+        "general_title": "Haaromsa",
+        "checking_desc": "Nuti sarvaroota keenya gara vershinii Bloumechat isa yeroo ammaa jiruutti sakattaasaa jirra.",
+        "available_desc": "Garaagarummaan haaraan Bloumechat ({{version}}) ni argama.",
+        "uptodate_desc": "Baga gammaddan! Isin gosa Bloumechat isa yeroo ammaa fayyadamaa jirtu.",
+        "downloading_desc": "Faayiloota haaraa deebisaa jira... Maaloo appilikeeshinicha hin cufinaa.",
+        "ready_desc": "Wanti hundinuu qophaa'eera! Haaromsa fe'uuf qabduu armaan gadii cuqaasi.",
+        "idle_desc": "Amala haaraa fayyadamuuf appii kee yeroo yeroon haaromsi.",
+        "restart_button": "Irra Deebi'ii Hojjechiisii fi Fe'i",
+        "check_button": "Amma ilaali",
+        "download_button": "Haaromsa buufadhu",
+        "recheck_button": "Irra deebi'ii ilaali",
+        "ignore_button": "Amma dhiisi",
+        "footer": "BLOUME SAS • Bara 2026tti hundeeffame",
+        "bar_ready": "Haaromsi {{version}} qophaa'eera. Isa fe'uuf maaloo irra deebi'ii jalqabi."
+    },
+    "externalLink": {
+        "title": "Geessituu alaa banaa?",
+        "message": "Geessituun kun biraawzarii keessan keessatti ni banama (biraawzarii keessan kan idilee yookaan foddaa duraan baname keessatti).",
+        "openButton": "Bani",
+        "cancelButton": "Haqi",
+        "scanning": "Hidhaa xiinxalaa jira…",
+        "verdictSafe": "Sodaan beekamu hin argamne.",
+        "verdictSuspicious": "Akeekkachiisa: Marsariitiin kun kan isin gowwoomsu yookaan maaliweeriin kan qabu ta'uu danda'a.",
+        "verdictMalicious": "Akeekkachiisa: Marsariitiin kun akka miidhaa geessisuutti mallatteeffameera.",
+        "trustButton": "Banaa ta'i, amanaas.",
+        "openAnywayButton": "Akkasumaan banaa"
+    },
+    "tray": {
+        "trayOpen": "Bani BloumeChat",
+        "trayAutoLaunch": "Yeroo jalqabutti raasi",
+        "trayCheckUpdates": "Haaromsa ilaali (Suuqii)",
+        "trayReload": "Dibaa guutuu",
+        "trayQuit": "Bahi",
+        "trayNotice": "BloumeChat duubaan hojjechuu itti fufa. Irra deebiin banuuf mallattoo isaa cuqaasi.",
+        "trayMuteMic": "Maaykirofoonicha callisi",
+        "trayUnmuteMic": "Maaykirofoonicha ban",
+        "trayDeafen": "Sagalee cufi",
+        "trayUndeafen": "Sagalee deebisii ban",
+        "trayInstallUpdate": "Haaromsuuf irra deebi'i ({{version}})"
+    },
+    "splash": {
+        "title": "BloumeChat",
+        "starting": "Kottaa jalqabnu...",
+        "downloadingTitle": "Haaromsi gara BloumeChat",
+        "downloadingDetail": "Buufamaa jira… {{percent}} %",
+        "versions": "{{from}} gara {{to}}",
+        "installingTitle": "Haaromsa fe'uu",
+        "installingHint": "BloumeChat ofumaan irra deebi'ee jalqaba.",
+        "errorTitle": "Haaromsuun hin milkoofne",
+        "errorHint": "Qunnamtii kee ilaali. Vershinii amma jiru fayyadamuun itti fufuu dandeessa.",
+        "continue": "Itti fufi",
+        "retry": "Irra deebi'ii yaali"
+    }
+}
