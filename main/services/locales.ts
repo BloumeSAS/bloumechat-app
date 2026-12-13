@@ -234,9 +234,14 @@ function matchLocale(raw: string): SupportedLocale | null {
   const parts = raw.split(/[-_]/);
   const language = parts[0].toLowerCase();
   // Traditional Chinese is also announced by region or script (zh-HK, zh-Hant…).
-  if (language === "zh" && parts.slice(1).some((p) => /^(tw|hk|mo|hant)$/i.test(p))) return "zh-TW";
+  if (
+    language === "zh" &&
+    parts.slice(1).some((p) => /^(tw|hk|mo|hant)$/i.test(p))
+  )
+    return "zh-TW";
   // Spanish of any other country than Spain is the Latin American one (es-MX, es-AR…).
-  if (language === "es" && parts[1] && parts[1].toUpperCase() !== "ES") return "es-419";
+  if (language === "es" && parts[1] && parts[1].toUpperCase() !== "ES")
+    return "es-419";
   const regional = `${language}-${(parts[1] || "").toUpperCase()}`;
   if (regional in LOCALES) return regional as SupportedLocale;
   return language in LOCALES ? (language as SupportedLocale) : null;
