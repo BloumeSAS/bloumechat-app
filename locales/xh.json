@@ -1,0 +1,82 @@
+{
+    "home": {
+        "loading": "Kulayishwa BloumeChat...",
+        "back": "Okwangaphambili",
+        "forward": "Okulandelayo",
+        "offline_title": "Akunakunxibelelana no-BloumeChat",
+        "offline_desc": "Nceda ujonge uqhagamshelwano lwakho lwe-intanethi. Kuya kuzama kwakhona ngokuzenzekelayo.",
+        "offline_retry": "Zama kwakhona"
+    },
+    "screen_picker": {
+        "title": "Ukwabelana ngescreen | BloumeChat",
+        "heading": "Ukukhetha into oza kuyabelana ngayo",
+        "screens": "Izikrini",
+        "windows": "I-Windows",
+        "share": "Yabelana",
+        "cancel": "Rhoxisa",
+        "loading": "Kulayishwa imithombo...",
+        "noSources": "Akukho mthombo ufumanekayo."
+    },
+    "update": {
+        "title": "Uhlaziyo | Bloumechat",
+        "system_update": "Uhlaziyo lwenkqubo",
+        "checking": "Kuyajongwa...",
+        "available": "Uhlaziyo!",
+        "uptodate": "Kweli xesha langoku",
+        "downloading": "Khuphela",
+        "ready": "Kulungele ukufakwa",
+        "error": "Hawu!",
+        "general_title": "Uhlaziyo",
+        "checking_desc": "Sikhangela kwiiseva zethu uguqulelo lwamva nje lwe-Bloumechat.",
+        "available_desc": "Inguqulelo entsha ye-Bloumechat ({{version}}) iyafumaneka.",
+        "uptodate_desc": "Halala! Usebenzisa uguqulelo lwamva nje lwe-Bloumechat.",
+        "downloading_desc": "Kulandwa iifayile ezintsha... Nceda ungayivali le-application.",
+        "ready_desc": "Yonke into ilungile! Cofa iqhosha elingezantsi ukuze ufake uhlaziyo.",
+        "idle_desc": "Gcina i-app yakho ihlaziyiwe ukuze ukonwabele iimpawu zamva nje.",
+        "restart_button": "Qalisa ngokutsha uze ufake",
+        "check_button": "Jonga ngoku",
+        "download_button": "Khuphela uhlaziyo",
+        "recheck_button": "Qinisekisa kwakhona",
+        "ignore_button": "Yiyeke okwangoku",
+        "footer": "BLOUME SAS • Yasekwa ngo-2026",
+        "bar_ready": "Uhlaziyo lwe-{{version}} selulungile. Nceda uqalise kwakhona ukuze kufakelwe."
+    },
+    "externalLink": {
+        "title": "Uvule ikhonkco langaphandle?",
+        "message": "Eli khonkco liza kuvulwa kwibrawuza yakho (mhlawumbi kwibrawuza yakho esisiseko okanye kwi-window esele ivuliwe).",
+        "openButton": "Vula",
+        "cancelButton": "Rhoxisa",
+        "scanning": "Kuhlalutywa ikhonkco…",
+        "verdictSafe": "Akukho zisongelo zaziwayo ezifunyenweyo.",
+        "verdictSuspicious": "Isilumkiso: le webhusayithi isenokuba yindawo yokukrexeza okanye iqulethe i-malware.",
+        "verdictMalicious": "Isilumkiso: le webhusayithi iphawulwe njengobungozi.",
+        "trustButton": "Yiba novulekile kwaye uthembe",
+        "openAnywayButton": "Yivule kunjalo"
+    },
+    "tray": {
+        "trayOpen": "Vula BloumeChat",
+        "trayAutoLaunch": "Qalisa xa kuqaliswa",
+        "trayCheckUpdates": "Jonga uhlaziyo (Ivenkile)",
+        "trayReload": "Yiphinde ugcwalise",
+        "trayQuit": "Phuma",
+        "trayNotice": "I-BloumeChat iyaqhubeka isebenza ngasemva. Cofa kwi-ayikhoni ukuze uyivule kwakhona.",
+        "trayMuteMic": "Thulisa imakrofoni",
+        "trayUnmuteMic": "Vula imakrofoni",
+        "trayDeafen": "Thulisa isandi",
+        "trayUndeafen": "Vula isandi kwakhona",
+        "trayInstallUpdate": "Qalisa ngokutsha ukuze uhlaziye ({{version}})"
+    },
+    "splash": {
+        "title": "BloumeChat",
+        "starting": "Masisiqale…",
+        "downloadingTitle": "Hlaziya u-BloumeChat",
+        "downloadingDetail": "Ikhutshelwa… {{percent}} %",
+        "versions": "{{from}} → {{to}}",
+        "installingTitle": "Ukufakwa kohlaziyo",
+        "installingHint": "BloumeChat iza kuqalisa ngokutsha ngokuzenzekelayo.",
+        "errorTitle": "Uhlaziyo luyile",
+        "errorHint": "Jonga uqhagamshelwano lwakho. Ungaqhubeka usebenzisa inguqulelo ekhoyo.",
+        "continue": "Qhubeka",
+        "retry": "Zama kwakhona"
+    }
+}
