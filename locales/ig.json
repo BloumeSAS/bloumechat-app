@@ -1,0 +1,82 @@
+{
+    "home": {
+        "loading": "Na-ebunye BloumeChat...",
+        "back": "Nke gara aga",
+        "forward": "Na-esote",
+        "offline_title": "Enweghị ike ịkpọtụrụ BloumeChat",
+        "offline_desc": "Biko lelee njikọ Ịntanetị gị. A na-agbalịghachi akpaghị aka ugbu a.",
+        "offline_retry": "Gbalịa ọzọ"
+    },
+    "screen_picker": {
+        "title": "Ikekọrịta ihuenyo | BloumeChat",
+        "heading": "Ịhọrọ ihe ị ga-ekekọrịta",
+        "screens": "Ihe ngosi",
+        "windows": "Windọs",
+        "share": "Kekọrịta",
+        "cancel": "Kwụsị",
+        "loading": "Na-ebunye isi mmalite...",
+        "noSources": "Enweghị isi mmalite dị."
+    },
+    "update": {
+        "title": "Mmelite | Bloumechat",
+        "system_update": "Mmelite usoro",
+        "checking": "Na-enyocha...",
+        "available": "Mmelite!",
+        "uptodate": "Ruru ugbu a",
+        "downloading": "Budata",
+        "ready": "Dị njikere iwunye",
+        "error": "Ehee!",
+        "general_title": "Mmelite",
+        "checking_desc": "Anyị na-enyocha sava anyị maka mbipute kacha ọhụrụ nke Bloumechat.",
+        "available_desc": "Ụdị ọhụrụ nke Bloumechat ({{version}}) dị.",
+        "uptodate_desc": "Ekele! Ị na-eji mbipute kachasị ọhụrụ nke Bloumechat.",
+        "downloading_desc": "Na-ebudata faịlụ ọhụrụ... Biko, egbula ngwa ahụ.",
+        "ready_desc": "Ihe niile dị njikere! Pịa bọtịnụ dị n'okpuru iji wụnye mmelite.",
+        "idle_desc": "Mee ka ngwa gị dị ọhụrụ ka ị nwee ike iji atụmatụ kacha ọhụrụ.",
+        "restart_button": "Maliteghachi ma wụnye",
+        "check_button": "Lelee ugbu a",
+        "download_button": "Budata mmelite ahụ",
+        "recheck_button": "Lelee ya ugboro abụọ",
+        "ignore_button": "Chefuo ya ugbu a",
+        "footer": "BLOUME SAS • E hiwere ya na 2026",
+        "bar_ready": "Mmelite {{version}} dị njikere. Biko malitegharịa ya ka ị wụnye ya."
+    },
+    "externalLink": {
+        "title": "Mepee njikọ mpụga?",
+        "message": "Njikọ a ga-emeghe na ihe nchọgharị gị (ma ọ bụ ihe nchọgharị ndabara gị ma ọ bụ windo nke emeghewo).",
+        "openButton": "Mepee",
+        "cancelButton": "Kwụsị",
+        "scanning": "Na-enyocha njikọ ahụ…",
+        "verdictSafe": "Enweghị ihe egwu a maara hụrụ.",
+        "verdictSuspicious": "Ịdọ aka ná ntị: weebụsaịtị a nwere ike ịbụ saịtị phishing ma ọ bụ nwee malware.",
+        "verdictMalicious": "Ịdọ aka ná ntị: e kpọrọ weebụsaịtị a dị ize ndụ.",
+        "trustButton": "Nwee obi mepere emepe ma kwere",
+        "openAnywayButton": "Mepee ya n'agbanyeghị"
+    },
+    "tray": {
+        "trayOpen": "Mepee BloumeChat",
+        "trayAutoLaunch": "Gbaa ọsọ mgbe ịmalite",
+        "trayCheckUpdates": "Lelee mmelite (Ụlọ Ahịa)",
+        "trayReload": "Tụgharịa ume",
+        "trayQuit": "Pụọ",
+        "trayNotice": "BloumeChat na-aga n'ihu na-arụ ọrụ n'azụ. Pịa akara ngosi ahụ iji mepee ya ọzọ.",
+        "trayMuteMic": "Kwụsị ụda nke mikrofon",
+        "trayUnmuteMic": "Gbaa maịkrofon",
+        "trayDeafen": "Kwụsị ụda",
+        "trayUndeafen": "Tọghata ụda azụ",
+        "trayInstallUpdate": "Maliteghachi iji melite ({{version}})"
+    },
+    "splash": {
+        "title": "BloumeChat",
+        "starting": "Ka anyị bido…",
+        "downloadingTitle": "Mmelite na BloumeChat",
+        "downloadingDetail": "Na-ebudata… {{percent}} %",
+        "versions": "{{from}} → {{to}}",
+        "installingTitle": "Ịwụnye mmelite",
+        "installingHint": "BloumeChat ga-amaliteghachi onwe ya.",
+        "errorTitle": "Mmelite dara ada",
+        "errorHint": "Lelee njikọ gị. Ị nwere ike ịga n'ihu iji mbipute dị ugbu a.",
+        "continue": "Gaa n'ihu",
+        "retry": "Gbalịa ọzọ"
+    }
+}
