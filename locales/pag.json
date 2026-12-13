@@ -1,0 +1,82 @@
+{
+    "home": {
+        "loading": "Ikakarga so BloumeChat...",
+        "back": "Akalabas",
+        "forward": "Sumunod",
+        "offline_title": "Ag na-kontak si BloumeChat",
+        "offline_desc": "Ipangasi yo, i-check yo so koneksyon yo ed internet. Walay otomatikon pan-subok lamet ya nagagawa.",
+        "offline_retry": "Subok lamet"
+    },
+    "screen_picker": {
+        "title": "Panag-share na screen | BloumeChat",
+        "heading": "Pampili no antoy ibunog",
+        "screens": "Saray screen",
+        "windows": "Bintana",
+        "share": "I-share",
+        "cancel": "Ikansela",
+        "loading": "Manlolo-load iray sources...",
+        "noSources": "Anggapoy nanlapuan."
+    },
+    "update": {
+        "title": "Update | Bloumechat",
+        "system_update": "Update na sistema",
+        "checking": "I-check...",
+        "available": "Update!",
+        "uptodate": "Pinaka-balo",
+        "downloading": "I-download",
+        "ready": "Akabaraan la ya i-install",
+        "error": "Ay!",
+        "general_title": "Saray Balita",
+        "checking_desc": "I-check mi ray server mi para ed sankabaloan a bersyon na Bloumechat.",
+        "available_desc": "Wala la'y balon bersyon na Bloumechat ({{version}}).",
+        "uptodate_desc": "Maligayang bati! Gagamiten yo so sankabaloan a bersyon na Bloumechat.",
+        "downloading_desc": "Kukuanen iray balon file... Paki-ag yo isara so application.",
+        "ready_desc": "Akaparaan la so amin! I-click so buton ed leksab pian i-install so update.",
+        "idle_desc": "I-update so app mo pian nagawaan mo ray sankabaloan ya features.",
+        "restart_button": "I-restart tan i-install",
+        "check_button": "I-check natan",
+        "download_button": "I-download so update.",
+        "recheck_button": "I-check lamet",
+        "ignore_button": "Baliwalaen pa natan",
+        "footer": "BLOUME SAS • Niletneg nen 2026",
+        "bar_ready": "Akabaraan la so {{version}} update. I-restart yo pa pian nai-install."
+    },
+    "externalLink": {
+        "title": "Ilukas so eksternal ya link?",
+        "message": "Onlukas iyan link ed browser mo (balang no say default browser mo o ed sakey ya akalukas lan window).",
+        "openButton": "Lukas",
+        "cancelButton": "Ikansela",
+        "scanning": "I-analisa so link…",
+        "verdictSafe": "Anggapoy naamtaan ya peligro.",
+        "verdictSuspicious": "Patanir: sayan website et nayarin panag-phishing o walay malware to.",
+        "verdictMalicious": "Babala: sayan website et tinandaan ya makaderal.",
+        "trustButton": "Magmaliw kan bukas tan manmatalek.",
+        "openAnywayButton": "Bukasan mo nin siansia."
+    },
+    "tray": {
+        "trayOpen": "Ilukas BloumeChat",
+        "trayAutoLaunch": "Pataniren no onggapo",
+        "trayCheckUpdates": "I-check so saray update (Store)",
+        "trayReload": "Manpabiskeg",
+        "trayQuit": "Paway",
+        "trayNotice": "Mantutuloy ya omandar so BloumeChat ed beneg. I-click so icon pian lukasan lamet.",
+        "trayMuteMic": "I-mute so mikropono.",
+        "trayUnmuteMic": "I-on so mikropono.",
+        "trayDeafen": "I-mute so tanol",
+        "trayUndeafen": "Isalat so tanol.",
+        "trayInstallUpdate": "I-restart pian i-update ({{version}})"
+    },
+    "splash": {
+        "title": "Say sakey a linya ya akakera ed gulis.",
+        "starting": "Igapo tayo la…",
+        "downloadingTitle": "I-update so BloumeChat",
+        "downloadingDetail": "Idedownload… {{percent}} %",
+        "versions": "{{from}} → {{to}}",
+        "installingTitle": "I-i-install so update",
+        "installingHint": "Mang-restart ya bukor so BloumeChat.",
+        "errorTitle": "Ag nagmaliw so update.",
+        "errorHint": "I-check so koneksyon mo. Nayari mon ituloy so panggamit ed say kasalukuyan a bersyon.",
+        "continue": "Ituloy",
+        "retry": "Subok lamet"
+    }
+}
