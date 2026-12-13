@@ -1,0 +1,82 @@
+{
+    "home": {
+        "loading": "Lueden BloumeChat...",
+        "back": "Virdrun",
+        "forward": "Nächst",
+        "offline_title": "Et ass net méiglech, BloumeChat ze kontaktéieren.",
+        "offline_desc": "W.e.g. kontrolléiert Är Internetverbindung. Eng automatesch Neiwiederhuelung ass amgaang.",
+        "offline_retry": "Probéier nach eng Kéier"
+    },
+    "screen_picker": {
+        "title": "Bildschiermdeelen | BloumeChat",
+        "heading": "Wielen, wat een deelt",
+        "screens": "Bildschirmer",
+        "windows": "Fënsteren",
+        "share": "Deelen",
+        "cancel": "Ofsoen",
+        "loading": "Quellen lueden...",
+        "noSources": "Keng Quellen verfügbar."
+    },
+    "update": {
+        "title": "Aktualiséierung | Bloumechat",
+        "system_update": "Systemaktualiséierung",
+        "checking": "Iwwerpréiwen...",
+        "available": "Aktualiséierung!",
+        "uptodate": "Op dem neiste Stand",
+        "downloading": "Eroflueden",
+        "ready": "Bereet fir ze installéieren",
+        "error": "Ups!",
+        "general_title": "Aktualiséierungen",
+        "checking_desc": "Mir kontrolléieren eis Server op déi lescht Versioun vun Bloumechat.",
+        "available_desc": "Eng nei Versioun vun Bloumechat ({{version}}) ass verfügbar.",
+        "uptodate_desc": "Gléckwënsch! Dir benotzt déi lescht Versioun vun Bloumechat.",
+        "downloading_desc": "Nei Dateien lueden... W.e.g. maacht d'Applikatioun net zou.",
+        "ready_desc": "Alles ass prett! Klickt op de Knäppchen hei ënnen fir den Update z'installéieren.",
+        "idle_desc": "Halt deng App op dem neiste Stand, fir déi lescht Funktiounen ze genéissen.",
+        "restart_button": "Nei starten an installéieren",
+        "check_button": "Préift elo",
+        "download_button": "Luet d'Aktualiséierung erof",
+        "recheck_button": "Zweemol iwwerpréiwen",
+        "ignore_button": "Fir de Moment ignoréieren",
+        "footer": "BLOUME SAS • Gegrënnt am Joer 2026",
+        "bar_ready": "D'{{version}}-Aktualiséierung ass prett. W.e.g. restartéiert fir se z'installéieren."
+    },
+    "externalLink": {
+        "title": "Eng extern Link opmaachen?",
+        "message": "Dëse Link gëtt an Ärem Browser opgemaach (entweder an Ärem Standardbrowser oder an engem schonn opgemaachten Fënster).",
+        "openButton": "Op",
+        "cancelButton": "Ofsoen",
+        "scanning": "Verbindung analyséieren…",
+        "verdictSafe": "Keng bekannt Geforen detektéiert.",
+        "verdictSuspicious": "Warnung: Dës Websäit kéint eng Phishing-Säit sinn oder Malware enthalen.",
+        "verdictMalicious": "Warnung: Dës Websäit gouf als schiedlech markéiert.",
+        "trustButton": "Sidd oppen a vertraut",
+        "openAnywayButton": "Maach et trotzdem op."
+    },
+    "tray": {
+        "trayOpen": "Maacht BloumeChat op",
+        "trayAutoLaunch": "Lauf bei Start-up",
+        "trayCheckUpdates": "Op Updates kontrolléieren (Store)",
+        "trayReload": "Nei oplueden",
+        "trayQuit": "Ausgang",
+        "trayNotice": "BloumeChat continue de tourner en arrière-plan. Cliquez sur l'icône pour rouvrir.",
+        "trayMuteMic": "Schalt de Mikrofon stumm",
+        "trayUnmuteMic": "Schalt de Mikrofon un.",
+        "trayDeafen": "Schalt de Sound stumm",
+        "trayUndeafen": "Schalt de Sound erëm un.",
+        "trayInstallUpdate": "Nei starten fir ze aktualiséieren ({{version}})"
+    },
+    "splash": {
+        "title": "BloumeChat",
+        "starting": "Loosst eis ufänken…",
+        "downloadingTitle": "Aktualiséieren op BloumeChat",
+        "downloadingDetail": "Downloaden… {{percent}} %",
+        "versions": "{{from}} → {{to}}",
+        "installingTitle": "D'Installatioun vum Update",
+        "installingHint": "BloumeChat fänkt automatesch nees un.",
+        "errorTitle": "Update gescheitert",
+        "errorHint": "Préift Är Verbindung. Dir kënnt weiderhin d'aktuell Versioun benotzen.",
+        "continue": "Weidergoen",
+        "retry": "Probéier nach eng Kéier"
+    }
+}
