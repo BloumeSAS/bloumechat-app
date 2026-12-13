@@ -126,6 +126,7 @@ interface WindowIpc {
   setAccountAccentColor(color: string): void;
   getAccountTheme(): Promise<unknown>;
   setAccountTheme(theme: unknown): void;
+      setAccountPremium?(premium: boolean): void;
 }
 
 declare global {
