@@ -156,6 +156,8 @@ export default function HomePage() {
           applyAccentColor(accentColor);
           window.ipc.setAccountAccentColor?.(accentColor);
         }
+      } else if (event.data?.type === "PLAN_CHANGED") {
+        window.ipc.setAccountPremium?.(event.data.premium === true);
       } else if (event.data?.type === "SHOW_NOTIFICATION") {
         window.ipc.showNotification(event.data.notification);
       } else if (event.data?.type === "SET_BADGE_COUNT") {
@@ -368,7 +370,7 @@ export default function HomePage() {
           <iframe
             ref={iframeRef}
             src={siteUrl}
-            allow="camera; microphone; display-capture; fullscreen"
+            allow="camera; microphone; display-capture; fullscreen; publickey-credentials-get; publickey-credentials-create"
             onLoad={() => setTimeout(markReady, 500)}
             className="w-full h-full border-none absolute left-0 right-0 bottom-0"
             style={{
