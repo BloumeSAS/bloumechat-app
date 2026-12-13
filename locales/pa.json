@@ -1,0 +1,82 @@
+{
+    "home": {
+        "loading": "ਲੋਡ ਹੋ ਰਿਹਾ ਹੈ BloumeChat...",
+        "back": "ਪਿਛਲਾ",
+        "forward": "ਅਗਲਾ",
+        "offline_title": "ਸੰਪਰਕ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਿਆ BloumeChat",
+        "offline_desc": "ਕਿਰਪਾ ਕਰਕੇ ਆਪਣਾ ਇੰਟਰਨੈੱਟ ਕਨੈਕਸ਼ਨ ਜਾਂਚੋ। ਇੱਕ ਆਟੋਮੈਟਿਕ ਮੁੜ ਕੋਸ਼ਿਸ਼ ਚੱਲ ਰਹੀ ਹੈ।",
+        "offline_retry": "ਫਿਰ ਕੋਸ਼ਿਸ਼ ਕਰੋ"
+    },
+    "screen_picker": {
+        "title": "ਸਕ੍ਰੀਨ ਸਾਂਝਾ ਕਰਨਾ | BloumeChat",
+        "heading": "ਸਾਂਝਾ ਕਰਨ ਲਈ ਚੁਣਨਾ",
+        "screens": "ਸਕ੍ਰੀਨਾਂ",
+        "windows": "ਵਿੰਡੋਜ਼",
+        "share": "ਸਾਂਝਾ ਕਰੋ",
+        "cancel": "ਰੱਦ ਕਰੋ",
+        "loading": "ਸਰੋਤ ਲੋਡ ਹੋ ਰਹੇ ਹਨ...",
+        "noSources": "ਕੋਈ ਸਰੋਤ ਉਪਲਬਧ ਨਹੀਂ।"
+    },
+    "update": {
+        "title": "ਅੱਪਡੇਟ | Bloumechat",
+        "system_update": "ਸਿਸਟਮ ਅੱਪਡੇਟ",
+        "checking": "ਜਾਂਚ ਕਰ ਰਿਹਾ ਹੈ...",
+        "available": "ਅੱਪਡੇਟ!",
+        "uptodate": "ਅੱਪ-ਟੂ-ਡੇਟ",
+        "downloading": "ਡਾਊਨਲੋਡ",
+        "ready": "ਇੰਸਟਾਲ ਕਰਨ ਲਈ ਤਿਆਰ",
+        "error": "ਓਪਸ!",
+        "general_title": "ਅੱਪਡੇਟ",
+        "checking_desc": "ਅਸੀਂ Bloumechat ਦੇ ਨਵੀਨਤਮ ਸੰਸਕਰਨ ਲਈ ਆਪਣੇ ਸਰਵਰਾਂ ਦੀ ਜਾਂਚ ਕਰ ਰਹੇ ਹਾਂ।",
+        "available_desc": "Bloumechat ({{version}}) ਦਾ ਨਵਾਂ ਸੰਸਕਰਣ ਉਪਲਬਧ ਹੈ।",
+        "uptodate_desc": "ਵਧਾਈਆਂ! ਤੁਸੀਂ Bloumechat ਦਾ ਨਵੀਨਤਮ ਸੰਸਕਰਨ ਵਰਤ ਰਹੇ ਹੋ।",
+        "downloading_desc": "ਨਵੀਆਂ ਫਾਈਲਾਂ ਪ੍ਰਾਪਤ ਹੋ ਰਹੀਆਂ ਹਨ... ਕਿਰਪਾ ਕਰਕੇ ਐਪਲੀਕੇਸ਼ਨ ਨੂੰ ਬੰਦ ਨਾ ਕਰੋ।",
+        "ready_desc": "ਸਭ ਕੁਝ ਤਿਆਰ ਹੈ! ਅੱਪਡੇਟ ਇੰਸਟਾਲ ਕਰਨ ਲਈ ਹੇਠਾਂ ਦਿੱਤੇ ਬਟਨ 'ਤੇ ਕਲਿੱਕ ਕਰੋ।",
+        "idle_desc": "ਨਵੀਨਤਮ ਫੀਚਰਾਂ ਦਾ ਆਨੰਦ ਲੈਣ ਲਈ ਆਪਣੀ ਐਪ ਨੂੰ ਅੱਪ-ਟੂ-ਡੇਟ ਰੱਖੋ।",
+        "restart_button": "ਦੁਬਾਰਾ ਸ਼ੁਰੂ ਕਰੋ ਅਤੇ ਇੰਸਟਾਲ ਕਰੋ",
+        "check_button": "ਹੁਣ ਦੇਖੋ",
+        "download_button": "ਅੱਪਡੇਟ ਡਾਊਨਲੋਡ ਕਰੋ",
+        "recheck_button": "ਦੁਬਾਰਾ ਜਾਂਚ ਕਰੋ",
+        "ignore_button": "ਹੁਣ ਲਈ ਨਜ਼ਰਅੰਦਾਜ਼ ਕਰੋ",
+        "footer": "ਬਲੂਮ ਐਸਏਐਸ • ਸਥਾਪਿਤ 2026 ਵਿੱਚ",
+        "bar_ready": "{{version}} ਅੱਪਡੇਟ ਤਿਆਰ ਹੈ। ਇਸਨੂੰ ਇੰਸਟਾਲ ਕਰਨ ਲਈ ਕਿਰਪਾ ਕਰਕੇ ਰੀਸਟਾਰਟ ਕਰੋ।"
+    },
+    "externalLink": {
+        "title": "ਬਾਹਰੀ ਲਿੰਕ ਖੋਲ੍ਹੋ?",
+        "message": "ਇਹ ਲਿੰਕ ਤੁਹਾਡੇ ਬ੍ਰਾਊਜ਼ਰ ਵਿੱਚ ਖੁੱਲੇਗਾ (ਤੁਹਾਡੇ ਡਿਫੌਲਟ ਬ੍ਰਾਊਜ਼ਰ ਜਾਂ ਪਹਿਲਾਂ ਤੋਂ ਖੁੱਲੀ ਹੋਈ ਵਿੰਡੋ ਵਿੱਚ)।",
+        "openButton": "ਖੋਲ੍ਹੋ",
+        "cancelButton": "ਰੱਦ ਕਰੋ",
+        "scanning": "ਲਿੰਕ ਦਾ ਵਿਸ਼ਲੇਸ਼ਣ ਕਰ ਰਿਹਾ ਹੈ…",
+        "verdictSafe": "ਕੋਈ ਜਾਣਿਆ-ਪਛਾਣਿਆ ਖ਼ਤਰਾ ਪਤਾ ਨਹੀਂ ਲੱਗਾ।",
+        "verdictSuspicious": "ਚੇਤਾਵਨੀ: ਇਹ ਵੈੱਬਸਾਈਟ ਫਿਸ਼ਿੰਗ ਸਾਈਟ ਹੋ ਸਕਦੀ ਹੈ ਜਾਂ ਇਸ ਵਿੱਚ ਮਾਲਵੇਅਰ ਹੋ ਸਕਦਾ ਹੈ।",
+        "verdictMalicious": "ਚੇਤਾਵਨੀ: ਇਸ ਵੈੱਬਸਾਈਟ ਨੂੰ ਮਾਲੀਸ਼ੀਅਸ ਵਜੋਂ ਫਲੈਗ ਕੀਤਾ ਗਿਆ ਹੈ।",
+        "trustButton": "ਖੁੱਲ੍ਹੇ ਦਿਲ ਵਾਲੇ ਬਣੋ ਅਤੇ ਭਰੋਸਾ ਰੱਖੋ।",
+        "openAnywayButton": "ਫਿਰ ਵੀ ਖੋਲ੍ਹੋ"
+    },
+    "tray": {
+        "trayOpen": "ਖੋਲ੍ਹੋ BloumeChat",
+        "trayAutoLaunch": "ਸ਼ੁਰੂਆਤ 'ਤੇ ਚਲਾਓ",
+        "trayCheckUpdates": "ਅੱਪਡੇਟਾਂ ਲਈ ਜਾਂਚ ਕਰੋ (ਸਟੋਰ)",
+        "trayReload": "ਦੁਬਾਰਾ ਚਾਰਜ ਕਰੋ",
+        "trayQuit": "ਬਾਹਰ ਨਿਕਲੋ",
+        "trayNotice": "BloumeChat ਪਿਛੋਕੜ ਵਿੱਚ ਚੱਲਦਾ ਰਹਿੰਦਾ ਹੈ। ਇਸਨੂੰ ਮੁੜ ਖੋਲ੍ਹਣ ਲਈ ਆਈਕਨ 'ਤੇ ਕਲਿੱਕ ਕਰੋ।",
+        "trayMuteMic": "ਮਾਈਕ੍ਰੋਫੋਨ ਨੂੰ ਮਿਊਟ ਕਰੋ",
+        "trayUnmuteMic": "ਮਾਈਕ੍ਰੋਫੋਨ ਚਾਲੂ ਕਰੋ",
+        "trayDeafen": "ਆਵਾਜ਼ ਬੰਦ ਕਰੋ",
+        "trayUndeafen": "ਆਵਾਜ਼ ਵਾਪਸ ਚਾਲੂ ਕਰੋ",
+        "trayInstallUpdate": "ਅੱਪਡੇਟ ਕਰਨ ਲਈ ਮੁੜ ਸ਼ੁਰੂ ਕਰੋ ({{version}})"
+    },
+    "splash": {
+        "title": "BloumeChat",
+        "starting": "ਆਓ ਸ਼ੁਰੂ ਕਰੀਏ…",
+        "downloadingTitle": "BloumeChat ਨੂੰ ਅੱਪਡੇਟ ਕਰੋ",
+        "downloadingDetail": "ਡਾਊਨਲੋਡ ਹੋ ਰਿਹਾ ਹੈ… {{percent}} %",
+        "versions": "{{from}} → {{to}}",
+        "installingTitle": "ਅੱਪਡੇਟ ਇੰਸਟਾਲ ਕਰ ਰਿਹਾ ਹੈ",
+        "installingHint": "BloumeChat ਆਪਣੇ ਆਪ ਮੁੜ ਸ਼ੁਰੂ ਹੋ ਜਾਵੇਗਾ।",
+        "errorTitle": "ਅੱਪਡੇਟ ਅਸਫਲ ਹੋ ਗਿਆ",
+        "errorHint": "ਆਪਣਾ ਕਨੈਕਸ਼ਨ ਚੈੱਕ ਕਰੋ। ਤੁਸੀਂ ਮੌਜੂਦਾ ਸੰਸਕਰਨ ਦੀ ਵਰਤੋਂ ਜਾਰੀ ਰੱਖ ਸਕਦੇ ਹੋ।",
+        "continue": "ਜਾਰੀ ਰੱਖੋ",
+        "retry": "ਫਿਰ ਕੋਸ਼ਿਸ਼ ਕਰੋ"
+    }
+}
