@@ -1,0 +1,82 @@
+{
+    "home": {
+        "loading": "Cargant BloumeChat...",
+        "back": "Anterior",
+        "forward": "Següent",
+        "offline_title": "Impossible de contactar amb BloumeChat",
+        "offline_desc": "Si us plau, comproveu la vostra connexió a Internet. S'està duent a terme un intent de connexió automàtic.",
+        "offline_retry": "Torna a provar"
+    },
+    "screen_picker": {
+        "title": "Compartició de pantalla | BloumeChat",
+        "heading": "Triar què compartir",
+        "screens": "Pantalles",
+        "windows": "Windows",
+        "share": "Comparteix",
+        "cancel": "Cancel·lar",
+        "loading": "Cargant fonts...",
+        "noSources": "No hi ha cap font disponible."
+    },
+    "update": {
+        "title": "Actualització | Bloumechat",
+        "system_update": "Actualització del sistema",
+        "checking": "Comprovant...",
+        "available": "Actualització!",
+        "uptodate": "Actualitzat",
+        "downloading": "Descarrega",
+        "ready": "Llest per instal·lar",
+        "error": "Ups!",
+        "general_title": "Actualitzacions",
+        "checking_desc": "Estem comprovant els nostres servidors per a la darrera versió de Bloumechat.",
+        "available_desc": "Està disponible una nova versió de Bloumechat ({{version}}).",
+        "uptodate_desc": "Enhorabona! Esteu utilitzant l'última versió de Bloumechat.",
+        "downloading_desc": "Recuperant nous fitxers... Si us plau, no tanqueu l'aplicació.",
+        "ready_desc": "Tot està a punt! Fes clic al botó de sota per instal·lar l'actualització.",
+        "idle_desc": "Mantingues l'aplicació actualitzada per gaudir de les últimes funcions.",
+        "restart_button": "Reinicia i instal·la",
+        "check_button": "Comprova ara",
+        "download_button": "Descarrega l'actualització",
+        "recheck_button": "Recomprova",
+        "ignore_button": "Ignora per ara",
+        "footer": "BLOUME SAS • Fundada el 2026",
+        "bar_ready": "L'actualització {{version}} està a punt. Torni a engegar el dispositiu per instal·lar-la."
+    },
+    "externalLink": {
+        "title": "Obrir un enllaç extern?",
+        "message": "Aquest enllaç s'obrirà al vostre navegador (ja sigui el navegador per defecte o una finestra que ja estigui oberta).",
+        "openButton": "Obert",
+        "cancelButton": "Cancel·lar",
+        "scanning": "Analitzant l'enllaç…",
+        "verdictSafe": "No s'han detectat amenaces conegudes.",
+        "verdictSuspicious": "Avís: aquest lloc web podria ser un lloc de pesca electrònica o contenir programari maliciós.",
+        "verdictMalicious": "Avís: aquest lloc web ha estat marcat com a maliciós.",
+        "trustButton": "Estigues obert i confia",
+        "openAnywayButton": "Obre-ho igualment"
+    },
+    "tray": {
+        "trayOpen": "Obre BloumeChat",
+        "trayAutoLaunch": "Executar en l'arrencada",
+        "trayCheckUpdates": "Comprova si hi ha actualitzacions (Botiga)",
+        "trayReload": "Recarregar",
+        "trayQuit": "Sortida",
+        "trayNotice": "BloumeChat continua funcionant en segon pla. Feu clic a la icona per tornar-lo a obrir.",
+        "trayMuteMic": "Silencia el micròfon",
+        "trayUnmuteMic": "Encesa el micròfon",
+        "trayDeafen": "Silencia el so",
+        "trayUndeafen": "Torna a activar el so",
+        "trayInstallUpdate": "Reinicia per actualitzar ({{version}})"
+    },
+    "splash": {
+        "title": "BloumeChat",
+        "starting": "Comencem…",
+        "downloadingTitle": "Actualitzar a BloumeChat",
+        "downloadingDetail": "Descarregant… {{percent}} %",
+        "versions": "{{from}} → {{to}}",
+        "installingTitle": "Instal·lant l'actualització",
+        "installingHint": "BloumeChat es reiniciarà automàticament.",
+        "errorTitle": "Actualització fallida",
+        "errorHint": "Verifica la teva connexió. Pots continuar utilitzant la versió actual.",
+        "continue": "Continuar",
+        "retry": "Torna a provar"
+    }
+}
