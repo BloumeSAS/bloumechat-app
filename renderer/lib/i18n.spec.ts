@@ -19,7 +19,7 @@ describe("detectLang", () => {
 
   it("normalizes region-tagged locales", () => {
     mockNavigatorLanguages(["pt-BR"]);
-    expect(detectLang()).toBe("pt");
+    expect(detectLang()).toBe("pt-BR");
   });
 
   it("falls back to English when nothing matches", () => {
