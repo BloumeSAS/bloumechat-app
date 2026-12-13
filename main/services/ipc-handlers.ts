@@ -9,14 +9,19 @@ import {
 } from "electron";
 import Store from "electron-store";
 import type { AppSettings } from "../types/settings";
-import { handleSetBadgeCount, handleSetVoiceActive } from "./badge";
+import {
+  handleSetBadgeCount,
+  handleSetVoiceActive,
+  refreshIcons,
+} from "./badge";
+import { setIconPremium, setIconTheme } from "./app-icon";
 import { startRpcPolling, stopRpcPolling } from "./rpc";
 import { handleThumbarVoiceActive, handleSetMuteState } from "./thumbar";
 import { setTrayVoiceActive, setTrayMuteState } from "./tray";
 import { setVoicePowerMode } from "./voice-power";
 import { confirmAndOpenExternal } from "./external-link";
 import { scanExternalUrl } from "./link-scan";
-import { SUPPORTED_LOCALE_CODES } from "./locales";
+import { resolveSupportedLocale } from "./locales";
 
 /** A notification icon is a small avatar; anything bigger is refused rather than decoded. */
 const MAX_NOTIFICATION_ICON_CHARS = 300_000;
@@ -307,13 +312,9 @@ export function registerIpcHandlers(
   );
   ipcMain.on("set-account-language", (_event, lang: unknown) => {
     if (typeof lang !== "string") return;
-    const code = lang.toLowerCase().split(/[-_]/)[0];
-    if (
-      !SUPPORTED_LOCALE_CODES.includes(
-        code as (typeof SUPPORTED_LOCALE_CODES)[number],
-      )
-    )
-      return;
+    const code = resolveSupportedLocale(lang);
+    // Unknown languages resolve to English: keep the previous value instead.
+    if (code === "en" && !lang.toLowerCase().startsWith("en")) return;
     settingsStore.set("accountLanguage", code);
   });
 
@@ -347,6 +348,16 @@ export function registerIpcHandlers(
     }
     if (Object.keys(clean).length === 0) return;
     settingsStore.set("accountTheme", { isDark, vars: clean });
+    setIconTheme({ vars: clean });
+    refreshIcons(getMainWindow(), getTray());
+  });
+
+  // --- Paid plan (Premium/Basic): adds the premium mascot to the app icon ---
+  ipcMain.on("set-account-premium", (_event, premium: unknown) => {
+    if (typeof premium !== "boolean") return;
+    settingsStore.set("accountPremium", premium);
+    setIconPremium(premium);
+    refreshIcons(getMainWindow(), getTray());
   });
 
   ipcMain.on("set-account-accent-color", (_event, color: unknown) => {
