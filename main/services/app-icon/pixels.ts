@@ -15,9 +15,7 @@ export function hslTripletToRgb(triplet: unknown): Rgb | null {
   const a = s * Math.min(l, 1 - l);
   const channel = (n: number) => {
     const k = (n + h / 30) % 12;
-    return Math.round(
-      255 * (l - a * Math.max(-1, Math.min(k - 3, 9 - k, 1))),
-    );
+    return Math.round(255 * (l - a * Math.max(-1, Math.min(k - 3, 9 - k, 1))));
   };
   return [channel(0), channel(8), channel(4)];
 }
@@ -63,7 +61,10 @@ export function drawCorner(
       const to = ((y + offset) * size + x + offset) * 4;
       const keep = 1 - top[from + 3] / 255;
       for (let c = 0; c < 4; c++) {
-        out[to + c] = Math.min(255, Math.round(top[from + c] + out[to + c] * keep));
+        out[to + c] = Math.min(
+          255,
+          Math.round(top[from + c] + out[to + c] * keep),
+        );
       }
     }
   }
