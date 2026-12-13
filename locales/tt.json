@@ -1,0 +1,82 @@
+{
+    "home": {
+        "loading": "Йөкләнә BloumeChat...",
+        "back": "Алдагы",
+        "forward": "Киләсе",
+        "offline_title": "BloumeChat белән элемтәгә керә алмады",
+        "offline_desc": "Зинһар, интернет тоташуыгызны тикшерегез. Автоматик яңадан тырышу бара.",
+        "offline_retry": "Тагын бер кат тырышыгыз"
+    },
+    "screen_picker": {
+        "title": "Экран уртаклашу | BloumeChat",
+        "heading": "Нәрсәне уртаклашырга сайлау",
+        "screens": "Экраннар",
+        "windows": "Тәрәзәләр",
+        "share": "Уртаклашырга",
+        "cancel": "Бәргә",
+        "loading": "Чыганаклар йөкләнә...",
+        "noSources": "Чыганаклар юк."
+    },
+    "update": {
+        "title": "Яңарту | Bloumechat",
+        "system_update": "Система яңартуы",
+        "checking": "Тикшерә...",
+        "available": "Яңарту!",
+        "uptodate": "Заманча",
+        "downloading": "Йөкләү",
+        "ready": "Урнаштырырга әзер",
+        "error": "Упс!",
+        "general_title": "Яңартулар",
+        "checking_desc": "Без Bloumechat серверларыбызны иң яңа версиягә яңартуны тикшерәбез.",
+        "available_desc": "Bloumechat ({{version}})ның яңа версиясе бар.",
+        "uptodate_desc": "Котлаулар! Сез Bloumechat-ның иң яңа версиясен кулланасыз.",
+        "downloading_desc": "Яңа файлларны йөкләү... Программаны япмагыз.",
+        "ready_desc": "Барысы да әзер! Яңартуны урнаштыру өчен түбәндәге төймәгә басыгыз.",
+        "idle_desc": "Яңа функцияләрдән ләззәт алу өчен кушымтагызны һәрвакыт яңартып торыгыз.",
+        "restart_button": "Яңадан эшләтеп урнаштыру",
+        "check_button": "Хәзер тикшерегез",
+        "download_button": "Яңартуны йөкләгез",
+        "recheck_button": "Ике тапкыр тикшерегез",
+        "ignore_button": "Хәзергә игътибар итмә",
+        "footer": "BLOUME SAS • 2026 елда нигез салынган",
+        "bar_ready": "{{version}} яңартмасы әзер. Аны урнаштыру өчен зинһар, җайланмагызны яңадан башлап җибәрегез."
+    },
+    "externalLink": {
+        "title": "Тышкы сылтаманы ачасыңмы?",
+        "message": "Бу сылтама сезнең браузерда (нечкә браузерда яки инде ачылган тәрәзәдә) ачылачак.",
+        "openButton": "Ачык",
+        "cancelButton": "Бәргә",
+        "scanning": "Сылтаманы анализлый…",
+        "verdictSafe": "Билгеле куркынычлар ачыкланмады.",
+        "verdictSuspicious": "Кисәтү: бу веб-сайт фишинг-сайт булырга мөмкин яки зарарлы программаларны үз эченә алырга мөмкин.",
+        "verdictMalicious": "Кисәтү: бу веб-сайт зарарлы дип билгеләнде.",
+        "trustButton": "Ачык бул һәм ышан",
+        "openAnywayButton": "Шулай да аны ач"
+    },
+    "tray": {
+        "trayOpen": "Ачу BloumeChat",
+        "trayAutoLaunch": "Эшләтеп җибәргәндә эшләт",
+        "trayCheckUpdates": "Яңартуларны тикшерегез (Кибет)",
+        "trayReload": "Яңадан тутыру",
+        "trayQuit": "Чыгу",
+        "trayNotice": "BloumeChat фонда эшләвен дәвам итә. Аны яңадан ачу өчен иконкага басыгыз.",
+        "trayMuteMic": "Микрофонны сүндерү",
+        "trayUnmuteMic": "Микрофонны кабызыгыз",
+        "trayDeafen": "Тавышны сүндер",
+        "trayUndeafen": "Тавышны яңадан кабыз",
+        "trayInstallUpdate": "Яңарту өчен яңадан башлау ({{version}})"
+    },
+    "splash": {
+        "title": "BloumeChat",
+        "starting": "Башлап җибәрәбез…",
+        "downloadingTitle": "BloumeChat-гә яңарту",
+        "downloadingDetail": "Йөкләнә… {{percent}} %",
+        "versions": "{{from}} → {{to}}",
+        "installingTitle": "Яңартуны урнаштыру",
+        "installingHint": "BloumeChat автоматик рәвештә яңадан эшләтеп җибәреләчәк.",
+        "errorTitle": "Яңарту уңышсыз булды",
+        "errorHint": "Тоташуыгызны тикшерегез.  Сез хәзерге версияне куллануны дәвам итә аласыз.",
+        "continue": "Дәвам ит",
+        "retry": "Тагын бер кат тырышыгыз"
+    }
+}
