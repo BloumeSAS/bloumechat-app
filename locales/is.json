@@ -1,0 +1,82 @@
+{
+    "home": {
+        "loading": "Að hlaða BloumeChat...",
+        "back": "Fyrri",
+        "forward": "Næst",
+        "offline_title": "Ekki hægt að hafa samband við BloumeChat",
+        "offline_desc": "Vinsamlegast athugaðu nettenginguna þína. Sjálfvirk endurtilraun er í gangi.",
+        "offline_retry": "Reyndu aftur"
+    },
+    "screen_picker": {
+        "title": "Skjádeiling | BloumeChat",
+        "heading": "Að velja hvað á að deila",
+        "screens": "Skjáir",
+        "windows": "Vindóws",
+        "share": "Deila",
+        "cancel": "Hætta við",
+        "loading": "Að hlaða upp gögnum...",
+        "noSources": "Engar heimildir tiltækar."
+    },
+    "update": {
+        "title": "Uppfærsla | Bloumechat",
+        "system_update": "Kerfisuppfærsla",
+        "checking": "Að athuga...",
+        "available": "Uppfærsla!",
+        "uptodate": "Uppfært",
+        "downloading": "Sækja",
+        "ready": "Tilbúið til uppsetningar",
+        "error": "Úps!",
+        "general_title": "Uppfærslur",
+        "checking_desc": "Við erum að athuga netþjóna okkar fyrir nýjustu útgáfu Bloumechat.",
+        "available_desc": "Ný útgáfa af Bloumechat ({{version}}) er fáanleg.",
+        "uptodate_desc": "Til hamingju! Þú ert að nota nýjustu útgáfuna af Bloumechat.",
+        "downloading_desc": "Að sækja nýjar skrár... Vinsamlegast lokaðu ekki forritinu.",
+        "ready_desc": "Allt er tilbúið! Smelltu á hnappinn hér að neðan til að setja upp uppfærsluna.",
+        "idle_desc": "Haltu forritinu þínu uppfærðu til að njóta nýjustu eiginleikanna.",
+        "restart_button": "Endurræsa og setja upp",
+        "check_button": "Skoðaðu núna",
+        "download_button": "Sæktu uppfærsluna",
+        "recheck_button": "Athugaðu tvisvar",
+        "ignore_button": "Fara framhjá fyrir núna",
+        "footer": "BLOUME SAS • Stofnað árið 2026",
+        "bar_ready": "Uppfærsla {{version}} er tilbúin. Endurræstu til að setja hana upp."
+    },
+    "externalLink": {
+        "title": "Opna ytri hlekk?",
+        "message": "Þessi hlekkur opnast í vafranum þínum (annað hvort í sjálfgefna vafranum þínum eða í glugga sem þegar er opinn).",
+        "openButton": "Opinn",
+        "cancelButton": "Hætta við",
+        "scanning": "Greina tengilinn…",
+        "verdictSafe": "Engin þekkt ógn greind.",
+        "verdictSuspicious": "Viðvörun: Þessi vefsíða gæti verið phishing-síða eða innihalda spilliforrit.",
+        "verdictMalicious": "Viðvörun: Þessi vefsíða hefur verið merkt sem skaðleg.",
+        "trustButton": "Vertu opinn og treystu",
+        "openAnywayButton": "Opnaðu það samt"
+    },
+    "tray": {
+        "trayOpen": "Opna BloumeChat",
+        "trayAutoLaunch": "Keyra við ræsingu",
+        "trayCheckUpdates": "Athuga uppfærslur (Verslun)",
+        "trayReload": "Endurhlaða",
+        "trayQuit": "Útgangur",
+        "trayNotice": "BloumeChat heldur áfram að keyra í bakgrunni. Smelltu á táknið til að opna það aftur.",
+        "trayMuteMic": "Þagga niður hljóðnema",
+        "trayUnmuteMic": "Kveiktu á hljóðnemanum",
+        "trayDeafen": "Þöglaðu hljóðið",
+        "trayUndeafen": "Kveiktu aftur á hljóðinu",
+        "trayInstallUpdate": "Endurræsa til að uppfæra ({{version}})"
+    },
+    "splash": {
+        "title": "BloumeChat",
+        "starting": "Byrjum…",
+        "downloadingTitle": "Uppfærsla á BloumeChat",
+        "downloadingDetail": "Að sækja… {{percent}} %",
+        "versions": "{{from}} → {{to}}",
+        "installingTitle": "Uppsetning uppfærslunnar",
+        "installingHint": "BloumeChat mun endurræsa sjálfkrafa.",
+        "errorTitle": "Uppfærsla mistókst",
+        "errorHint": "Skoðaðu tenginguna þína. Þú getur haldið áfram að nota núverandi útgáfu.",
+        "continue": "Halda áfram",
+        "retry": "Reyndu aftur"
+    }
+}
