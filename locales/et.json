@@ -1,0 +1,82 @@
+{
+    "home": {
+        "loading": "Laaditakse BloumeChat...",
+        "back": "Eelmine",
+        "forward": "Järgmine",
+        "offline_title": "BloumeChat-ga ei õnnestunud ühendust saada",
+        "offline_desc": "Kontrollige oma internetiühendust. Käimas on automaatne uus katse.",
+        "offline_retry": "Proovi uuesti"
+    },
+    "screen_picker": {
+        "title": "Ekraani jagamine | BloumeChat",
+        "heading": "Valida, mida jagada",
+        "screens": "Ekraanid",
+        "windows": "Aknad",
+        "share": "Jaga",
+        "cancel": "Tühista",
+        "loading": "Allikate laadimine...",
+        "noSources": "Allikaid pole saadaval."
+    },
+    "update": {
+        "title": "Uuendus | Bloumechat",
+        "system_update": "Süsteemi uuendamine",
+        "checking": "Kontrollitakse...",
+        "available": "Uuendus!",
+        "uptodate": "Ajakohane",
+        "downloading": "Allalaadimine",
+        "ready": "Paigaldusvalmis",
+        "error": "Oi!",
+        "general_title": "Uuendused",
+        "checking_desc": "Otsime oma serveritelt Bloumechat viimast versiooni.",
+        "available_desc": "Saadaval on Bloumechat ({{version}}) uus versioon.",
+        "uptodate_desc": "Õnnitlused! Te kasutate Bloumechat uusimat versiooni.",
+        "downloading_desc": "Uute failide allalaadimine... Ärge sulgege rakendust.",
+        "ready_desc": "Kõik on valmis! Klõpsake alloleval nupul, et uuendus paigaldada.",
+        "idle_desc": "Hoidke oma rakendus ajakohasena, et saaksite kasutada uusimaid funktsioone.",
+        "restart_button": "Taaskäivitamine ja paigaldamine",
+        "check_button": "Kontrolli kohe",
+        "download_button": "Lae värskendus alla",
+        "recheck_button": "Veenduge veel kord",
+        "ignore_button": "Hetkel ignoreerida",
+        "footer": "BLOUME SAS • Asutatud 2026. aastal",
+        "bar_ready": "Värskendus {{version}} on valmis. Käivitage arvuti uuesti, et see paigaldada."
+    },
+    "externalLink": {
+        "title": "Kas avada välislingi?",
+        "message": "See link avatakse teie brauseris (kas vaikebrauseris või juba avatud aknas).",
+        "openButton": "Ava",
+        "cancelButton": "Tühista",
+        "scanning": "Lingit analüüsitakse…",
+        "verdictSafe": "Tuntud ohte ei ole tuvastatud.",
+        "verdictSuspicious": "Tähelepanu: see veebisait võib olla pettuskatse või sisaldada pahavara.",
+        "verdictMalicious": "Oht: seda veebisaiti on märgitud pahatahtlikuks.",
+        "trustButton": "Avatud olemine ja usaldamine",
+        "openAnywayButton": "Ava ikkagi"
+    },
+    "tray": {
+        "trayOpen": "Ava BloumeChat",
+        "trayAutoLaunch": "Käivitada süsteemi käivitamisel",
+        "trayCheckUpdates": "Uuenduste kontrollimine (Store)",
+        "trayReload": "Laadida",
+        "trayQuit": "Väljumine",
+        "trayNotice": "BloumeChat töötab edasi taustal. Klõpsake ikoonil, et rakendus uuesti avada.",
+        "trayMuteMic": "Lülita mikrofon välja",
+        "trayUnmuteMic": "Mikrofoni sisselülitamine",
+        "trayDeafen": "Heli välja lülitada",
+        "trayUndeafen": "Heli taastamine",
+        "trayInstallUpdate": "Taaskäivita, et uuendada ({{version}})"
+    },
+    "splash": {
+        "title": "BloumeChat",
+        "starting": "Start…",
+        "downloadingTitle": "BloumeChat uuendamine",
+        "downloadingDetail": "Allalaadimine… {{percent}} %",
+        "versions": "{{from}} → {{to}}",
+        "installingTitle": "Värskenduse paigaldamine",
+        "installingHint": "BloumeChat taaskäivitub automaatselt.",
+        "errorTitle": "Uuendamine ei õnnestu",
+        "errorHint": "Kontrolli oma ühendust. Saad jätkata praeguse versiooniga.",
+        "continue": "Jätka",
+        "retry": "Proovi uuesti"
+    }
+}
