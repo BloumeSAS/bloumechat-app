@@ -193,6 +193,8 @@ const handler = {
     ipcRenderer.invoke("get-account-theme"),
   setAccountTheme: (theme: unknown) =>
     ipcRenderer.send("set-account-theme", theme),
+  setAccountPremium: (premium: boolean) =>
+    ipcRenderer.send("set-account-premium", premium),
 };
 
 contextBridge.exposeInMainWorld("ipc", handler);
