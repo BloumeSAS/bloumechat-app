@@ -34,6 +34,7 @@ export default function SplashPage() {
   const d = getDict(lang).splash;
 
   useEffect(() => {
+    document.documentElement.classList.add("bc-transparent");
     window.ipc
       ?.getAccountLanguage?.()
       .then((l: string | null) => setLang(resolveLang(l)))
@@ -76,31 +77,29 @@ export default function SplashPage() {
 
   return (
     <div
-      className="flex flex-col h-screen items-center justify-center gap-4 px-8 text-center bg-background text-foreground font-sans overflow-hidden select-none"
+      className="h-screen p-2 font-sans select-none overflow-hidden"
       style={{ WebkitAppRegion: "drag" } as React.CSSProperties}
     >
       <Head>
         <title>{d.title}</title>
       </Head>
 
-      <img
-        src="/images/logo.png"
-        alt=""
-        className="h-20 w-20 object-contain"
-        draggable={false}
-      />
-      <p className="text-base font-semibold">{title}</p>
+      <div className="bc-rise flex h-full flex-col items-center justify-center gap-4 rounded-[2rem] border border-border/60 bg-background px-8 text-center text-foreground shadow-2xl">
+        <div className="relative mb-1">
+          <div className="bc-glow absolute inset-0 rounded-full bg-primary/40 blur-2xl" />
+          <img
+            src="/images/logo.png"
+            alt=""
+            className="bc-float relative h-24 w-24 object-contain"
+            draggable={false}
+          />
+        </div>
+        <p className="text-base font-semibold">{title}</p>
 
       {state.phase === "starting" && (
         <>
-          <div className="flex gap-1.5" aria-hidden="true">
-            {[0, 1, 2].map((i) => (
-              <span
-                key={i}
-                className="h-1.5 w-1.5 rounded-full bg-primary animate-pulse"
-                style={{ animationDelay: `${i * 200}ms` }}
-              />
-            ))}
+          <div className="h-1.5 w-40 overflow-hidden rounded-full bg-foreground/10" aria-hidden="true">
+            <div className="bc-slide h-full w-2/5 rounded-full bg-primary" />
           </div>
           <p className="text-xs text-foreground/50">{d.starting}</p>
         </>
@@ -110,7 +109,7 @@ export default function SplashPage() {
         <>
           <div className="h-1.5 w-full overflow-hidden rounded-full bg-foreground/10">
             <div
-              className="h-full rounded-full bg-primary transition-all duration-300"
+              className="h-full rounded-full bg-primary transition-all duration-700 ease-out"
               style={{ width: `${percent}%` }}
             />
           </div>
@@ -131,7 +130,7 @@ export default function SplashPage() {
       {state.phase === "installing" && (
         <>
           <div className="h-1.5 w-full overflow-hidden rounded-full bg-foreground/10">
-            <div className="h-full w-2/5 rounded-full bg-primary animate-pulse" />
+            <div className="bc-slide h-full w-2/5 rounded-full bg-primary" />
           </div>
           <p className="text-xs text-foreground/60">{d.installingHint}</p>
         </>
@@ -152,13 +151,14 @@ export default function SplashPage() {
             </button>
             <button
               onClick={() => window.ipc?.splashAction("retry")}
-              className="px-4 py-1.5 rounded-full text-xs font-bold bg-primary text-white hover:bg-primary/90 transition-all"
+              className="px-4 py-1.5 rounded-full text-xs font-bold bg-primary text-primary-foreground hover:bg-primary/90 transition-all"
             >
               {d.retry}
             </button>
           </div>
         </>
       )}
+      </div>
     </div>
   );
 }
