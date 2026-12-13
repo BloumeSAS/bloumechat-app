@@ -1,0 +1,82 @@
+{
+    "home": {
+        "loading": "Hark'achkaspa BloumeChat...",
+        "back": "Ñawpaq",
+        "forward": "Qatiqnin",
+        "offline_title": "BloumeChat-wan mana tupay atikunchu",
+        "offline_desc": "Ama hina kaspa, internet t'inkiykita qhawariy. Kikinmanta yapamanta kallpachakushan.",
+        "offline_retry": "Hukmanta kallpachakuy"
+    },
+    "screen_picker": {
+        "title": "Pantalla rakinakuy | BloumeChat",
+        "heading": "Imata rakinapaq akllay",
+        "screens": "Rikuchinakuna",
+        "windows": "Vintanakuna",
+        "share": "Rak'inakuy",
+        "cancel": "Qichuy",
+        "loading": "Pukyukuna churakuchkan...",
+        "noSources": "Mana ima pukyukunapas kanchu."
+    },
+    "update": {
+        "title": "Musuqyachiy | Bloumechat",
+        "system_update": "Llikachap musuqyachiynin",
+        "checking": "Qhawarichkani...",
+        "available": "Musuqyachiy!",
+        "uptodate": "Kunan p'unchawkama",
+        "downloading": "Uraykachiy",
+        "ready": "Churanapaqña",
+        "error": "¡Ay!",
+        "general_title": "Musuqyachiykuna",
+        "checking_desc": "Servidorkunaykuta qhawarichkayku Bloumechat nisqap qhipa kaq musuqchasqanpaq.",
+        "available_desc": "Bloumechat ({{version}}) nisqap musuq kaqninqa tarikunña.",
+        "uptodate_desc": "¡Napaykuyki! Qamqa Bloumechat nisqap qhipa kaq musuqchasqantam llamk'achichkanki.",
+        "downloading_desc": "Musuq willañiqikunata hurqushan... Ama hina ruwaychu, amapuni aplicacionta wichq'aychu.",
+        "ready_desc": "¡Tukuy imapas wakichisqañam kachkan! Musuqyachiyta churaykunanpaq, urapi kaq butunta ñit'iy.",
+        "idle_desc": "Aplicacionniykita musuqchasqata hap'iy qhipa kaq musuq ruwaykunawan kusikunaykipaq.",
+        "restart_button": "Musuqmanta qallarichiy hinaspa churay",
+        "check_button": "Kunan qhawariy",
+        "download_button": "Musuqyachiyta uraykachiy",
+        "recheck_button": "Iskay kutita qhaway",
+        "ignore_button": "Kunanqa qhipanchay",
+        "footer": "BLOUME SAS • 2026 watapi kamarisqa",
+        "bar_ready": "{{version}} musuqyachiyqa wakichisqañam kachkan. Chayta churaykunanpaq, amayá, musuqmanta qallarichiy."
+    },
+    "externalLink": {
+        "title": "Hawa t'inkita kichay?",
+        "message": "Kay t'inkiqa llik'a mask'aqniykipi kicharikunqa (icha sapsi llik'a mask'aqniykipi, icha ñawpaqmantaña kichasqa huk tuqupi).",
+        "openButton": "Kichasqa",
+        "cancelButton": "Qichuy",
+        "scanning": "T'inkita t'aqwirichkani…",
+        "verdictSafe": "Mana riqsisqa manchachikuykuna tarisqachu.",
+        "verdictSuspicious": "Paqtataq: kay web p'anqaqa llulla web p'anqa kanman utaq mana allin software-niyuq kanman.",
+        "verdictMalicious": "Paqtataq: kay web p'anqaqa mana allinpaqmi riqsichisqa kachkan.",
+        "trustButton": "Kichasqa kay, iñiypas.",
+        "openAnywayButton": "Kichayllay"
+    },
+    "tray": {
+        "trayOpen": "Kichay BloumeChat",
+        "trayAutoLaunch": "Qallarichkaspa purichiy",
+        "trayCheckUpdates": "Musuqyachiykunata qhaway (Tiendapi)",
+        "trayReload": "Kallpachakuy",
+        "trayQuit": "Lluqsinapaq",
+        "trayNotice": "BloumeChatqa qhipapi llamk'ashallanmi. Icono nisqapi ñit'iy musuqmanta kicharinapaq.",
+        "trayMuteMic": "Uyarina ch'inchanapaq",
+        "trayUnmuteMic": "Micrófonota hap'ichiy",
+        "trayDeafen": "Uqllay kunkata",
+        "trayUndeafen": "Uyarina kutichiy",
+        "trayInstallUpdate": "Musuqmanta qallariy musuqyachinapaq ({{version}})"
+    },
+    "splash": {
+        "title": "Mana sutiyuq",
+        "starting": "Qallarisunchik…",
+        "downloadingTitle": "BloumeChat nisqaman musuqyachiy",
+        "downloadingDetail": "Uraykachispa… {{percent}} %",
+        "versions": "Hukman → Huk ñiqinman",
+        "installingTitle": "Musuqyachiyta Churay",
+        "installingHint": "BloumeChat kikillanmanta qallarinqa.",
+        "errorTitle": "Musuqyachiy mana allinchu lluqsirqan",
+        "errorHint": "T'inkiykita qhawariy. Kunan kaq musuqchasqawan llamk'ayllayta atinki.",
+        "continue": "Qatipay",
+        "retry": "Hukmanta kallpachakuy"
+    }
+}
