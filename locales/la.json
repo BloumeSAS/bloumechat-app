@@ -1,0 +1,82 @@
+{
+    "home": {
+        "loading": "Onerans BloumeChat...",
+        "back": "Anterius",
+        "forward": "Proximus",
+        "offline_title": "Contactus cum BloumeChat non potuit fieri.",
+        "offline_desc": "Quaeso, nexum tuum interretialem verifica. Conatus automatus reficiendi agitur.",
+        "offline_retry": "Iterum conare"
+    },
+    "screen_picker": {
+        "title": "Communicatio Pantalli | BloumeChat",
+        "heading": "Eligendo quid communicetur",
+        "screens": "Pelliculae",
+        "windows": "Fenestrae",
+        "share": "Communica",
+        "cancel": "Sine",
+        "loading": "Fontes onerantur...",
+        "noSources": "Nullae fontes praesto sunt."
+    },
+    "update": {
+        "title": "Renovatio | Bloumechat",
+        "system_update": "Renovatio systematis",
+        "checking": "Verificatio...",
+        "available": "Renovatio!",
+        "uptodate": "Ad diem",
+        "downloading": "Deprome",
+        "ready": "Paratum ad instituendum",
+        "error": "Heu!",
+        "general_title": "Renovationes",
+        "checking_desc": "Servientes nostros pro recentissima versione Bloumechat inspicimus.",
+        "available_desc": "Versio nova Bloumechat ({{version}}) praesto est.",
+        "uptodate_desc": "Gratulor! Novissimam versionem Bloumechat uteris.",
+        "downloading_desc": "Documenta nova recuperantur... Quaeso, applicationem ne claudas.",
+        "ready_desc": "Omnia parata sunt! Preme bullam infra ut renovationem instituas.",
+        "idle_desc": "Applicatio tua semper renovetur ut novissimis commoditatibus fruaris.",
+        "restart_button": "Rursus incipe et installa",
+        "check_button": "Nunc inspice",
+        "download_button": "Depromite renovationem",
+        "recheck_button": "Duo inspice",
+        "ignore_button": "Nunc omitte",
+        "footer": "BLOUME SAS • Condita anno MMVI",
+        "bar_ready": "Renovatio {{version}} parata est. Quaeso, systema denuo incohā ut eam instituas."
+    },
+    "externalLink": {
+        "title": "Nexum externum aperire?",
+        "message": "Hoc vinculum in navigatro tuo aperietur (sive in navigatro tuo praedefinito, sive in fenestra iam aperta).",
+        "openButton": "Aperi",
+        "cancelButton": "Sine",
+        "scanning": "Nexum examinans…",
+        "verdictSafe": "Nulla minatio nota detecta.",
+        "verdictSuspicious": "Cave: hic situs fortasse est ad decipiendum institutus aut malum programma continet.",
+        "verdictMalicious": "Monitus: hic situs malitiosus notatus est.",
+        "trustButton": "Aperi et crede",
+        "openAnywayButton": "Aperi tamen"
+    },
+    "tray": {
+        "trayOpen": "Aperi BloumeChat",
+        "trayAutoLaunch": "Curre in initio",
+        "trayCheckUpdates": "Pro novitatibus explora (Taberna)",
+        "trayReload": "Recarre",
+        "trayQuit": "Exitus",
+        "trayNotice": "BloumeChat in scaena postica operari pergit. Iconem preme ut id denuo aperias.",
+        "trayMuteMic": "Microphonum muta",
+        "trayUnmuteMic": "Microphonum accende.",
+        "trayDeafen": "Sonum muta",
+        "trayUndeafen": "Sonum redde.",
+        "trayInstallUpdate": "Recomincia ad renovandum ({{version}})"
+    },
+    "splash": {
+        "title": "BloumeChat",
+        "starting": "Incipiamus…",
+        "downloadingTitle": "Renova ad BloumeChat",
+        "downloadingDetail": "Depromitur… {{percent}} %",
+        "versions": "{{from}} → {{to}}",
+        "installingTitle": "Installatio renovationis",
+        "installingHint": "BloumeChat se sponte renovabit.",
+        "errorTitle": "Renovatio defecit",
+        "errorHint": "Connexionem tuam verifica. Potes versione praesenti uti pergere.",
+        "continue": "Perge",
+        "retry": "Iterum conare"
+    }
+}
