@@ -1,0 +1,82 @@
+{
+    "home": {
+        "loading": "Memuat BloumeChat...",
+        "back": "Sebelum",
+        "forward": "Seterusnya",
+        "offline_title": "Tidak dapat menghubungi BloumeChat",
+        "offline_desc": "Sila semak sambungan internet anda. Percubaan semula automatik sedang dijalankan.",
+        "offline_retry": "Cuba lagi"
+    },
+    "screen_picker": {
+        "title": "Kongsi skrin | BloumeChat",
+        "heading": "Memilih apa yang hendak dikongsi",
+        "screens": "Skrin",
+        "windows": "Tetingkap",
+        "share": "Berkongsi",
+        "cancel": "Batal",
+        "loading": "Memuat sumber...",
+        "noSources": "Tiada sumber tersedia."
+    },
+    "update": {
+        "title": "Kemas kini | Bloumechat",
+        "system_update": "Kemas kini sistem",
+        "checking": "Semak...",
+        "available": "Kemas kini!",
+        "uptodate": "Terbaru",
+        "downloading": "Muat turun",
+        "ready": "Sedia untuk dipasang",
+        "error": "Aduh!",
+        "general_title": "Kemas kini",
+        "checking_desc": "Kami sedang memeriksa pelayan kami untuk versi terkini Bloumechat.",
+        "available_desc": "Satu versi baru Bloumechat ({{version}}) tersedia.",
+        "uptodate_desc": "Tahniah! Anda sedang menggunakan versi terkini Bloumechat.",
+        "downloading_desc": "Memuat fail baru... Sila jangan tutup aplikasi.",
+        "ready_desc": "Semuanya sudah siap! Klik butang di bawah untuk memasang kemas kini.",
+        "idle_desc": "Sentiasa kemas kini aplikasi anda untuk menikmati ciri terkini.",
+        "restart_button": "Mulakan semula dan pasang",
+        "check_button": "Semak sekarang",
+        "download_button": "Muat turun kemas kini",
+        "recheck_button": "Semak semula",
+        "ignore_button": "Abaikan buat masa ini",
+        "footer": "BLOUME SAS • Ditubuhkan pada tahun 2026",
+        "bar_ready": "Kemas kini {{version}} sudah sedia. Sila mulakan semula untuk memasangnya."
+    },
+    "externalLink": {
+        "title": "Buka pautan luaran?",
+        "message": "Pautan ini akan dibuka dalam pelayar anda (sama ada pelayar lalai anda atau tetingkap yang sudah terbuka).",
+        "openButton": "Terima",
+        "cancelButton": "Batal",
+        "scanning": "Menganalisis pautan…",
+        "verdictSafe": "Tiada ancaman yang dikesan.",
+        "verdictSuspicious": "Amaran: laman web ini mungkin laman pancingan atau mengandungi perisian hasad.",
+        "verdictMalicious": "Amaran: laman web ini telah dikesan sebagai berniat jahat.",
+        "trustButton": "Bersikap terbuka dan percayalah",
+        "openAnywayButton": "Buka saja"
+    },
+    "tray": {
+        "trayOpen": "Buka BloumeChat",
+        "trayAutoLaunch": "Jalankan semasa permulaan",
+        "trayCheckUpdates": "Semak kemas kini (Kedai)",
+        "trayReload": "Mengecas semula",
+        "trayQuit": "Keluar",
+        "trayNotice": "BloumeChat terus berjalan di latar belakang. Klik pada ikon untuk membukanya semula.",
+        "trayMuteMic": "Penyuam mikrofon",
+        "trayUnmuteMic": "Hidupkan mikrofon",
+        "trayDeafen": "Bungkam bunyi",
+        "trayUndeafen": "Hidupkan semula bunyi",
+        "trayInstallUpdate": "Mulakan semula untuk mengemas kini ({{version}})"
+    },
+    "splash": {
+        "title": "BloumeChat",
+        "starting": "Mari kita mulakan…",
+        "downloadingTitle": "Kemas kini ke BloumeChat",
+        "downloadingDetail": "Muat turun… {{percent}} %",
+        "versions": "{{from}} → {{to}}",
+        "installingTitle": "Memasang kemas kini",
+        "installingHint": "BloumeChat akan memulakan semula secara automatik.",
+        "errorTitle": "Kemas kini gagal",
+        "errorHint": "Semak sambungan anda. Anda boleh terus menggunakan versi semasa.",
+        "continue": "Teruskan",
+        "retry": "Cuba lagi"
+    }
+}
