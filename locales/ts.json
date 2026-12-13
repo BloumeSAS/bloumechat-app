@@ -1,0 +1,82 @@
+{
+    "home": {
+        "loading": "Ku layicha BloumeChat...",
+        "back": "Leri hundzeke",
+        "forward": "Lexi landzelaka",
+        "offline_title": "A swi koteki ku tihlanganisa na BloumeChat",
+        "offline_desc": "Hi kombela u kambela vuxokoxoko bya wena bya inthanete. Ku ringeta nakambe hi xoxe swa ha endleka.",
+        "offline_retry": "Ringeta nakambe"
+    },
+    "screen_picker": {
+        "title": "Ku avelana xikirini | BloumeChat",
+        "heading": "Ku hlawula leswi u nga swi avelanaka",
+        "screens": "Swikirini",
+        "windows": "Mawindzu",
+        "share": "Avelana",
+        "cancel": "Herisa",
+        "loading": "Ku layicha swihlovo...",
+        "noSources": "A ku na swihlovo leswi kumekaka."
+    },
+    "update": {
+        "title": "Ntshuxo | Bloumechat",
+        "system_update": "Ntshuxeko wa sisiteme",
+        "checking": "Ku kambela...",
+        "available": "Ntshuxo!",
+        "uptodate": "Ku fikela sweswi",
+        "downloading": "Kopa",
+        "ready": "Lulamela ku nghenisa",
+        "error": "Hee!",
+        "general_title": "Swipfuxeto",
+        "checking_desc": "Hi kambela tiseva ta hina ku kuma vuhundzuluxeri bya sweswinyana bya Bloumechat.",
+        "available_desc": "Ku kumeka vuhundzuluxeri byintshwa bya Bloumechat ({{version}}).",
+        "uptodate_desc": "Ha ku hoyozela! U tirhisa vuhundzuluxeri bya sweswinyana bya Bloumechat.",
+        "downloading_desc": "Ku tekiwa ka tifayili letintshwa... Hi kombela u nga pfali applikeshini.",
+        "ready_desc": "Hinkwaswo swi lunghekile! Tlhoma buti leri nga laha hansi ku nghenisa pfuxeto.",
+        "idle_desc": "Hlayisa app ya wena yi ri ya sweswinyana leswaku u tiphina hi swihlawulekisi swa sweswinyana.",
+        "restart_button": "Sungula nakambe u nghenisa",
+        "check_button": "Languta sweswi",
+        "download_button": "Dawuniloda apudeyiti",
+        "recheck_button": "Tiyisisa nakambe",
+        "ignore_button": "Tshika sweswi",
+        "footer": "BLOUME SAS • Swi simekiwile hi 2026",
+        "bar_ready": "Ku pfuxeta ka {{version}} ku lungile. Hi kombela u sungula khompyuta nakambe leswaku u xi nghenisa."
+    },
+    "externalLink": {
+        "title": "U pfula xihlanganisi xa le handle?",
+        "message": "Xihlanganisi lexi xi ta pfula eka burawuza ya wena (ku nga va burawuza ya wena ya ntolovelo kumbe fasitere leri se ri pfuliweke).",
+        "openButton": "Pfula",
+        "cancelButton": "Herisa",
+        "scanning": "Ku kambisisa xihlanganisi…",
+        "verdictSafe": "A ku kumekanga swisongeto leswi tiviwaka.",
+        "verdictSuspicious": "Xitsundzuxo: webusayiti leyi yi nga va ya vukanganyisi kumbe yi ri na malware.",
+        "verdictMalicious": "Xitsundzuxo: webusayiti leyi yi funghiwe tanihi leyi nga na khombo.",
+        "trustButton": "Pfula mbilu u tshemba",
+        "openAnywayButton": "Pfula xona xikan'we"
+    },
+    "tray": {
+        "trayOpen": "Pfula BloumeChat",
+        "trayAutoLaunch": "Endla loko u sungula",
+        "trayCheckUpdates": "Languta swipfuxeto (Xitolo)",
+        "trayReload": "Tuluxa matimba",
+        "trayQuit": "Humela",
+        "trayNotice": "BloumeChat yi ya emahlweni yi tirha endzhaku. Tlhoma eka xifaniso ku yi pfula nakambe.",
+        "trayMuteMic": "Miyeta maikorofoni",
+        "trayUnmuteMic": "Pfula maikrofoni",
+        "trayDeafen": "Miyeta mpfumawulo",
+        "trayUndeafen": "Pfula mpfumawulo nakambe",
+        "trayInstallUpdate": "Sungula nakambe ku pfuxeta ({{version}})"
+    },
+    "splash": {
+        "title": "Xana u nga pfuxa xifaniso lexi?",
+        "starting": "A hi sunguleni…",
+        "downloadingTitle": "Ntshuxo wa BloumeChat",
+        "downloadingDetail": "Ku dawuniloda… {{percent}} %",
+        "versions": "Ntswamba → Nhlayo",
+        "installingTitle": "Ku nghenisa apudeyiti",
+        "installingHint": "BloumeChat yi ta sungula nakambe hi yoxe.",
+        "errorTitle": "Ku pfuxeta swi tsandzekile",
+        "errorHint": "Kambela vuxaka bya wena. U nga ya emahlweni u tirhisa vuhundzuluxeri lebyi nga kona sweswi.",
+        "continue": "Yana emahlweni",
+        "retry": "Ringeta nakambe"
+    }
+}
