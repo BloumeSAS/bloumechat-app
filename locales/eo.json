@@ -1,0 +1,82 @@
+{
+    "home": {
+        "loading": "Ŝarĝante BloumeChat...",
+        "back": "Antaŭa",
+        "forward": "Sekva",
+        "offline_title": "Ne eblas kontakti BloumeChat",
+        "offline_desc": "Bonvolu kontroli vian interretan konekton. Aŭtomata re-provo estas en progreso.",
+        "offline_retry": "Provu denove"
+    },
+    "screen_picker": {
+        "title": "Ekran-kunhavigo | BloumeChat",
+        "heading": "Elekti, kion dividi",
+        "screens": "Ekranoj",
+        "windows": "Vindozo",
+        "share": "Kunhavigi",
+        "cancel": "Anuligi",
+        "loading": "Ŝarĝante fontojn...",
+        "noSources": "Neniuj fontoj disponeblaj."
+    },
+    "update": {
+        "title": "Ĝisdatigo | Bloumechat",
+        "system_update": "Sistemo ĝisdatigita",
+        "checking": "Kontrolante...",
+        "available": "Ĝisdatigo!",
+        "uptodate": "Ĝisdatigita",
+        "downloading": "Elŝuti",
+        "ready": "Preta por instali",
+        "error": "Ho ve!",
+        "general_title": "Ĝisdatigoj",
+        "checking_desc": "Ni kontrolas niajn servilojn por la plej nova versio de Bloumechat.",
+        "available_desc": "Nova versio de Bloumechat ({{version}}) estas disponebla.",
+        "uptodate_desc": "Gratulon! Vi uzas la plej novan version de Bloumechat.",
+        "downloading_desc": "Elŝutas novajn dosierojn... Bonvolu ne fermi la aplikaĵon.",
+        "ready_desc": "Ĉio estas preta! Alklaku la suban butonon por instali la ĝisdatigon.",
+        "idle_desc": "Tenu vian aplikaĵon ĝisdatigita por ĝui la plej novajn funkciojn.",
+        "restart_button": "Restarto kaj instalado",
+        "check_button": "Kontrolu nun",
+        "download_button": "Elŝutu la ĝisdatigon",
+        "recheck_button": "Duoble kontrolu",
+        "ignore_button": "Ignoru por nun",
+        "footer": "BLOUME SAS • Fondita en 2026",
+        "bar_ready": "La ĝisdatigo {{version}} estas preta. Bonvolu restartigi por instali ĝin."
+    },
+    "externalLink": {
+        "title": "Malfermi eksteran ligilon?",
+        "message": "Ĉi tiu ligilo malfermiĝos en via retumilo (aŭ en via defaŭlta retumilo, aŭ en jam malfermita fenestro).",
+        "openButton": "Malfermita",
+        "cancelButton": "Anuligi",
+        "scanning": "Analizante la ligilon…",
+        "verdictSafe": "Neniuj konataj minacoj detektitaj.",
+        "verdictSuspicious": "Averto: ĉi tiu retejo eble estas fiŝkapta retejo aŭ enhavas malicprogramaron.",
+        "verdictMalicious": "Averto: ĉi tiu retejo estis markita kiel malica.",
+        "trustButton": "Estu malferma kaj fidu.",
+        "openAnywayButton": "Malfermu ĝin tamen"
+    },
+    "tray": {
+        "trayOpen": "Malfermu BloumeChat",
+        "trayAutoLaunch": "Ekfunkcii ĉe ekŝalto",
+        "trayCheckUpdates": "Kontrolu ĝisdatigojn (Butiko)",
+        "trayReload": "Reŝargi",
+        "trayQuit": "Eksiri",
+        "trayNotice": "BloumeChat daŭre funkcias en la fono. Alklaku la ikonon por remalfermi ĝin.",
+        "trayMuteMic": "Silentu la mikrofonon",
+        "trayUnmuteMic": "Ŝaltu la mikrofonon.",
+        "trayDeafen": "Silentu la sonon",
+        "trayUndeafen": "Reŝaltu la sonon.",
+        "trayInstallUpdate": "Reekzekuto por ĝisdatigi ({{version}})"
+    },
+    "splash": {
+        "title": "BloumeChat",
+        "starting": "Ni komencu…",
+        "downloadingTitle": "Ĝisdatigo al BloumeChat",
+        "downloadingDetail": "Elŝutante… {{percent}} %",
+        "versions": "{{from}} → {{to}}",
+        "installingTitle": "Instali la ĝisdatigon",
+        "installingHint": "BloumeChat aŭtomate rekomenciĝos.",
+        "errorTitle": "Ĝisdatigo malsukcesis",
+        "errorHint": "Kontrolu vian konekton. Vi povas daŭre uzi la nunan version.",
+        "continue": "Daŭrigu",
+        "retry": "Provu denove"
+    }
+}
