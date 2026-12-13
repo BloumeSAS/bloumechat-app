@@ -4,6 +4,8 @@ export interface AppSettings {
   wasMaximized: boolean;
   trayNoticeShown: boolean;
   minimizeToTray: boolean;
+  /** Paid plan of the signed-in account, synced from the webapp (premium mascot on the icon). */
+  accountPremium?: boolean;
   rpcEnabled: boolean;
   rpcShowUsing: boolean;
   rpcShowBrowsing: boolean;
