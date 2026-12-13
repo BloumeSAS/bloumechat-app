@@ -1,17 +1,15 @@
-import fs from "fs";
 import { BrowserWindow, Tray, app } from "electron";
 import {
   createBadgeIcon,
   createMicOverlayIcon,
-  createTrayLiveIcon,
   prewarmBadgeCache,
 } from "./icons";
+import { applyAppIcon, createThemeOverlay } from "../app-icon";
 
 export { createBadgeIcon, createMicOverlayIcon, prewarmBadgeCache };
 
 let currentBadgeCount = 0;
 let isVoiceActive = false;
-let baseTrayIconPath = "";
 
 export function getCurrentBadgeCount() {
   return currentBadgeCount;
@@ -22,13 +20,9 @@ export function isVoiceCallActive() {
   return isVoiceActive;
 }
 
-export function initBadge(trayIconPath: string) {
-  baseTrayIconPath = trayIconPath;
-}
-
 /**
  * Windows shows ONE overlay icon on the taskbar button: the green microphone while in a
- * call, otherwise the red unread count, otherwise nothing.
+ * call, otherwise the red unread count, otherwise the theme's colour dot.
  */
 function applyTaskbarOverlay(mainWindow: BrowserWindow) {
   if (process.platform !== "win32") return;
@@ -41,7 +35,7 @@ function applyTaskbarOverlay(mainWindow: BrowserWindow) {
         String(currentBadgeCount),
       );
     } else {
-      mainWindow.setOverlayIcon(null, "");
+      mainWindow.setOverlayIcon(createThemeOverlay(), "");
     }
   } catch (e) {
     console.warn("[Badge] setOverlayIcon failed:", e);
@@ -49,19 +43,24 @@ function applyTaskbarOverlay(mainWindow: BrowserWindow) {
 }
 
 function applyTrayIcon(tray: Tray | null) {
-  if (!tray || !baseTrayIconPath) return;
+  if (!tray) return;
   try {
-    if (isVoiceActive) {
-      tray.setToolTip("BloumeChat — 🎙");
-      const live = createTrayLiveIcon(baseTrayIconPath);
-      if (live && !live.isEmpty()) tray.setImage(live);
-    } else {
-      tray.setToolTip("BloumeChat");
-      if (fs.existsSync(baseTrayIconPath)) tray.setImage(baseTrayIconPath);
-    }
+    tray.setToolTip(isVoiceActive ? "BloumeChat — 🎙" : "BloumeChat");
   } catch (e) {
     console.warn("[Badge] applyTrayIcon failed:", e);
   }
+}
+
+let trayRef: Tray | null = null;
+
+/** Re-draws every icon: after a theme or plan change, and when the window comes back. */
+export function refreshIcons(
+  mainWindow: BrowserWindow | null,
+  tray: Tray | null = trayRef,
+) {
+  trayRef = tray;
+  applyAppIcon(mainWindow, tray, isVoiceActive);
+  if (mainWindow) applyTaskbarOverlay(mainWindow);
 }
 
 export function handleSetBadgeCount(
@@ -82,6 +81,6 @@ export function handleSetVoiceActive(
   if (typeof active !== "boolean") return;
   if (!mainWindow) return;
   isVoiceActive = active;
-  applyTaskbarOverlay(mainWindow);
+  refreshIcons(mainWindow, tray);
   applyTrayIcon(tray);
 }
