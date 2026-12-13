@@ -1,0 +1,82 @@
+{
+    "home": {
+        "loading": "Naglo-load ng BloumeChat...",
+        "back": "Nauna",
+        "forward": "Susunod",
+        "offline_title": "Hindi ma-kontak si BloumeChat",
+        "offline_desc": "Pakisuri ang iyong koneksyon sa internet. May awtomatikong muling pagtatangka na isinasagawa.",
+        "offline_retry": "Subukan muli"
+    },
+    "screen_picker": {
+        "title": "Pagbabahagi ng screen | BloumeChat",
+        "heading": "Paglilipat ng nilalaman mula sa isang aparato papunta sa isa pa.",
+        "screens": "Mga screen",
+        "windows": "Windows",
+        "share": "Ibahagi",
+        "cancel": "I-cancel",
+        "loading": "Naglo-load ng mga pinagkukunan...",
+        "noSources": "Walang magagamit na mga sanggunian."
+    },
+    "update": {
+        "title": "Pag-update | Bloumechat",
+        "system_update": "Pag-update ng sistema",
+        "checking": "Sinusuri...",
+        "available": "Update!",
+        "uptodate": "Pinakabago",
+        "downloading": "I-download",
+        "ready": "Handa nang i-install",
+        "error": "Ay!",
+        "general_title": "Mga pag-update",
+        "checking_desc": "Sinusuri namin ang aming mga server para sa pinakabagong bersyon ng Bloumechat.",
+        "available_desc": "Magagamit na ang bagong bersyon ng Bloumechat ({{version}}).",
+        "uptodate_desc": "Binabati kita! Ginagamit mo ang pinakabagong bersyon ng Bloumechat.",
+        "downloading_desc": "Kinukuha ang mga bagong file... Mangyaring huwag isara ang aplikasyon.",
+        "ready_desc": "Handa na ang lahat! I-click ang pindutan sa ibaba para mai-install ang pag-update.",
+        "idle_desc": "Panatilihing napapanahon ang iyong app upang masiyahan sa pinakabagong mga tampok.",
+        "restart_button": "I-restart at i-install",
+        "check_button": "Tingnan ngayon",
+        "download_button": "I-download ang pag-update",
+        "recheck_button": "Suriing muli",
+        "ignore_button": "Balewalain muna",
+        "footer": "BLOUME SAS • Itinatag noong 2026",
+        "bar_ready": "Handa na ang {{version}} update. Mangyaring i-restart upang mai-install ito."
+    },
+    "externalLink": {
+        "title": "Buksan ang panlabas na link?",
+        "message": "Magbubukas ang link na ito sa iyong browser (maaaring sa iyong default na browser o sa isang bukas nang window).",
+        "openButton": "Bukas",
+        "cancelButton": "I-cancel",
+        "scanning": "Sinusuri ang link…",
+        "verdictSafe": "Walang natukoy na banta.",
+        "verdictSuspicious": "Babala: maaaring isang phishing site ang website na ito o naglalaman ng malware.",
+        "verdictMalicious": "Babala: ang website na ito ay minarkahan bilang malisyoso.",
+        "trustButton": "Maging bukas at magtiwala",
+        "openAnywayButton": "Buksan mo pa rin ito."
+    },
+    "tray": {
+        "trayOpen": "Buksan BloumeChat",
+        "trayAutoLaunch": "Patakbuhin sa pagsisimula",
+        "trayCheckUpdates": "I-check ang mga update (Store)",
+        "trayReload": "Mag-recharge",
+        "trayQuit": "Lumabas",
+        "trayNotice": "Patuloy na tumatakbo sa background ang BloumeChat. I-click ang icon para muling buksan ito.",
+        "trayMuteMic": "Patahimikin ang mikropono",
+        "trayUnmuteMic": "Buksan ang mikropono",
+        "trayDeafen": "Patahimikin ang tunog",
+        "trayUndeafen": "Buksan muli ang tunog",
+        "trayInstallUpdate": "I-restart upang i-update ({{version}})"
+    },
+    "splash": {
+        "title": "BloumeChat",
+        "starting": "Simulan na natin…",
+        "downloadingTitle": "I-update sa BloumeChat",
+        "downloadingDetail": "Nagda-download… {{percent}} %",
+        "versions": "{{from}} → {{to}}",
+        "installingTitle": "Pag-i-install ng pag-update",
+        "installingHint": "Mumulong muli nang kusa ang BloumeChat.",
+        "errorTitle": "Nabigo ang pag-update",
+        "errorHint": "Suriin ang iyong koneksyon. Maaari mong ipagpatuloy ang paggamit ng kasalukuyang bersyon.",
+        "continue": "Magpatuloy",
+        "retry": "Subukan muli"
+    }
+}
