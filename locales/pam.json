@@ -1,0 +1,82 @@
+{
+    "home": {
+        "loading": "Magkarga BloumeChat...",
+        "back": "Dati",
+        "forward": "Sumunod",
+        "offline_title": "E makontak i BloumeChat",
+        "offline_desc": "Pakisuri me ing kekang koneksyon king internet. Ating awtomatikung pamanubli a malilyari.",
+        "offline_retry": "Subukan pasibayu"
+    },
+    "screen_picker": {
+        "title": "Pamibahagi king screen | BloumeChat",
+        "heading": "Pamamili nung nanu ing ibahagi",
+        "screens": "Sala",
+        "windows": "Mga awang",
+        "share": "Ibagi",
+        "cancel": "I-cancel",
+        "loading": "Magkarga kareng pikuanan...",
+        "noSources": "Ala pung pikuanan."
+    },
+    "update": {
+        "title": "Update | Bloumechat",
+        "system_update": "Update ning sistema",
+        "checking": "Susuri...",
+        "available": "Bayung Balita!",
+        "uptodate": "Makabayu",
+        "downloading": "I-download",
+        "ready": "Handa nang ikabit",
+        "error": "Ay!",
+        "general_title": "Deng Bayung Balita",
+        "checking_desc": "Susuri mi la reng kekaming server para king pekabayung bersyon ning Bloumechat.",
+        "available_desc": "Ating bayung bersyon ning Bloumechat ({{version}}).",
+        "uptodate_desc": "Pagbati! Gagamitan ye ing pekabayung bersyon ning Bloumechat.",
+        "downloading_desc": "Kukwanan la ding bayung file... Pakiusap, e ye isara ing application.",
+        "ready_desc": "Handa na ing eganagana! Pindutan ya ing buton king lalam para i-install ing update.",
+        "idle_desc": "Panatilyan yang up-to-date ing app mu para agamit mo la ding pekabayung features.",
+        "restart_button": "I-restart at I-install",
+        "check_button": "Lawen me ngeni",
+        "download_button": "I-download ya ing update.",
+        "recheck_button": "Suriwan pasibayu",
+        "ignore_button": "Paburen mu pa mu ngeni",
+        "footer": "BLOUME SAS • Mitatag kanitang 2026",
+        "bar_ready": "Handa ne ing {{version}} update. Pakire-restart ya para ma-install ya."
+    },
+    "externalLink": {
+        "title": "Ibuklat ya ing panluwal a link?",
+        "message": "Ing link a ini mibuklat ya king kekang browser (malyari king default browser mu o king metung a window a makabuklat na).",
+        "openButton": "Buklat",
+        "cancelButton": "I-cancel",
+        "scanning": "Susuri ya ing link…",
+        "verdictSafe": "Alang abalu a panganib a atuklasan.",
+        "verdictSuspicious": "Babala: ing website a ini malyaring metung yang phishing site o atin yang malware.",
+        "verdictMalicious": "Babala: ing website a ini me-flag ya bilang makasakit.",
+        "trustButton": "Maging bukas ka at magtiwala.",
+        "openAnywayButton": "Buklat me pa rin."
+    },
+    "tray": {
+        "trayOpen": "Buklat BloumeChat",
+        "trayAutoLaunch": "Palyaran king pamag-umpisa",
+        "trayCheckUpdates": "I-check la reng update (Store)",
+        "trayReload": "Magsubing sikanan",
+        "trayQuit": "Lumwal",
+        "trayNotice": "Ing BloumeChat patuluy yang mamalakad king background. I-click ya ing icon para buklat yang pasibayu.",
+        "trayMuteMic": "Patamutan ya ing mikroponu.",
+        "trayUnmuteMic": "Isindi ya ing mikroponu.",
+        "trayDeafen": "Patahimikan ing katni",
+        "trayUndeafen": "Isindi me pasibayu ing tunug.",
+        "trayInstallUpdate": "I-restart para i-update ({{version}})"
+    },
+    "splash": {
+        "title": "BloumeChat",
+        "starting": "Magsimula tamu…",
+        "downloadingTitle": "I-update ing BloumeChat",
+        "downloadingDetail": "Mag-download… {{percent}} %",
+        "versions": "{{from}} → {{to}}",
+        "installingTitle": "Pamag-install king update",
+        "installingHint": "Ing BloumeChat mag-restart ya kusa.",
+        "errorTitle": "Mebigu ing update.",
+        "errorHint": "Suriwan me ing koneksyon mu. Malyari kang magpatuluy king pamangamit king kasalukuyang bersyon.",
+        "continue": "Ituluy",
+        "retry": "Subukan pasibayu"
+    }
+}
