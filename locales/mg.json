@@ -1,0 +1,82 @@
+{
+    "home": {
+        "loading": "Mampiditra BloumeChat...",
+        "back": "Teo aloha",
+        "forward": "Manaraka",
+        "offline_title": "Tsy azo ifandraisana BloumeChat",
+        "offline_desc": "Azafady, zahao ny fifandraisanao amin'ny aterineto. Misy fiezahana mandeha ho azy indray.",
+        "offline_retry": "Andramo indray"
+    },
+    "screen_picker": {
+        "title": "Fizarana efijery | BloumeChat",
+        "heading": "Misafidy izay hozaraina",
+        "screens": "Fitaratra",
+        "windows": "Windows",
+        "share": "Zarao",
+        "cancel": "Fanafoanana",
+        "loading": "Mampiditra loharano...",
+        "noSources": "Tsy misy loharano azo."
+    },
+    "update": {
+        "title": "Fanavaozana | Bloumechat",
+        "system_update": "Fanavaozana ny rafitra",
+        "checking": "Mizaha...",
+        "available": "Fanavaozana!",
+        "uptodate": "Vaovao farany",
+        "downloading": "Ampidino",
+        "ready": "Vonona ny fametrahana",
+        "error": "Oadray!",
+        "general_title": "Fanavaozana",
+        "checking_desc": "Mizaha ny mpizara anay izahay mba hahazoana ny kinova farany an'ny Bloumechat.",
+        "available_desc": "Misy kinova vaovao an'ny Bloumechat ({{version}}) azo ampiasaina.",
+        "uptodate_desc": "Arahabaina! Mampiasa ny kinova farany an'ny Bloumechat ianao.",
+        "downloading_desc": "Eo am-paka rakitra vaovao... Aza akatona ny fampiharana.",
+        "ready_desc": "Efa vonona daholo ny zava-drehetra! Tsindrio ny bokotra etsy ambany mba hametrahana ny fanavaozana.",
+        "idle_desc": "Ataovy havaozina hatrany ny fampiharanao mba hankafizanao ireo endri-javatra farany.",
+        "restart_button": "Avereno ary apetraka",
+        "check_button": "Jereo ankehitriny",
+        "download_button": "Alaivo ny fanavaozana",
+        "recheck_button": "Hamantatra indroa",
+        "ignore_button": "Avelao aloha",
+        "footer": "BLOUME SAS • Niorina tamin'ny 2026",
+        "bar_ready": "Efa vonona ny fanavaozana {{version}}. Azafady, avereno entina ny fitaovana mba hametrahana azy."
+    },
+    "externalLink": {
+        "title": "Hanokatra rohy ivelany?",
+        "message": "Hisokatra ao amin'ny mpitety tranonkala-nao ity rohy ity (na amin'ny mpitety tranonkala voalaza ho azy na amin'ny varavarankely efa misokatra).",
+        "openButton": "Misokatra",
+        "cancelButton": "Fanafoanana",
+        "scanning": "Mandinika ny rohy…",
+        "verdictSafe": "Tsy nisy fandrahonana hita.",
+        "verdictSuspicious": "Fampitandremana: mety ho tranonkala fisolokiana ity na misy rindrambaiko manimba.",
+        "verdictMalicious": "Fampitandremana: voamarika ho ratsy ity tranonkala ity.",
+        "trustButton": "Misokafà ary matokia",
+        "openAnywayButton": "Sokafy ihany"
+    },
+    "tray": {
+        "trayOpen": "Sokafy BloumeChat",
+        "trayAutoLaunch": "Mandeha rehefa manomboka",
+        "trayCheckUpdates": "Jereo raha misy fanavaozana (Fivarotana)",
+        "trayReload": "Famenoana herinaratra",
+        "trayQuit": "Mivoaka",
+        "trayNotice": "BloumeChat dia mbola mandeha ao ambadika. Tsindrio ny kisary mba hanokafana azy indray.",
+        "trayMuteMic": "Hangàna ny mikrô",
+        "trayUnmuteMic": "Alefaso ny mikrô",
+        "trayDeafen": "Hangàna ny feo",
+        "trayUndeafen": "Avereno mandeha ny feo",
+        "trayInstallUpdate": "Avereno hanavao ({{version}})"
+    },
+    "splash": {
+        "title": "BloumeChat",
+        "starting": "Andao hanomboka…",
+        "downloadingTitle": "Fanavaozana ho an'ny BloumeChat",
+        "downloadingDetail": "Fampidinana… {{percent}} %",
+        "versions": "{{from}} → {{to}}",
+        "installingTitle": "Fametrahana ny fanavaozana",
+        "installingHint": "BloumeChat dia hanomboka indray ho azy.",
+        "errorTitle": "Tsy nahomby ny fanavaozana",
+        "errorHint": "Hamarino ny fifandraisanao. Azonao tohizana ny fampiasana ny kinova ankehitriny.",
+        "continue": "Manohy",
+        "retry": "Andramo indray"
+    }
+}
