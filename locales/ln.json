@@ -1,0 +1,82 @@
+{
+    "home": {
+        "loading": "Kotiya BloumeChat...",
+        "back": "Ya liboso",
+        "forward": "Ya kolanda",
+        "offline_title": "Impossible de joindre BloumeChat",
+        "offline_desc": "Soki okoki, talá connexion na yo ya internet. Ezali komeka lisusu yango moko.",
+        "offline_retry": "Meka lisusu"
+    },
+    "screen_picker": {
+        "title": "Kokabola écran | BloumeChat",
+        "heading": "Kopona nini ya kokabola",
+        "screens": "Écrans",
+        "windows": "Maninisa",
+        "share": "Kabola",
+        "cancel": "Boma",
+        "loading": "Kotiya ba sources...",
+        "noSources": "Esika ya kozwa sango ezali te."
+    },
+    "update": {
+        "title": "Sango ya sika | Bloumechat",
+        "system_update": "Mise à jour ya système",
+        "checking": "Kotala...",
+        "available": "Sango ya sika!",
+        "uptodate": "Na mikolo oyo",
+        "downloading": "Kokita",
+        "ready": "Eza prêt mpo na ko installer",
+        "error": "Eish!",
+        "general_title": "Makambo ya sika",
+        "checking_desc": "Tozali kotala na ba serveurs na biso version ya sika ya Bloumechat.",
+        "available_desc": "Version ya sika ya Bloumechat ({{version}}) ezali.",
+        "uptodate_desc": "Mbote! Ozali kosalela version ya sika ya Bloumechat.",
+        "downloading_desc": "Kozwa ba fichiers ya sika... Svp, kokanga application te.",
+        "ready_desc": "Nyonso ebongami! Fina na butɔ́ oyo ezali na nsé mpo na ko-installer mise à jour.",
+        "idle_desc": "Bómɛkaka application na bino na mikolo ya sika mpo na kosepela na makambo ya sika.",
+        "restart_button": "Zongisa kobanda mpe kotia",
+        "check_button": "Talá sik'oyo",
+        "download_button": "Télécharger mise à jour",
+        "recheck_button": "Talá lisusu",
+        "ignore_button": "Tika yango sikoyo",
+        "footer": "BLOUME SAS • Esalemaki na 2026",
+        "bar_ready": "Mise à jour ya {{version}} ebongi. Soki okondima, zongisa aparɛyi na yo na mosala mpo na ko installer yango."
+    },
+    "externalLink": {
+        "title": "Kofungola lien ya libanda?",
+        "message": "Lien oyo ekofungwama na navigateur na yo (soit navigateur na yo ya liboso to na fenetre oyo efungwami deja).",
+        "openButton": "Fungola",
+        "cancelButton": "Boma",
+        "scanning": "Kotalela lien…",
+        "verdictSafe": "Likama moko eyebani emonani te.",
+        "verdictSuspicious": "Likebisi: site oyo ekoki kozala site ya phishing to ezala na ba programmes mabe.",
+        "verdictMalicious": "Likebisi: site internet oyo emonisami lokola ya mabe.",
+        "trustButton": "Zala polele mpe tyela motema",
+        "openAnywayButton": "Fungola kaka"
+    },
+    "tray": {
+        "trayOpen": "Fungola BloumeChat",
+        "trayAutoLaunch": "Tanga na ebandeli",
+        "trayCheckUpdates": "Talá soki ba mises à jour ezali (Magasin)",
+        "trayReload": "Kozongisa nguya",
+        "trayQuit": "Bima",
+        "trayNotice": "BloumeChat ezali kokoba kosala na sima. Fina na elembo na yango mpo na kofungola yango lisusu.",
+        "trayMuteMic": "Kanga mongongo ya mikrofone",
+        "trayUnmuteMic": "Activer le micro",
+        "trayDeafen": "Kanga mongongo",
+        "trayUndeafen": "Zongisa mongongo",
+        "trayInstallUpdate": "Zongela mpo na kokɔngɔlɔ ({{version}})"
+    },
+    "splash": {
+        "title": "BloumeChat",
+        "starting": "Tóbanda…",
+        "downloadingTitle": "Sika na BloumeChat",
+        "downloadingDetail": "Téléchargement… {{percent}} %",
+        "versions": "{{from}} → {{to}}",
+        "installingTitle": "Kotia mise à jour",
+        "installingHint": "BloumeChat ekobanda lisusu yango moko.",
+        "errorTitle": "Mise à jour impossible",
+        "errorHint": "Talá connexion na yo. Okoki kokoba kosalela version oyo ezali sikoyo.",
+        "continue": "Koba",
+        "retry": "Meka lisusu"
+    }
+}
