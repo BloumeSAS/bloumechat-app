@@ -1,0 +1,82 @@
+{
+    "home": {
+        "loading": "Kei te utaina BloumeChat...",
+        "back": "O mua",
+        "forward": "Ā muri ake",
+        "offline_title": "Kāore i taea te whakapā atu ki a BloumeChat",
+        "offline_desc": "Tēnā koa tirohia tō hononga ipurangi. Kei te whakamātau anō aunoa.",
+        "offline_retry": "Whakamātau anō"
+    },
+    "screen_picker": {
+        "title": "Tiritiri mata | BloumeChat",
+        "heading": "Te kōwhiri i ngā mea hei tiri",
+        "screens": "Ngā mata",
+        "windows": "Matapihi",
+        "share": "Tiritiri",
+        "cancel": "Whakakore",
+        "loading": "Kei te utaina ngā puna...",
+        "noSources": "Kāore he puna e wātea ana."
+    },
+    "update": {
+        "title": "Whakahou | Bloumechat",
+        "system_update": "Whakahōu pūnaha",
+        "checking": "Kei te tirotiro...",
+        "available": "Whakahōu!",
+        "uptodate": "Kua whakahōutia",
+        "downloading": "Tikiake",
+        "ready": "Kua rite ki te tāuta",
+        "error": "Auē!",
+        "general_title": "Ngā whakahōu",
+        "checking_desc": "Kei te tirotiro mātou i ā mātou tūmau mō te putanga hou rawa o Bloumechat.",
+        "available_desc": "Kua wātea he putanga hou o Bloumechat ({{version}}).",
+        "uptodate_desc": "Ngā mihi! Kei te whakamahi koe i te putanga hou rawa o Bloumechat.",
+        "downloading_desc": "Kei te tiki kōnae hou... Tēnā, kaua e kati i te taupānga.",
+        "ready_desc": "Kua rite ngā mea katoa! Pāwhiritia te pātene kei raro nei kia tāuta te whakahōu.",
+        "idle_desc": "Whakahōutia tonu tō taupānga kia pai ai koe ki ngā āhuatanga hou rawa.",
+        "restart_button": "Tīmatahia anō, tāuta",
+        "check_button": "Tirohia ināianei",
+        "download_button": "Tikiake te whakahōu",
+        "recheck_button": "Tirohia anō",
+        "ignore_button": "Aukati mō tēnei wā",
+        "footer": "BLOUME SAS • I whakatūria i te tau 2026",
+        "bar_ready": "Kua rite te whakahōutanga {{version}}. Tēnā, tīmatahia anō kia tāuta."
+    },
+    "externalLink": {
+        "title": "Whakatuwherahia he hononga o waho?",
+        "message": "Ka huaki tēnei hononga i tō pūtirotiro (tō pūtirotiro taunoa rānei, he matapihi kua huaki kē rānei).",
+        "openButton": "Whakatuwhera",
+        "cancelButton": "Whakakore",
+        "scanning": "Te tātaritanga o te hononga…",
+        "verdictSafe": "Kāore he mōrearea i kitea.",
+        "verdictSuspicious": "Whakatūpato: tērā pea he paetukutuku tinihanga tēnei, he raupatu rānei kei roto.",
+        "verdictMalicious": "Whakatūpato: kua tohu tēnei paetukutuku hei kino.",
+        "trustButton": "Noho tuwhera, whakawhirinaki",
+        "openAnywayButton": "Whakatuwherahia ahakoa pēnei"
+    },
+    "tray": {
+        "trayOpen": "Whakatuwherahia BloumeChat",
+        "trayAutoLaunch": "Tīmatahia i te tīmatanga",
+        "trayCheckUpdates": "Tirohia ngā whakahōu (Toa)",
+        "trayReload": "Whakakī anō",
+        "trayQuit": "Putanga",
+        "trayNotice": "Kei te oma tonu a BloumeChat i te papamuri. Pāwhiritia te tohu kia whakatuwherahia anō.",
+        "trayMuteMic": "Whakangā i te mikrofono",
+        "trayUnmuteMic": "Whakahohe i te mīkrofōnō",
+        "trayDeafen": "Whakangāwari i te oro",
+        "trayUndeafen": "Whakahokia te tangi",
+        "trayInstallUpdate": "Tīmatahia anō hei whakahou ({{version}})"
+    },
+    "splash": {
+        "title": "He aha te mea i ngaro ai te kupu matua?",
+        "starting": "Me tīmata tātou…",
+        "downloadingTitle": "Whakahou ki BloumeChat",
+        "downloadingDetail": "Kei te tikiake… {{percent}} %",
+        "versions": "{{from}} → {{to}}",
+        "installingTitle": "Te tāuta i te whakahōu",
+        "installingHint": "Ka tīmata anō a BloumeChat aunoa.",
+        "errorTitle": "Kua rahua te whakahou",
+        "errorHint": "Tirohia tō hononga. Ka taea e koe te haere tonu ki te whakamahi i te putanga o nāianei.",
+        "continue": "Haere tonu",
+        "retry": "Whakamātau anō"
+    }
+}
