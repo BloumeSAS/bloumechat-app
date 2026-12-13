@@ -96,68 +96,71 @@ export default function SplashPage() {
         </div>
         <p className="text-base font-semibold">{title}</p>
 
-      {state.phase === "starting" && (
-        <>
-          <div className="h-1.5 w-40 overflow-hidden rounded-full bg-foreground/10" aria-hidden="true">
-            <div className="bc-slide h-full w-2/5 rounded-full bg-primary" />
-          </div>
-          <p className="text-xs text-foreground/50">{d.starting}</p>
-        </>
-      )}
-
-      {state.phase === "downloading" && (
-        <>
-          <div className="h-1.5 w-full overflow-hidden rounded-full bg-foreground/10">
+        {state.phase === "starting" && (
+          <>
             <div
-              className="h-full rounded-full bg-primary transition-all duration-700 ease-out"
-              style={{ width: `${percent}%` }}
-            />
-          </div>
-          <p className="text-xs text-foreground/60">
-            {fill(d.downloadingDetail, { percent })}
-          </p>
-          {state.version && (
-            <p className="text-xs text-foreground/40">
-              {fill(d.versions, {
-                from: state.currentVersion,
-                to: state.version,
-              })}
+              className="h-1.5 w-40 overflow-hidden rounded-full bg-foreground/10"
+              aria-hidden="true"
+            >
+              <div className="bc-slide h-full w-2/5 rounded-full bg-primary" />
+            </div>
+            <p className="text-xs text-foreground/50">{d.starting}</p>
+          </>
+        )}
+
+        {state.phase === "downloading" && (
+          <>
+            <div className="h-1.5 w-full overflow-hidden rounded-full bg-foreground/10">
+              <div
+                className="h-full rounded-full bg-primary transition-all duration-700 ease-out"
+                style={{ width: `${percent}%` }}
+              />
+            </div>
+            <p className="text-xs text-foreground/60">
+              {fill(d.downloadingDetail, { percent })}
             </p>
-          )}
-        </>
-      )}
+            {state.version && (
+              <p className="text-xs text-foreground/40">
+                {fill(d.versions, {
+                  from: state.currentVersion,
+                  to: state.version,
+                })}
+              </p>
+            )}
+          </>
+        )}
 
-      {state.phase === "installing" && (
-        <>
-          <div className="h-1.5 w-full overflow-hidden rounded-full bg-foreground/10">
-            <div className="bc-slide h-full w-2/5 rounded-full bg-primary" />
-          </div>
-          <p className="text-xs text-foreground/60">{d.installingHint}</p>
-        </>
-      )}
+        {state.phase === "installing" && (
+          <>
+            <div className="h-1.5 w-full overflow-hidden rounded-full bg-foreground/10">
+              <div className="bc-slide h-full w-2/5 rounded-full bg-primary" />
+            </div>
+            <p className="text-xs text-foreground/60">{d.installingHint}</p>
+          </>
+        )}
 
-      {state.phase === "error" && (
-        <>
-          <p className="text-xs text-foreground/60">{d.errorHint}</p>
-          <div
-            className="flex gap-2"
-            style={{ WebkitAppRegion: "no-drag" } as React.CSSProperties}
-          >
-            <button
-              onClick={() => window.ipc?.splashAction("continue")}
-              className="px-4 py-1.5 rounded-full text-xs font-bold text-foreground/60 hover:text-foreground border border-foreground/20 transition-all"
+        {state.phase === "error" && (
+          <>
+            <p className="text-xs text-foreground/60">{d.errorHint}</p>
+            <div
+              className="flex gap-2"
+              style={{ WebkitAppRegion: "no-drag" } as React.CSSProperties}
             >
-              {d.continue}
-            </button>
-            <button
-              onClick={() => window.ipc?.splashAction("retry")}
-              className="px-4 py-1.5 rounded-full text-xs font-bold bg-primary text-primary-foreground hover:bg-primary/90 transition-all"
-            >
-              {d.retry}
-            </button>
-          </div>
-        </>
-      )}
+              <button
+                onClick={() => window.ipc?.splashAction("continue")}
+                className="px-4 py-1.5 rounded-full text-xs font-bold text-foreground/60 hover:text-foreground border border-foreground/20 transition-all"
+              >
+                {d.continue}
+              </button>
+              <button
+                onClick={() => window.ipc?.splashAction("retry")}
+                className="px-4 py-1.5 rounded-full text-xs font-bold bg-primary text-primary-foreground hover:bg-primary/90 transition-all"
+              >
+                {d.retry}
+              </button>
+            </div>
+          </>
+        )}
       </div>
     </div>
   );
