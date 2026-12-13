@@ -1,0 +1,82 @@
+{
+    "home": {
+        "loading": "Ngamuat BloumeChat...",
+        "back": "Saméméhna",
+        "forward": "Salajengna",
+        "offline_title": "Teu tiasa ngahubungi BloumeChat",
+        "offline_desc": "Mangga parios sambungan internét anjeun. Aya usaha ulang otomatis nu keur lumangsung.",
+        "offline_retry": "Cobian deui"
+    },
+    "screen_picker": {
+        "title": "Bagi layar | BloumeChat",
+        "heading": "Milih naon anu rék dibagikeun",
+        "screens": "Layarna",
+        "windows": "Jandéla",
+        "share": "Bagéakeun",
+        "cancel": "Batalkeun",
+        "loading": "Muat sumber...",
+        "noSources": "Teu aya sumber anu sayogi."
+    },
+    "update": {
+        "title": "Pembaruan | Bloumechat",
+        "system_update": "Pembaruan sistem",
+        "checking": "Pariksa...",
+        "available": "Pembaruan!",
+        "uptodate": "Panganyarna",
+        "downloading": "Unduh",
+        "ready": "Siap dipasang",
+        "error": "Aduh!",
+        "general_title": "Pembaruan",
+        "checking_desc": "Kami keur mariksa server kami pikeun vérsi panganyarna tina Bloumechat.",
+        "available_desc": "Versi anyar tina Bloumechat ({{version}}) geus sayogi.",
+        "uptodate_desc": "Wilujeng! Anjeun nuju ngagunakeun vérsi panganyarna tina Bloumechat.",
+        "downloading_desc": "Nuju nyokot file anyar... Mangga ulah nutup aplikasi.",
+        "ready_desc": "Sadayana parantos siap! Klik tombol di handap pikeun masang apdet.",
+        "idle_desc": "Panggihan aplikasi anjeun salawasna diénggalan supaya anjeun tiasa ngarasakeun fitur panganyarna.",
+        "restart_button": "Mimitian deui sareng masang",
+        "check_button": "Pariksa ayeuna",
+        "download_button": "Unduh apdetna",
+        "recheck_button": "Pariksa deui",
+        "ignore_button": "Abdi teu acan tiasa ngabantosan ayeuna.",
+        "footer": "BLOUME SAS • Didirikeun taun 2026",
+        "bar_ready": "Pembaruan {{version}} parantos siap. Mangga hurungkeun deui pikeun masangna."
+    },
+    "externalLink": {
+        "title": "Buka tautan éksternal?",
+        "message": "Tautan ieu bakal dibuka dina panyungsi anjeun (boh panyungsi standar anjeun atawa jandéla anu geus kabuka).",
+        "openButton": "Buka",
+        "cancelButton": "Batalkeun",
+        "scanning": "Nalika nganalisis tautan…",
+        "verdictSafe": "Teu aya ancaman anu kapanggih.",
+        "verdictSuspicious": "Peringatan: situs wéb ieu bisa jadi situs phishing atawa ngandung malware.",
+        "verdictMalicious": "Peringatan: situs wéb ieu geus ditandaan minangka jahat.",
+        "trustButton": "Buka tur percanten",
+        "openAnywayButton": "Buka waé sanajan kitu"
+    },
+    "tray": {
+        "trayOpen": "Buka BloumeChat",
+        "trayAutoLaunch": "Jalankeun nalika ngamimitian",
+        "trayCheckUpdates": "Pariksa apdet (Toko)",
+        "trayReload": "Ngisi deui",
+        "trayQuit": "Kaluar",
+        "trayNotice": "BloumeChat terus dijalankeun di latar tukang. Klik ikonna pikeun muka deui.",
+        "trayMuteMic": "Pareuman mikropon",
+        "trayUnmuteMic": "Hurungkeun mikropon",
+        "trayDeafen": "Pareuman sora",
+        "trayUndeafen": "Hurungkeun deui sora",
+        "trayInstallUpdate": "Mimitian deui pikeun ngapdet ({{version}})"
+    },
+    "splash": {
+        "title": "BloumeChat",
+        "starting": "Hayu urang mimitian…",
+        "downloadingTitle": "Apdet ka BloumeChat",
+        "downloadingDetail": "Nuju diundeur… {{percent}} %",
+        "versions": "{{from}} → {{to}}",
+        "installingTitle": "Masang apdet",
+        "installingHint": "BloumeChat bakal dihidupkeun deui sacara otomatis.",
+        "errorTitle": "Pembaruan gagal",
+        "errorHint": "Pariksa sambungan anjeun. Anjeun tiasa teras ngagunakeun vérsi ayeuna.",
+        "continue": "Teruskeun",
+        "retry": "Cobian deui"
+    }
+}
