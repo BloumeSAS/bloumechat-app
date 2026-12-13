@@ -33,7 +33,7 @@ const Button = ({
   return (
     <button
       className={cn(
-        "inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50",
+        "inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-xl text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50",
         variants[variant],
         sizes[size],
         className,
@@ -57,7 +57,7 @@ const Progress = ({
     )}
   >
     <div
-      className="h-full w-full flex-1 bg-primary transition-all duration-300"
+      className="h-full w-full flex-1 bg-primary transition-all duration-700 ease-out"
       style={{ transform: `translateX(-${100 - (value || 0)}%)` }}
     />
   </div>
@@ -267,21 +267,21 @@ export default function UpdatePage() {
         </span>
       </div>
 
-      <main className="flex-1 flex flex-col items-center justify-center p-8 max-w-md mx-auto w-full text-center">
+      <main className="bc-rise flex-1 flex flex-col items-center justify-center p-8 max-w-md mx-auto w-full text-center">
         <div className="mb-8 relative">
-          <div className="absolute inset-0 bg-primary/10 blur-3xl rounded-full scale-150 animate-pulse" />
+          <div className="absolute inset-0 bg-primary/10 blur-3xl rounded-full scale-150 bc-glow" />
           <div className="relative bg-card border border-border/50 p-8 rounded-[2.5rem] shadow-2xl backdrop-blur-md">
             {updateInfo.status === "checking" && (
-              <Icons.RefreshCw className="h-16 w-16 text-primary animate-spin" />
+              <Icons.RefreshCw className="h-16 w-16 text-primary bc-spin-slow" />
             )}
             {updateInfo.status === "available" && (
-              <Icons.Download className="h-16 w-16 text-primary animate-bounce decoration-double" />
+              <Icons.Download className="h-16 w-16 text-primary bc-float" />
             )}
             {updateInfo.status === "downloading" && (
-              <Icons.Download className="h-16 w-16 text-primary animate-pulse" />
+              <Icons.Download className="h-16 w-16 text-primary bc-float" />
             )}
             {updateInfo.status === "downloaded" && (
-              <Icons.CheckCircle className="h-16 w-16 text-green-500 animate-in zoom-in duration-500" />
+              <Icons.CheckCircle className="h-16 w-16 text-primary animate-in zoom-in duration-500" />
             )}
             {updateInfo.status === "error" && (
               <Icons.AlertCircle className="h-16 w-16 text-destructive animate-shake" />
