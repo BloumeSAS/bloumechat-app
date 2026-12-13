@@ -1,0 +1,82 @@
+{
+    "home": {
+        "loading": "正在載入 BloumeChat...",
+        "back": "上一頁",
+        "forward": "下一頁",
+        "offline_title": "無法聯繫到 BloumeChat",
+        "offline_desc": "請檢查您的網路連線。系統正在自動重新嘗試。",
+        "offline_retry": "再試一次"
+    },
+    "screen_picker": {
+        "title": "螢幕分享 | BloumeChat",
+        "heading": "選擇要分享的內容",
+        "screens": "螢幕",
+        "windows": "窗戶",
+        "share": "分享",
+        "cancel": "取消",
+        "loading": "正在載入來源...",
+        "noSources": "無資料來源。"
+    },
+    "update": {
+        "title": "更新 | Bloumechat",
+        "system_update": "系統更新",
+        "checking": "正在驗證中...",
+        "available": "最新消息！",
+        "uptodate": "最新",
+        "downloading": "下載",
+        "ready": "已準備好安裝",
+        "error": "哎呀！",
+        "general_title": "最新消息",
+        "checking_desc": "我們正在我們的伺服器上搜尋 Bloumechat 的最新版本。",
+        "available_desc": "Bloumechat（{{version}}）的新版本現已推出。",
+        "uptodate_desc": "恭喜！您正在使用 Bloumechat 的最新版本。",
+        "downloading_desc": "正在載入新檔案……請勿關閉應用程式。",
+        "ready_desc": "一切就緒！請點擊下方的按鈕來安裝更新。",
+        "idle_desc": "請保持應用程式更新，以享受最新功能。",
+        "restart_button": "重新啟動與安裝",
+        "check_button": "立即確認",
+        "download_button": "下載更新",
+        "recheck_button": "再次確認",
+        "ignore_button": "暫時忽略",
+        "footer": "BLOUME SAS • 成立於 2026 年",
+        "bar_ready": "更新 {{version}} 已準備就緒。請重新啟動以安裝此更新。"
+    },
+    "externalLink": {
+        "title": "要開啟外部連結嗎？",
+        "message": "此連結將在您的瀏覽器中開啟（預設瀏覽器，或已開啟的視窗）。",
+        "openButton": "開啟",
+        "cancelButton": "取消",
+        "scanning": "正在分析連結……",
+        "verdictSafe": "未偵測到任何已知的威脅。",
+        "verdictSuspicious": "請注意：此網站可能是網路釣魚或惡意軟體。",
+        "verdictMalicious": "危險：此網站已被通報為惡意網站。",
+        "trustButton": "敞開心扉並給予信任",
+        "openAnywayButton": "還是打開吧"
+    },
+    "tray": {
+        "trayOpen": "開啟 BloumeChat",
+        "trayAutoLaunch": "開機時執行",
+        "trayCheckUpdates": "檢查更新（Store）",
+        "trayReload": "重新充電",
+        "trayQuit": "退出",
+        "trayNotice": "BloumeChat 仍在背景中執行。點擊圖示即可重新開啟。",
+        "trayMuteMic": "關閉麥克風",
+        "trayUnmuteMic": "開啟麥克風",
+        "trayDeafen": "靜音",
+        "trayUndeafen": "重新開啟聲音",
+        "trayInstallUpdate": "重新啟動以進行更新 ({{version}})"
+    },
+    "splash": {
+        "title": "BloumeChat",
+        "starting": "開始……",
+        "downloadingTitle": "BloumeChat 的更新",
+        "downloadingDetail": "正在下載…… {{percent}} %",
+        "versions": "{{from}} → {{to}}",
+        "installingTitle": "安裝更新",
+        "installingHint": "BloumeChat 將自動重新啟動。",
+        "errorTitle": "無法更新",
+        "errorHint": "請檢查您的連線狀態。您可以繼續使用當前版本。",
+        "continue": "繼續",
+        "retry": "再試一次"
+    }
+}
