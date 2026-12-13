@@ -1,0 +1,82 @@
+{
+    "home": {
+        "loading": "Laai BloumeChat...",
+        "back": "Vorige",
+        "forward": "Volgende",
+        "offline_title": "Kan nie BloumeChat kontak nie",
+        "offline_desc": "Kontroleer asseblief jou internetverbinding. 'n Outomatiese herproe is aan die gang.",
+        "offline_retry": "Probeer weer"
+    },
+    "screen_picker": {
+        "title": "Skermdeling | BloumeChat",
+        "heading": "Kies wat om te deel",
+        "screens": "Skerm(e)",
+        "windows": "Windows",
+        "share": "Deel",
+        "cancel": "Kanselleer",
+        "loading": "Laai bronne...",
+        "noSources": "Geen bronne beskikbaar nie."
+    },
+    "update": {
+        "title": "Opdatering | Bloumechat",
+        "system_update": "Stelselopdatering",
+        "checking": "Kontroleer...",
+        "available": "Opdatering!",
+        "uptodate": "Op datum",
+        "downloading": "Aflaai",
+        "ready": "Klaar om te installeer",
+        "error": "Oeps!",
+        "general_title": "Opdaterings",
+        "checking_desc": "Ons kontroleer ons bedieners vir die nuutste weergawe van Bloumechat.",
+        "available_desc": "'n nuwe weergawe van Bloumechat ({{version}}) is beskikbaar.",
+        "uptodate_desc": "Gefeliciteerd! Jy gebruik die nuutste weergawe van Bloumechat.",
+        "downloading_desc": "Haal nuwe lêers op... Sluit asseblief nie die toepassing nie.",
+        "ready_desc": "Alles is gereed! Klik op die knoppie hieronder om die opdatering te installeer.",
+        "idle_desc": "Hou jou app op datum om die nuutste funksies te geniet.",
+        "restart_button": "Herbegin en installeer",
+        "check_button": "Kyk nou",
+        "download_button": "Laai die opdatering af",
+        "recheck_button": "Dubbelkontroleer",
+        "ignore_button": "Ignoreer vir nou",
+        "footer": "BLOUME SAS • Gestig in 2026",
+        "bar_ready": "Die {{version}}-opdatering is gereed. Herbegin asseblief om dit te installeer."
+    },
+    "externalLink": {
+        "title": "Maak 'n eksterne skakel oop?",
+        "message": "Hierdie skakel sal in jou blaaier oopmaak (of in jou standaardblaaier of in 'n reeds oop venster).",
+        "openButton": "Oop",
+        "cancelButton": "Kanselleer",
+        "scanning": "Analiseer die skakel…",
+        "verdictSafe": "Geen bekende bedreigings opgespoor nie.",
+        "verdictSuspicious": "Waarskuwing: hierdie webwerf kan 'n phishing-webwerf wees of kwaadwillige sagteware bevat.",
+        "verdictMalicious": "Waarskuwing: hierdie webwerf is as kwaadwillig gemerk.",
+        "trustButton": "Wees oop en vertrou",
+        "openAnywayButton": "Maak dit tog oop"
+    },
+    "tray": {
+        "trayOpen": "Open BloumeChat",
+        "trayAutoLaunch": "Loop by opstart",
+        "trayCheckUpdates": "Kontroleer vir opdaterings (winkel)",
+        "trayReload": "Laai op",
+        "trayQuit": "Uitstek",
+        "trayNotice": "BloumeChat bly in die agtergrond loop. Klik op die ikoon om dit weer oop te maak.",
+        "trayMuteMic": "Stil die mikrofoon",
+        "trayUnmuteMic": "Skakel die mikrofoon aan",
+        "trayDeafen": "Stil die klank",
+        "trayUndeafen": "Skakel die klank weer aan",
+        "trayInstallUpdate": "Herbegin om op te dateer ({{version}})"
+    },
+    "splash": {
+        "title": "BloumeChat",
+        "starting": "Kom ons begin…",
+        "downloadingTitle": "Opdatering na BloumeChat",
+        "downloadingDetail": "Aflaai… {{percent}} %",
+        "versions": "{{from}} → {{to}}",
+        "installingTitle": "Installeer die opdatering",
+        "installingHint": "BloumeChat sal outomaties herbegin.",
+        "errorTitle": "Opdatering misluk",
+        "errorHint": "Kontroleer jou verbinding. Jy kan voortgaan om die huidige weergawe te gebruik.",
+        "continue": "Gaan voort",
+        "retry": "Probeer weer"
+    }
+}
