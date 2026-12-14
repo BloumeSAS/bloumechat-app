@@ -2,24 +2,6 @@
 
 export type Rgb = [number, number, number];
 
-/** "H S% L%" (the webapp's CSS triplet) → RGB, or null when it is not one. */
-export function hslTripletToRgb(triplet: unknown): Rgb | null {
-  if (typeof triplet !== "string") return null;
-  const m = /^(\d+(?:\.\d+)?)\s+(\d+(?:\.\d+)?)%\s+(\d+(?:\.\d+)?)%$/.exec(
-    triplet.trim(),
-  );
-  if (!m) return null;
-  const h = Number(m[1]) % 360;
-  const s = Math.min(100, Number(m[2])) / 100;
-  const l = Math.min(100, Number(m[3])) / 100;
-  const a = s * Math.min(l, 1 - l);
-  const channel = (n: number) => {
-    const k = (n + h / 30) % 12;
-    return Math.round(255 * (l - a * Math.max(-1, Math.min(k - 3, 9 - k, 1))));
-  };
-  return [channel(0), channel(8), channel(4)];
-}
-
 /** Opaque disc with a white ring, centred on (cx, cy). Returns a new buffer. */
 export function drawDot(
   bgra: Buffer,
