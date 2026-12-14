@@ -4,7 +4,7 @@ import {
   createMicOverlayIcon,
   prewarmBadgeCache,
 } from "./icons";
-import { applyAppIcon, createThemeOverlay } from "../app-icon";
+import { applyAppIcon } from "../app-icon";
 
 export { createBadgeIcon, createMicOverlayIcon, prewarmBadgeCache };
 
@@ -22,7 +22,7 @@ export function isVoiceCallActive() {
 
 /**
  * Windows shows ONE overlay icon on the taskbar button: the green microphone while in a
- * call, otherwise the red unread count, otherwise the theme's colour dot.
+ * call, otherwise the red unread count, otherwise nothing.
  */
 function applyTaskbarOverlay(mainWindow: BrowserWindow) {
   if (process.platform !== "win32") return;
@@ -35,7 +35,7 @@ function applyTaskbarOverlay(mainWindow: BrowserWindow) {
         String(currentBadgeCount),
       );
     } else {
-      mainWindow.setOverlayIcon(createThemeOverlay(), "");
+      mainWindow.setOverlayIcon(null, "");
     }
   } catch (e) {
     console.warn("[Badge] setOverlayIcon failed:", e);
