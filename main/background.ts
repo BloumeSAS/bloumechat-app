@@ -79,7 +79,8 @@ startCrashReporter(appConfig);
 // Allow cookies in iframes (SameSite workaround for embedded Cloudflare challenges)
 app.commandLine.appendSwitch(
   "disable-features",
-  "SameSiteByDefaultCookies,CookiesWithoutSameSiteMustBeSecure",
+  // SpareRendererForSitePerProcess: no idle extra process kept ready for a site never visited.
+  "SameSiteByDefaultCookies,CookiesWithoutSameSiteMustBeSecure,SpareRendererForSitePerProcess",
 );
 
 const settingsStore = new Store<AppSettings>({ name: "bloumechat-settings" });
@@ -285,7 +286,7 @@ async function start() {
     });
   }
 
-  // Rich Presence — started a few seconds after launch (it spawns a PowerShell process) and
+  // Rich Presence — started a few seconds after launch and
   // only when the user has it enabled.
   const rpcEnabled = () => settingsStore.get("rpcEnabled", true);
   const startRpc = () => startRpcPolling(getMainWindow, rpcEnabled);
