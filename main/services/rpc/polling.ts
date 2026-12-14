@@ -1,6 +1,8 @@
 import { execFile } from "child_process";
 import type { BrowserWindow } from "electron";
-import { PS_CMD, MACOS_CMD } from "./scripts";
+import { MACOS_CMD } from "./scripts";
+import { readForegroundWindow } from "./win32-window";
+import { getBrowserUrl, isBrowser } from "./browser-url";
 import { handleReading } from "./pipeline";
 
 // ---------------------------------------------------------------------------
@@ -17,7 +19,32 @@ const BACKOFF_STEP_MS = 1_500;
 let currentIntervalMs = MIN_POLL_INTERVAL_MS;
 let stableStreak = 0;
 
-export function startPollingFallback(
+async function readWindows(
+  getWindow: () => BrowserWindow | null,
+): Promise<"changed" | "blocked" | "unchanged"> {
+  try {
+    const front = readForegroundWindow();
+    if (!front) return "unchanged";
+    let url = "";
+    if (isBrowser(front.processName)) {
+      const found = await getBrowserUrl(front.handle, front.title);
+      if (found === null) return "unchanged";
+      url = found;
+    }
+    return await handleReading(
+      front.processName,
+      front.title,
+      front.exePath,
+      url,
+      getWindow,
+    );
+  } catch (e) {
+    console.warn("[RPC] Reading the foreground window failed:", e);
+    return "unchanged";
+  }
+}
+
+export function startPolling(
   getWindow: () => BrowserWindow | null,
   isEnabled: () => boolean,
 ): void {
@@ -28,7 +55,7 @@ export function startPollingFallback(
   };
 
   const onPollSettled = (result: "changed" | "blocked" | "unchanged") => {
-    if (result === "unchanged") {
+    if (result === "unchanged" && process.platform !== "win32") {
       stableStreak++;
       currentIntervalMs = Math.min(
         MAX_POLL_INTERVAL_MS,
@@ -48,45 +75,7 @@ export function startPollingFallback(
     }
 
     if (process.platform === "win32") {
-      execFile(
-        "powershell.exe",
-        [
-          "-NoProfile",
-          "-NonInteractive",
-          "-ExecutionPolicy",
-          "Bypass",
-          "-WindowStyle",
-          "Hidden",
-          "-Command",
-          PS_CMD,
-        ],
-        { timeout: 2500 },
-        (err, stdout) => {
-          if (err || !stdout.trim()) {
-            onPollSettled("unchanged");
-            return;
-          }
-          let parsed: {
-            n: string;
-            t: string;
-            p?: string | null;
-            u?: string | null;
-          };
-          try {
-            parsed = JSON.parse(stdout.trim());
-          } catch {
-            onPollSettled("unchanged");
-            return;
-          }
-          void handleReading(
-            parsed.n || "",
-            parsed.t || "",
-            parsed.p || "",
-            parsed.u || "",
-            getWindow,
-          ).then(onPollSettled);
-        },
-      );
+      void readWindows(getWindow).then(onPollSettled);
     } else if (process.platform === "darwin") {
       execFile(
         "osascript",
@@ -133,7 +122,7 @@ export function startPollingFallback(
   poll();
 }
 
-export function stopPollingFallback(): void {
+export function stopPolling(): void {
   if (pollTimer !== null) {
     clearTimeout(pollTimer);
     pollTimer = null;
