@@ -14,6 +14,11 @@ files:
       - package.json
       - app
       - config.json
+      - "!**/node_modules/koffi/{vendor,doc}/**"
+      - "!**/*.lib"
+# Native module (foreground window reading): loaded from disk, not from inside the archive.
+asarUnpack:
+  - "**/*.node"
 extraResources:
   - from: resources/LICENSE.txt
     to: LICENSE.txt
