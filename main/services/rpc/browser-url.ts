@@ -1,0 +1,57 @@
+import { execFile } from "child_process";
+import { BROWSER_URL_CMD } from "./scripts";
+
+const BROWSERS = new Set([
+  "chrome",
+  "firefox",
+  "msedge",
+  "opera",
+  "brave",
+  "vivaldi",
+]);
+const MIN_GAP_MS = 5_000;
+
+let cachedKey = "";
+let cachedUrl = "";
+let lastRunAt = 0;
+
+export function isBrowser(processName: string): boolean {
+  return BROWSERS.has(processName.toLowerCase());
+}
+
+/**
+ * The URL shown by a browser window, or null when it cannot be read yet (the previous lookup is
+ * too recent): the caller then waits for its next reading.
+ */
+export function getBrowserUrl(
+  handle: string,
+  title: string,
+): Promise<string | null> {
+  const key = `${handle}|${title}`;
+  if (key === cachedKey) return Promise.resolve(cachedUrl);
+  if (!/^\d+$/.test(handle) || Date.now() - lastRunAt < MIN_GAP_MS) {
+    return Promise.resolve(null);
+  }
+  lastRunAt = Date.now();
+  return new Promise((resolve) => {
+    execFile(
+      "powershell.exe",
+      [
+        "-NoProfile",
+        "-NonInteractive",
+        "-ExecutionPolicy",
+        "Bypass",
+        "-WindowStyle",
+        "Hidden",
+        "-Command",
+        BROWSER_URL_CMD.replace("__HWND__", handle),
+      ],
+      { timeout: 5_000, windowsHide: true },
+      (err, stdout) => {
+        cachedKey = key;
+        cachedUrl = err ? "" : stdout.trim();
+        resolve(cachedUrl);
+      },
+    );
+  });
+}
