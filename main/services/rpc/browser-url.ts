@@ -11,8 +11,9 @@ const BROWSERS = new Set([
 ]);
 const MIN_GAP_MS = 5_000;
 
-let cachedKey = "";
-let cachedUrl = "";
+const CACHE_LIMIT = 50;
+// Page already read: going back to a tab starts no process.
+const cache = new Map<string, string>();
 let lastRunAt = 0;
 
 export function isBrowser(processName: string): boolean {
@@ -28,7 +29,8 @@ export function getBrowserUrl(
   title: string,
 ): Promise<string | null> {
   const key = `${handle}|${title}`;
-  if (key === cachedKey) return Promise.resolve(cachedUrl);
+  const known = cache.get(key);
+  if (known !== undefined) return Promise.resolve(known);
   if (!/^\d+$/.test(handle) || Date.now() - lastRunAt < MIN_GAP_MS) {
     return Promise.resolve(null);
   }
@@ -48,9 +50,13 @@ export function getBrowserUrl(
       ],
       { timeout: 5_000, windowsHide: true },
       (err, stdout) => {
-        cachedKey = key;
-        cachedUrl = err ? "" : stdout.trim();
-        resolve(cachedUrl);
+        const url = err ? "" : stdout.trim();
+        if (cache.size >= CACHE_LIMIT) {
+          const oldest = cache.keys().next().value;
+          if (oldest !== undefined) cache.delete(oldest);
+        }
+        cache.set(key, url);
+        resolve(url);
       },
     );
   });
