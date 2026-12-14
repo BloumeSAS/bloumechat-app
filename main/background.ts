@@ -18,7 +18,6 @@ import {
   initTray,
   initUpdater,
   initAppIcon,
-  setIconTheme,
   setIconPremium,
   refreshIcons,
   registerIpcHandlers,
@@ -134,7 +133,6 @@ async function start() {
     process.platform === "win32" ? "icon.ico" : "icon.png",
   );
   initAppIcon(getAppIconPath(), resourcePath("mascot-premium.png"));
-  setIconTheme(settingsStore.get("accountTheme", null));
   setIconPremium(settingsStore.get("accountPremium", false) === true);
   prewarmBadgeCache();
 
@@ -242,10 +240,15 @@ async function start() {
     setAutoLaunch,
     setAppQuitting,
   );
-  // Themed icon from the start, and again whenever the window comes back (Windows drops overlays).
+  // Account icon from the start, and again whenever the window comes back (Windows drops overlays).
   refreshIcons(win, getTray());
   win.on("show", () => refreshIcons(win, getTray()));
   win.on("restore", () => refreshIcons(win, getTray()));
+  // Every page change repaints the icons, so a running call stays visible on them.
+  win.webContents.on("did-navigate-in-page", () =>
+    refreshIcons(win, getTray()),
+  );
+  win.on("page-title-updated", () => refreshIcons(win, getTray()));
   applyJumpList();
 
   registerIpcHandlers(
