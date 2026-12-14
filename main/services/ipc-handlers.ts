@@ -14,7 +14,7 @@ import {
   handleSetVoiceActive,
   refreshIcons,
 } from "./badge";
-import { setIconPremium, setIconTheme } from "./app-icon";
+import { setIconPremium } from "./app-icon";
 import { startRpcPolling, stopRpcPolling } from "./rpc";
 import { handleThumbarVoiceActive, handleSetMuteState } from "./thumbar";
 import { setTrayVoiceActive, setTrayMuteState } from "./tray";
@@ -348,8 +348,6 @@ export function registerIpcHandlers(
     }
     if (Object.keys(clean).length === 0) return;
     settingsStore.set("accountTheme", { isDark, vars: clean });
-    setIconTheme({ vars: clean });
-    refreshIcons(getMainWindow(), getTray());
   });
 
   // --- Paid plan (Premium/Basic): adds the premium mascot to the app icon ---
