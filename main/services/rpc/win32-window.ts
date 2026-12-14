@@ -13,8 +13,9 @@ export interface ForegroundWindow {
 
 const PROCESS_QUERY_LIMITED_INFORMATION = 0x1000;
 const MAX_CHARS = 1024;
+const TH32CS_SNAPPROCESS = 0x2;
 
-type Reader = () => ForegroundWindow | null;
+type Reader = (handle?: number | bigint) => ForegroundWindow | null;
 let reader: Reader | null = null;
 
 function createReader(): Reader {
@@ -43,8 +44,47 @@ function createReader(): Reader {
   );
   const text = Buffer.alloc(MAX_CHARS * 2);
 
-  return () => {
-    const handle = getForegroundWindow() as number | bigint;
+  // Process list, for programs that refuse to be opened (anti-cheat protected games): their name
+  // is still listed, only the path is not.
+  const entry = koffi.struct("PROCESSENTRY32W", {
+    dwSize: "uint32_t",
+    cntUsage: "uint32_t",
+    th32ProcessID: "uint32_t",
+    th32DefaultHeapID: "uintptr_t",
+    th32ModuleID: "uint32_t",
+    cntThreads: "uint32_t",
+    th32ParentProcessID: "uint32_t",
+    pcPriClassBase: "int32_t",
+    dwFlags: "uint32_t",
+    szExeFile: koffi.array("char16_t", 260, "String"),
+  });
+  const snapshot = kernel32.func(
+    "intptr_t __stdcall CreateToolhelp32Snapshot(uint32_t flags, uint32_t pid)",
+  );
+  const first = kernel32.func(
+    "int __stdcall Process32FirstW(intptr_t snapshot, _Inout_ PROCESSENTRY32W *entry)",
+  );
+  const next = kernel32.func(
+    "int __stdcall Process32NextW(intptr_t snapshot, _Inout_ PROCESSENTRY32W *entry)",
+  );
+  const listedName = (pid: number): string => {
+    const list = snapshot(TH32CS_SNAPPROCESS, 0) as number;
+    if (list === -1) return "";
+    const item = { dwSize: koffi.sizeof(entry) } as {
+      dwSize: number;
+      th32ProcessID?: number;
+      szExeFile?: string;
+    };
+    let found = first(list, item) as number;
+    while (found && item.th32ProcessID !== pid) {
+      found = next(list, item) as number;
+    }
+    closeHandle(list);
+    return found ? (item.szExeFile ?? "") : "";
+  };
+
+  return (wanted) => {
+    const handle = wanted ?? (getForegroundWindow() as number | bigint);
     if (!handle) return null;
     const pid: number[] = [0];
     getProcessIdOfWindow(handle, pid);
@@ -66,17 +106,21 @@ function createReader(): Reader {
       }
       closeHandle(processHandle);
     }
-    if (!exePath) return null;
+    const file = exePath ? path.win32.basename(exePath) : listedName(pid[0]);
+    if (!file) return null;
     return {
       handle: String(handle),
-      processName: path.win32.basename(exePath).replace(/\.exe$/i, ""),
+      processName: file.replace(/\.exe$/i, ""),
       title,
       exePath,
     };
   };
 }
 
-export function readForegroundWindow(): ForegroundWindow | null {
+/** The window in front, or the one given (diagnostics). */
+export function readForegroundWindow(
+  handle?: number | bigint,
+): ForegroundWindow | null {
   reader ??= createReader();
-  return reader();
+  return reader(handle);
 }
