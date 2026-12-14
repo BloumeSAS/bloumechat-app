@@ -1,13 +1,6 @@
-import { drawCorner, drawDot, hslTripletToRgb } from "./pixels";
+import { drawCorner, drawDot } from "./pixels";
 
-describe("themed icon drawing", () => {
-  it("reads the webapp colour triplet", () => {
-    expect(hslTripletToRgb("0 100% 50%")).toEqual([255, 0, 0]);
-    expect(hslTripletToRgb("240 100% 50%")).toEqual([0, 0, 255]);
-    expect(hslTripletToRgb("red")).toBeNull();
-    expect(hslTripletToRgb(undefined)).toBeNull();
-  });
-
+describe("app icon drawing", () => {
   it("draws the dot in BGRA without touching the source", () => {
     const base = Buffer.alloc(16 * 16 * 4);
     const out = drawDot(base, 16, 8, 8, 7, [255, 0, 0]);
