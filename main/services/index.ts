@@ -27,7 +27,7 @@ export {
   getCurrentBadgeCount,
   refreshIcons,
 } from "./badge";
-export { initAppIcon, setIconTheme, setIconPremium } from "./app-icon";
+export { initAppIcon, setIconPremium } from "./app-icon";
 export { registerIpcHandlers } from "./ipc-handlers";
 export { startRpcPolling, stopRpcPolling } from "./rpc";
 export {
