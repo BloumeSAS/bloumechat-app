@@ -7,6 +7,8 @@ import { handleReading } from "./pipeline";
 
 // ---------------------------------------------------------------------------
 let pollTimer: ReturnType<typeof setTimeout> | null = null;
+// Bumped by stopPolling: a reading still running then must neither publish nor schedule again.
+let generation = 0;
 
 // Adaptive interval — spawning a PowerShell/osascript process every tick has a
 // real cost, so once the SAME recognized activity has been stable for a while we
@@ -21,6 +23,7 @@ let stableStreak = 0;
 
 async function readWindows(
   getWindow: () => BrowserWindow | null,
+  isCurrent: () => boolean,
 ): Promise<"changed" | "blocked" | "unchanged"> {
   try {
     const front = readForegroundWindow();
@@ -31,6 +34,7 @@ async function readWindows(
       if (found === null) return "unchanged";
       url = found;
     }
+    if (!isCurrent()) return "unchanged";
     return await handleReading(
       front.processName,
       front.title,
@@ -49,12 +53,14 @@ export function startPolling(
   isEnabled: () => boolean,
 ): void {
   if (pollTimer !== null) return;
+  const run = generation;
 
   const scheduleNext = () => {
     pollTimer = setTimeout(poll, currentIntervalMs);
   };
 
   const onPollSettled = (result: "changed" | "blocked" | "unchanged") => {
+    if (run !== generation) return;
     if (result === "unchanged" && process.platform !== "win32") {
       stableStreak++;
       currentIntervalMs = Math.min(
@@ -75,7 +81,7 @@ export function startPolling(
     }
 
     if (process.platform === "win32") {
-      void readWindows(getWindow).then(onPollSettled);
+      void readWindows(getWindow, () => run === generation).then(onPollSettled);
     } else if (process.platform === "darwin") {
       execFile(
         "osascript",
@@ -113,7 +119,7 @@ export function startPolling(
       );
     } else {
       // Linux / other platforms: not supported (no reliable cross-distro foreground window API)
-      scheduleNext();
+      pollTimer = setTimeout(poll, 0);
     }
   };
 
@@ -123,6 +129,7 @@ export function startPolling(
 }
 
 export function stopPolling(): void {
+  generation++;
   if (pollTimer !== null) {
     clearTimeout(pollTimer);
     pollTimer = null;
