@@ -43,7 +43,7 @@
     "@types/react": "^18.2.52",
     "autoprefixer": "^10.4.19",
     "electron": "^43.8.10",
-    "electron-builder": "^24.13.3",
+    "electron-builder": "^26.18.0",
     "eslint": "^9.39.5",
     "eslint-config-prettier": "^10.1.8",
     "eslint-plugin-prettier": "^5.5.6",
@@ -53,9 +53,9 @@
     "jest": "^30.4.2",
     "jest-environment-jsdom": "^30.4.1",
     "jest-junit": "^17.0.0",
-    "next": "^14.2.4",
+    "next": "^15.5.29",
     "nextron": "^9.5.0",
-    "postcss": "^8.4.38",
+    "postcss": "^8.5.35",
     "prettier": "^3.9.5",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
@@ -114,5 +114,23 @@
       "!**/*.spec.ts"
     ],
     "coverageDirectory": "coverage"
+  },
+  "overrides": {
+    "tar": "^8.1.12",
+    "cross-spawn": "^7.0.6",
+    "terser": "^5.51.4",
+    "serialize-javascript": "^7.1.6",
+    "semver": "^7.8.6",
+    "webpack": "^5.114.2",
+    "minimatch@^9.0.0": "^11.0.21",
+    "minimatch@^10.0.0": "^11.0.21",
+    "glob@^10.0.0": "^14.0.6",
+    "glob@^13.0.0": "^14.0.6",
+    "@babel/core": "^7.29.7",
+    "js-yaml@^4.0.0": "^4.1.1",
+    "postcss": "$postcss",
+    "plist": "^5.0.1",
+    "parse5@^7.0.0": "^8.1.1",
+    "parse5@^8.0.0": "^8.1.1"
   }
 }
