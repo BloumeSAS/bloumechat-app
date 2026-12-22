@@ -7,8 +7,8 @@
 # is relative to the server-nest repo's root.
 #
 # CI  : lint, format, type-check, unit tests (matrixed Node 20/22), an unsigned
-#       build-verification pass, a dependency security audit, CodeQL static
-#       analysis, and (PRs only) a dependency review — runs on every push/PR
+#       build-verification pass, a dependency security audit,
+#       and (PRs only) a dependency review — runs on every push/PR
 #       to main/master and on every `v*` tag push.
 # CD  : on a `v*` tag push, once every CI gate above has passed, builds and
 #       publishes the macOS and Linux installers via electron-builder
@@ -235,34 +235,8 @@ jobs:
       - name: Fail only on critical-severity production vulnerabilities
         run: npm audit --omit=dev --audit-level=critical
 
-  # ────────────────────────────────────────────────────────────────────────────
-  # 7. CodeQL — static security analysis. continue-on-error: true because code
-  #    scanning requires GitHub Advanced Security enabled for this repo (a
-  #    Settings toggle, not something this file controls) — same soft-fail
-  #    pattern as server-nest-ci-cd.yml so a plan/settings gap never paints
-  #    the whole pipeline red.
-  # ────────────────────────────────────────────────────────────────────────────
-  codeql:
-    name: "CI — CodeQL Analysis"
-    runs-on: ubuntu-latest
-    continue-on-error: true
-    permissions:
-      security-events: write
-      contents: read
-      actions: read
-    steps:
-      - name: Checkout code
-        uses: actions/checkout@v4
-
-      - name: Initialize CodeQL
-        uses: github/codeql-action/init@v3
-        with:
-          languages: javascript-typescript
-
-      - name: Perform CodeQL analysis
-        uses: github/codeql-action/analyze@v3
-        with:
-          category: "/language:javascript-typescript"
+  # CodeQL is not run here: the repository uses GitHub's "default setup" (Settings > Code
+  # security), which analyses every push and rejects results uploaded by a second workflow.
 
   # ────────────────────────────────────────────────────────────────────────────
   # 8. Dependency review — flags newly introduced vulnerable/incompatible
