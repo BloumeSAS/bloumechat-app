@@ -32,6 +32,10 @@ on:
     branches: [main, master]
   workflow_dispatch:
 
+# Read-only by default; the jobs that publish or report ask for more themselves.
+permissions:
+  contents: read
+
 concurrency:
   group: windows-ci-cd-${{ github.ref }}
   cancel-in-progress: true
