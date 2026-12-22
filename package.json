@@ -43,7 +43,7 @@
     "@types/react": "^18.2.52",
     "autoprefixer": "^10.4.19",
     "electron": "^43.8.10",
-    "electron-builder": "^24.13.3",
+    "electron-builder": "^26.18.0",
     "eslint": "^9.39.5",
     "eslint-config-prettier": "^10.1.8",
     "eslint-plugin-prettier": "^5.5.6",
