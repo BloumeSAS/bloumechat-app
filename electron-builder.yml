@@ -91,6 +91,9 @@ mac:
   icon: resources/icon.icns
   hardenedRuntime: true
   gatekeeperAssess: false
+  # koffi (Windows-only foreground window reading) ships one prebuilt binary per CPU: without
+  # this, merging the x64 and arm64 builds into the universal app fails on it.
+  x64ArchFiles: "**/node_modules/@koromix/**"
 
 linux:
   target:
