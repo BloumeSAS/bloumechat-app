@@ -125,6 +125,26 @@ const handler = {
     return () => ipcRenderer.removeListener("thumbar:toggle-deafen", listener);
   },
 
+  // --- Push-to-talk and mute keys ---
+  getShortcuts: (): Promise<import("./types/shortcuts").ShortcutSettings> =>
+    ipcRenderer.invoke("get-shortcuts"),
+  setShortcuts: (
+    patch: Partial<import("./types/shortcuts").ShortcutSettings>,
+  ) => ipcRenderer.invoke("set-shortcuts", patch),
+  captureShortcut: (): Promise<
+    import("./types/shortcuts").ShortcutBinding | null
+  > => ipcRenderer.invoke("capture-shortcut"),
+  onShortcut: (
+    cb: (event: { action: import("./types/shortcuts").ShortcutAction }) => void,
+  ) => {
+    const listener = (
+      _e: unknown,
+      data: { action: import("./types/shortcuts").ShortcutAction },
+    ) => cb(data);
+    ipcRenderer.on("shortcut", listener);
+    return () => ipcRenderer.removeListener("shortcut", listener);
+  },
+
   // --- Rich Presence (RPC) ---
   onRpcActivity: (
     cb: (activity: import("./types/ipc").RpcActivity) => void,
