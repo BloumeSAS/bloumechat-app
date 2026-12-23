@@ -42,6 +42,9 @@ interface UpdateStatus {
 interface WindowIpc {
   send(channel: string, value: unknown): void;
   on(channel: string, callback: (...args: unknown[]) => void): () => void;
+  onShortcut?(
+    cb: (event: { action: "ptt-down" | "ptt-up" | "toggle-mute" }) => void,
+  ): () => void;
   getEnv(key: string): Promise<unknown>;
   getPlatform(): Promise<string>;
   getAppVersion(): Promise<string>;
