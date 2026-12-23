@@ -191,6 +191,9 @@ export default function HomePage() {
           "get-rpc-enabled-categories": "getRpcEnabledCategories",
           "set-rpc-enabled-categories": "setRpcEnabledCategories",
           "set-mute-state": "setMuteState",
+          "get-shortcuts": "getShortcuts",
+          "set-shortcuts": "setShortcuts",
+          "capture-shortcut": "captureShortcut",
           "open-external": "openExternal",
         };
 
@@ -286,6 +289,14 @@ export default function HomePage() {
       }
     });
 
+    // Push-to-talk / mute keys, pressed anywhere on the computer
+    const unsubShortcut = window.ipc.onShortcut?.((data) => {
+      iframeRef.current?.contentWindow?.postMessage(
+        { type: "SHORTCUT", action: data.action },
+        siteOriginRef.current,
+      );
+    });
+
     // The main process reports whether the remote site loaded (offline / DNS / server down).
     const unsubSiteStatus = window.ipc.onSiteStatus?.((status) => {
       setSiteOffline(!status.ok);
@@ -299,6 +310,7 @@ export default function HomePage() {
       unsubRpc?.();
       unsubThumbarMute?.();
       unsubThumbarDeafen?.();
+      unsubShortcut?.();
       unsubNavigateIframe();
     };
   }, [markReady]);
