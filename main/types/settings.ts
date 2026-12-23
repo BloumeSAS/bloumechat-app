@@ -1,4 +1,8 @@
+import type { ShortcutSettings } from "./shortcuts";
+
 export interface AppSettings {
+  /** Push-to-talk and mute keys: they depend on this computer's keyboard, so they stay on it. */
+  shortcuts?: ShortcutSettings;
   autoLaunch: boolean;
   zoomLevel: number;
   wasMaximized: boolean;
