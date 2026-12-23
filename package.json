@@ -16,7 +16,6 @@
     "build:mac:universal": "nextron build --mac --universal",
     "build:linux": "nextron build --linux",
     "build:all": "npm run build:exe && npm run build:msix && npm run build:mac && npm run build:linux",
-    "postinstall": "electron-builder install-app-deps",
     "test": "jest",
     "test:watch": "jest --watch",
     "test:cov": "jest --coverage",

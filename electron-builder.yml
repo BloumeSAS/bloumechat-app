@@ -16,7 +16,10 @@ files:
       - config.json
       - "!**/node_modules/koffi/{vendor,doc}/**"
       - "!**/*.lib"
-# Native module (foreground window reading): loaded from disk, not from inside the archive.
+# koffi (foreground window) and uiohook-napi (global keys) ship ready-built N-API binaries: rebuilding
+# them needs a C++ toolchain and fails, on the CI as on a PC without one.
+npmRebuild: false
+# Native modules are loaded from disk, not from inside the archive.
 asarUnpack:
   - "**/*.node"
 extraResources:
