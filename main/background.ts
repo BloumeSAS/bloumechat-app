@@ -8,6 +8,7 @@ import {
   powerMonitor,
 } from "electron";
 import Store from "electron-store";
+import { registerShortcuts } from "./services/shortcuts";
 import log from "electron-log";
 import { createWindow } from "./helpers";
 import type { AppSettings } from "./types/settings";
@@ -307,6 +308,9 @@ async function start() {
     console.log("[RPC] Screen unlocked — resuming activity polling");
     if (rpcEnabled()) startRpc();
   });
+
+  const stopShortcuts = registerShortcuts(getMainWindow, settingsStore);
+  app.on("will-quit", stopShortcuts);
 
   globalShortcut.register("CommandOrControl+Shift+B", () => {
     if (win.isVisible() && win.isFocused()) win.hide();
