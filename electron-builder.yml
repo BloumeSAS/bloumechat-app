@@ -35,6 +35,18 @@ extraResources:
     to: voice
     filter:
       - "**/*.png"
+# Locks written into the executable (then covered by its signature): the app only runs its own,
+# unmodified app.asar, and cannot be started as a plain Node.js or with a debugger attached. This is
+# what stops Vencord-style injectors, which replace or wrap app.asar. No code here may rely on
+# child_process.fork() or ELECTRON_RUN_AS_NODE.
+electronFuses:
+  runAsNode: false
+  enableNodeOptionsEnvironmentVariable: false
+  enableNodeCliInspectArguments: false
+  enableEmbeddedAsarIntegrityValidation: true
+  onlyLoadAppFromAsar: true
+  # Unsigned macOS builds must be re-signed ad hoc after the change, or Apple Silicon refuses them.
+  resetAdHocDarwinSignature: true
 publish:
   provider: github
   owner: BloumeSAS
