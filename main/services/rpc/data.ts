@@ -16,6 +16,17 @@ export const BLOCKLIST = new Set([
   "cmd",
   "powershell",
   "windowsterminal",
+  "conhost",
+  "openwith",
+  "rundll32",
+  "consent",
+  "logonui",
+  "credentialuibroker",
+  "pickerhost",
+  "gamebar",
+  "snippingtool",
+  "widgetboard",
+  "nvidia overlay",
   // macOS system processes
   "finder",
   "dock",
@@ -136,6 +147,17 @@ export const MUSIC_PLAYERS = new Set([
   "musicbee",
   "foobar2000",
   "aimp",
+  "deezer",
+  "tidal",
+  "qobuz",
+  "applemusic",
+  "itunes",
+  "amazon music",
+  "youtube music",
+  "winamp",
+  "mediamonkey",
+  "cider",
+  "plexamp",
 ]);
 
 // Install-path fragments that reliably indicate a GAME (covers thousands of titles
@@ -152,7 +174,6 @@ export const GAME_PATH_MARKERS = [
   "\\battle.net\\",
   "\\battlenet\\",
   "\\xboxgames\\",
-  "\\windowsapps\\", // some Game Pass titles
 ];
 
 // Store/launcher processes that live inside those folders but are NOT games.
