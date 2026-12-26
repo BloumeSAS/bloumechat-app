@@ -2,130 +2,83 @@ import { execFile } from "child_process";
 import type { BrowserWindow } from "electron";
 import { MACOS_CMD } from "./scripts";
 import { readForegroundWindow } from "./win32-window";
-import { getBrowserUrl, isBrowser } from "./browser-url";
-import { handleReading } from "./pipeline";
+import { getBrowserUrl } from "./browser-url";
+import { isBrowser } from "./identify/browsers";
+import { handleReading, type Reading, type ReadingResult } from "./pipeline";
 
-// ---------------------------------------------------------------------------
 let pollTimer: ReturnType<typeof setTimeout> | null = null;
 // Bumped by stopPolling: a reading still running then must neither publish nor schedule again.
 let generation = 0;
 
-// Adaptive interval — spawning a PowerShell/osascript process every tick has a
-// real cost, so once the SAME recognized activity has been stable for a while we
-// back off (up to MAX_POLL_INTERVAL_MS). Any change — including landing on our
-// OWN blocklisted app, which is treated the same as a change so polling stays
-// fast for the switch that's likely coming right after — snaps back to MIN.
-const MIN_POLL_INTERVAL_MS = 1_500;
-const MAX_POLL_INTERVAL_MS = 6_000;
-const BACKOFF_STEP_MS = 1_500;
-let currentIntervalMs = MIN_POLL_INTERVAL_MS;
-let stableStreak = 0;
+// Windows is asked directly (well under a millisecond): once a second costs nothing.
+const WINDOWS_INTERVAL_MS = 1_000;
+// macOS starts a process at each reading, so an activity that stays the same is read less and less often.
+const MAC_INTERVAL_MS = 1_500;
+const MAC_MAX_INTERVAL_MS = 6_000;
 
-async function readWindows(
-  getWindow: () => BrowserWindow | null,
-  isCurrent: () => boolean,
-): Promise<"changed" | "blocked" | "unchanged"> {
-  try {
-    const front = readForegroundWindow();
-    if (!front) return "unchanged";
-    let url = "";
-    if (isBrowser(front.processName)) {
-      const found = await getBrowserUrl(front.handle, front.title);
-      if (found === null) return "unchanged";
-      url = found;
-    }
-    if (!isCurrent()) return "unchanged";
-    return await handleReading(
-      front.processName,
-      front.title,
-      front.exePath,
-      url,
-      getWindow,
-    );
-  } catch (e) {
-    console.warn("[RPC] Reading the foreground window failed:", e);
-    return "unchanged";
-  }
+async function readWindows(): Promise<Reading | null> {
+  const front = readForegroundWindow();
+  if (!front) return null;
+  const url = (await isBrowser(front.processName))
+    ? await getBrowserUrl(front.handle, front.title)
+    : "";
+  return url === null ? null : { ...front, url };
 }
+
+export function parseMacReading(output: string): Reading | null {
+  const [processName = "", title = "", url = "", appPath = ""] = output
+    .trim()
+    .split("\u001f")
+    .map((part) => part.trim());
+  return processName
+    ? { processName, title, url, exePath: appPath.replace(/\/$/, ""), pid: 0 }
+    : null;
+}
+
+const readMac = () =>
+  new Promise<Reading | null>((resolve) => {
+    execFile(
+      "osascript",
+      ["-e", MACOS_CMD],
+      { timeout: 3000 },
+      (error, stdout) => resolve(error ? null : parseMacReading(stdout)),
+    );
+  });
 
 export function startPolling(
   getWindow: () => BrowserWindow | null,
   isEnabled: () => boolean,
 ): void {
   if (pollTimer !== null) return;
+  const isWindows = process.platform === "win32";
+  // No reliable way to know the window in front on Linux.
+  if (!isWindows && process.platform !== "darwin") return;
   const run = generation;
+  const read = isWindows ? readWindows : readMac;
+  let stable = 0;
 
-  const scheduleNext = () => {
-    pollTimer = setTimeout(poll, currentIntervalMs);
+  const nextDelay = (result: ReadingResult) => {
+    if (isWindows) return WINDOWS_INTERVAL_MS;
+    stable = result === "unchanged" ? stable + 1 : 0;
+    return Math.min(MAC_MAX_INTERVAL_MS, MAC_INTERVAL_MS * (1 + stable));
   };
 
-  const onPollSettled = (result: "changed" | "blocked" | "unchanged") => {
+  const poll = async () => {
+    let result: ReadingResult = "unchanged";
+    if (isEnabled()) {
+      try {
+        const reading = await read();
+        if (run !== generation) return;
+        if (reading) result = await handleReading(reading, getWindow);
+      } catch (error) {
+        console.warn("[RPC] Reading the window in front failed:", error);
+      }
+    }
     if (run !== generation) return;
-    if (result === "unchanged" && process.platform !== "win32") {
-      stableStreak++;
-      currentIntervalMs = Math.min(
-        MAX_POLL_INTERVAL_MS,
-        MIN_POLL_INTERVAL_MS + stableStreak * BACKOFF_STEP_MS,
-      );
-    } else {
-      currentIntervalMs = MIN_POLL_INTERVAL_MS;
-      stableStreak = 0;
-    }
-    scheduleNext();
+    pollTimer = setTimeout(() => void poll(), nextDelay(result));
   };
 
-  const poll = () => {
-    if (!isEnabled()) {
-      scheduleNext();
-      return;
-    }
-
-    if (process.platform === "win32") {
-      void readWindows(getWindow, () => run === generation).then(onPollSettled);
-    } else if (process.platform === "darwin") {
-      execFile(
-        "osascript",
-        ["-e", MACOS_CMD],
-        { timeout: 3000 },
-        (err, stdout) => {
-          if (err || !stdout.trim()) {
-            onPollSettled("unchanged");
-            return;
-          }
-          const raw = stdout.trim();
-          const firstPipe = raw.indexOf("|");
-          if (firstPipe === -1) {
-            onPollSettled("unchanged");
-            return;
-          }
-          const procName = raw.substring(0, firstPipe).trim();
-          const remainder = raw.substring(firstPipe + 1);
-          const lastPipe = remainder.lastIndexOf("|");
-          const winTitle = (
-            lastPipe === -1 ? remainder : remainder.substring(0, lastPipe)
-          ).trim();
-          const browserUrl = (
-            lastPipe === -1 ? "" : remainder.substring(lastPipe + 1)
-          ).trim();
-          // macOS: executable path not resolved here → icon falls back to brand/Lucide.
-          void handleReading(
-            procName,
-            winTitle,
-            "",
-            browserUrl,
-            getWindow,
-          ).then(onPollSettled);
-        },
-      );
-    } else {
-      // Linux / other platforms: not supported (no reliable cross-distro foreground window API)
-      pollTimer = setTimeout(poll, 0);
-    }
-  };
-
-  currentIntervalMs = MIN_POLL_INTERVAL_MS;
-  stableStreak = 0;
-  poll();
+  pollTimer = setTimeout(() => void poll(), 0);
 }
 
 export function stopPolling(): void {
@@ -134,9 +87,4 @@ export function stopPolling(): void {
     clearTimeout(pollTimer);
     pollTimer = null;
   }
-  currentIntervalMs = MIN_POLL_INTERVAL_MS;
-  stableStreak = 0;
 }
-
-// ---------------------------------------------------------------------------
-// Public API
