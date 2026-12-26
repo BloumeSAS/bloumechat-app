@@ -1,24 +1,12 @@
 import { execFile } from "child_process";
 import { BROWSER_URL_CMD } from "./scripts";
 
-const BROWSERS = new Set([
-  "chrome",
-  "firefox",
-  "msedge",
-  "opera",
-  "brave",
-  "vivaldi",
-]);
 const MIN_GAP_MS = 5_000;
 
 const CACHE_LIMIT = 50;
 // Page already read: going back to a tab starts no process.
 const cache = new Map<string, string>();
 let lastRunAt = 0;
-
-export function isBrowser(processName: string): boolean {
-  return BROWSERS.has(processName.toLowerCase());
-}
 
 /**
  * The URL shown by a browser window, or null when it cannot be read yet (the previous lookup is
