@@ -45,16 +45,22 @@ Get-BrowserUrl ([IntPtr][long]__HWND__)
 // tab URL for browsers that expose one via AppleScript — Chromium-family
 // and Safari; Firefox has no scripting dictionary for tab URLs, so it stays
 // title-only).
-// Returns "processName|windowTitle|url" on stdout (url segment may be empty)
+// Returns name, title, url and application path, separated by the "unit separator" character:
+// unlike "|", it never appears in a title.
 // ---------------------------------------------------------------------------
 export const MACOS_CMD = `
 set pn to ""
 set wt to ""
+set ap to ""
+set sep to character id 31
 tell application "System Events"
   set fp to first application process whose frontmost is true
   set pn to name of fp
   try
     set wt to title of first window of fp
+  end try
+  try
+    set ap to POSIX path of (application file of fp)
   end try
 end tell
 set urlStr to ""
@@ -65,7 +71,7 @@ try
     tell application "Safari" to set urlStr to URL of front document
   end if
 end try
-return pn & "|" & wt & "|" & urlStr`;
+return pn & sep & wt & sep & urlStr & sep & ap`;
 
 // ---------------------------------------------------------------------------
 // Blocklist — processes we should never broadcast as activity
