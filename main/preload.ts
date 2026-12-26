@@ -25,6 +25,25 @@ const handler = {
     ipcRenderer.on("notification-click", listener);
     return () => ipcRenderer.removeListener("notification-click", listener);
   },
+  /** Text typed in a Windows notification. */
+  onNotificationReply: (
+    callback: (data: { channelPublicId: string; content: string }) => void,
+  ) => {
+    const listener = (
+      _event: unknown,
+      data: { channelPublicId: string; content: string },
+    ) => callback(data);
+    ipcRenderer.on("notification-reply", listener);
+    return () => ipcRenderer.removeListener("notification-reply", listener);
+  },
+  /** Whether OBS, Streamlabs… is open (automatic streamer mode). */
+  getRecorderRunning: (): Promise<boolean> =>
+    ipcRenderer.invoke("get-recorder-running"),
+  onRecorderRunning: (callback: (running: boolean) => void) => {
+    const listener = (_event: unknown, running: boolean) => callback(running);
+    ipcRenderer.on("recorder-running", listener);
+    return () => ipcRenderer.removeListener("recorder-running", listener);
+  },
   onUpdateStatus: (callback: (data: any) => void) => {
     const listener = (event: any, data: any) => callback(data);
     ipcRenderer.on("update-status", listener);
