@@ -59,10 +59,14 @@ import {
   findLaunchDeepLink,
 } from "./services/os-integration";
 import { isVoiceCallActive, prewarmBadgeCache } from "./services/badge";
+import { refuseInjectionSwitches } from "./services/launch-guard";
 
 // Route console.* to electron-log — writes to %APPDATA%\BloumeChat\logs\main.log in production
 log.transports.file.level = "info";
 Object.assign(console, log.functions);
+
+// app.exit() ends the process; nothing below may open a window meanwhile.
+if (refuseInjectionSwitches()) process.exit(0);
 
 const { appConfig, isProd } = loadAppConfig(__dirname);
 
