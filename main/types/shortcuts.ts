@@ -12,6 +12,9 @@ export interface ShortcutSettings {
   pushToTalk: boolean;
   pushToTalkKey: ShortcutBinding | null;
   muteKey: ShortcutBinding | null;
+  /** Keeps the last 30 seconds of the call. */
+  clipKey: ShortcutBinding | null;
 }
 
-export type ShortcutAction = "ptt-down" | "ptt-up" | "toggle-mute";
+export type ShortcutAction =
+  "ptt-down" | "ptt-up" | "toggle-mute" | "save-clip";
