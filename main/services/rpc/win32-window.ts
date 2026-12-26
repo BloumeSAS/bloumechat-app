@@ -9,11 +9,13 @@ export interface ForegroundWindow {
   processName: string;
   title: string;
   exePath: string;
+  pid: number;
 }
 
 const PROCESS_QUERY_LIMITED_INFORMATION = 0x1000;
 const MAX_CHARS = 1024;
 const TH32CS_SNAPPROCESS = 0x2;
+const STORE_FRAME = "applicationframehost";
 
 type Reader = (handle?: number | bigint) => ForegroundWindow | null;
 let reader: Reader | null = null;
@@ -29,6 +31,9 @@ function createReader(): Reader {
   );
   const getProcessIdOfWindow = user32.func(
     "uint32_t __stdcall GetWindowThreadProcessId(uintptr_t hWnd, _Out_ uint32_t *pid)",
+  );
+  const findChild = user32.func(
+    "uintptr_t __stdcall FindWindowExW(uintptr_t parent, uintptr_t after, str16 className, str16 title)",
   );
   const getWindowText = user32.func(
     "int __stdcall GetWindowTextW(uintptr_t hWnd, void *text, int max)",
@@ -83,16 +88,10 @@ function createReader(): Reader {
     return found ? (item.szExeFile ?? "") : "";
   };
 
-  return (wanted) => {
-    const handle = wanted ?? (getForegroundWindow() as number | bigint);
-    if (!handle) return null;
+  const programOf = (window: number | bigint) => {
     const pid: number[] = [0];
-    getProcessIdOfWindow(handle, pid);
+    getProcessIdOfWindow(window, pid);
     if (!pid[0]) return null;
-
-    const length = getWindowText(handle, text, MAX_CHARS) as number;
-    const title = text.toString("utf16le", 0, Math.max(0, length) * 2);
-
     let exePath = "";
     const processHandle = openProcess(
       PROCESS_QUERY_LIMITED_INFORMATION,
@@ -109,11 +108,30 @@ function createReader(): Reader {
     const file = exePath ? path.win32.basename(exePath) : listedName(pid[0]);
     if (!file) return null;
     return {
-      handle: String(handle),
-      processName: file.replace(/\.exe$/i, ""),
-      title,
+      pid: pid[0],
       exePath,
+      processName: file.replace(/\.exe$/i, ""),
     };
+  };
+
+  return (wanted) => {
+    const handle = wanted ?? (getForegroundWindow() as number | bigint);
+    if (!handle) return null;
+    const length = getWindowText(handle, text, MAX_CHARS) as number;
+    const title = text.toString("utf16le", 0, Math.max(0, length) * 2);
+
+    let program = programOf(handle);
+    // Store apps are drawn inside a frame of Windows: the real program is the one of the window in it.
+    if (program?.processName.toLowerCase() === STORE_FRAME) {
+      const inside = findChild(
+        handle,
+        0,
+        "Windows.UI.Core.CoreWindow",
+        null,
+      ) as number | bigint;
+      program = (inside && programOf(inside)) || program;
+    }
+    return program && { handle: String(handle), title, ...program };
   };
 }
 
