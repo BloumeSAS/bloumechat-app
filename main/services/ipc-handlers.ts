@@ -1,12 +1,5 @@
 import { getScreenSourcesForPicker } from "./screen-sources";
-import {
-  ipcMain,
-  BrowserWindow,
-  clipboard,
-  nativeImage,
-  Notification,
-  app,
-} from "electron";
+import { ipcMain, BrowserWindow, clipboard, nativeImage, app } from "electron";
 import Store from "electron-store";
 import type { AppSettings } from "../types/settings";
 import {
@@ -22,9 +15,8 @@ import { setVoicePowerMode } from "./voice-power";
 import { confirmAndOpenExternal } from "./external-link";
 import { scanExternalUrl } from "./link-scan";
 import { resolveSupportedLocale } from "./locales";
-
-/** A notification icon is a small avatar; anything bigger is refused rather than decoded. */
-const MAX_NOTIFICATION_ICON_CHARS = 300_000;
+import { registerNotifications } from "./notifications";
+import { watchRecorders } from "./recorder-watch";
 
 export function registerIpcHandlers(
   getMainWindow: () => BrowserWindow | null,
@@ -38,52 +30,8 @@ export function registerIpcHandlers(
 ) {
   const appIcon = nativeImage.createFromPath(getAppIconPath());
 
-  // --- Notifications ---
-  ipcMain.on("show-notification", (_event, raw: unknown) => {
-    if (!raw || typeof raw !== "object") return;
-    const data = raw as Record<string, unknown>;
-    if (typeof data.title !== "string" || typeof data.body !== "string") return;
-    if (data.title.length > 256 || data.body.length > 1024) return;
-
-    const customIcon =
-      typeof data.icon === "string" &&
-      data.icon.startsWith("data:image/") &&
-      data.icon.length <= MAX_NOTIFICATION_ICON_CHARS
-        ? nativeImage.createFromDataURL(data.icon)
-        : null;
-
-    const notification = new Notification({
-      title: data.title,
-      body: data.body,
-      icon: customIcon && !customIcon.isEmpty() ? customIcon : appIcon,
-    });
-
-    const mainWindow = getMainWindow();
-    if (mainWindow && !mainWindow.isFocused()) mainWindow.flashFrame(true);
-
-    notification.on("click", () => {
-      const win = getMainWindow();
-      win?.show();
-      win?.focus();
-      win?.flashFrame(false);
-      win?.webContents.send("notification-click", {
-        channelPublicId:
-          typeof data.channelPublicId === "string"
-            ? data.channelPublicId
-            : undefined,
-        serverPublicId:
-          typeof data.serverPublicId === "string"
-            ? data.serverPublicId
-            : undefined,
-        authorPublicId:
-          typeof data.authorPublicId === "string"
-            ? data.authorPublicId
-            : undefined,
-      });
-    });
-
-    notification.show();
-  });
+  registerNotifications(getMainWindow, appIcon);
+  watchRecorders(getMainWindow);
 
   // Stop flashing when window gains focus
   const mainWindow = getMainWindow();
