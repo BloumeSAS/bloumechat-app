@@ -21,6 +21,7 @@ export default function HomePage() {
   const [updateBarVisible, setUpdateBarVisible] = useState(false);
   const iframeRef = useRef<HTMLIFrameElement>(null);
   const siteOriginRef = useRef("*"); // narrowed once siteUrl is known
+  const lastActivityRef = useRef<unknown>(null);
   const readySetRef = useRef(false);
   // Seeded synchronously from the OS locale (no flash), upgraded to the account's
   // language once the webapp iframe reports it (see LANGUAGE_CHANGED below) or,
@@ -117,6 +118,12 @@ export default function HomePage() {
         /* keep default Argon-blue palette */
       });
 
+    const sendActivity = () =>
+      iframeRef.current?.contentWindow?.postMessage(
+        { type: "RPC_ACTIVITY", activity: lastActivityRef.current },
+        siteOriginRef.current,
+      );
+
     // Listen for theme/language changes from the iframe (Bloumechat main site)
     const handleMessage = (event: MessageEvent) => {
       // Only the bloumechat.com iframe is a legitimate sender — without this check,
@@ -125,6 +132,9 @@ export default function HomePage() {
 
       if (event.data?.type === "APP_READY") {
         markReady();
+      } else if (event.data?.type === "RPC_READY") {
+        // The site has just loaded: it missed what was in front of the screen until now.
+        if (lastActivityRef.current) sendActivity();
       } else if (event.data?.type === "THEME_CHANGED") {
         const theme = event.data.theme;
         if (theme === "dark") {
@@ -195,6 +205,7 @@ export default function HomePage() {
           "set-shortcuts": "setShortcuts",
           "capture-shortcut": "captureShortcut",
           "open-external": "openExternal",
+          "get-recorder-running": "getRecorderRunning",
         };
 
         // No fallback to the raw `method` string — only explicitly mapped methods are
@@ -239,6 +250,18 @@ export default function HomePage() {
       }
     });
 
+    const toSite = (message: Record<string, unknown>) =>
+      iframeRef.current?.contentWindow?.postMessage(
+        message,
+        siteOriginRef.current,
+      );
+    const unsubReply = window.ipc.onNotificationReply?.((data) =>
+      toSite({ type: "NOTIFICATION_REPLY", ...data }),
+    );
+    const unsubRecorder = window.ipc.onRecorderRunning?.((running) =>
+      toSite({ type: "RECORDER_RUNNING", running }),
+    );
+
     const unsubDeepLink = window.ipc.onDeepLink?.((data) => {
       if (iframeRef.current?.contentWindow) {
         iframeRef.current.contentWindow.postMessage(
@@ -263,12 +286,8 @@ export default function HomePage() {
 
     // Rich Presence — forward IPC rpc:activity events into the webapp iframe
     const unsubRpc = window.ipc.onRpcActivity?.((activity) => {
-      if (iframeRef.current?.contentWindow) {
-        iframeRef.current.contentWindow.postMessage(
-          { type: "RPC_ACTIVITY", activity },
-          siteOriginRef.current,
-        );
-      }
+      lastActivityRef.current = activity;
+      sendActivity();
     });
 
     // Taskbar thumbnail toolbar — forward mute/deafen button clicks into the webapp iframe
@@ -306,6 +325,8 @@ export default function HomePage() {
       window.removeEventListener("message", handleMessage);
       unsubSiteStatus?.();
       unsubNotif();
+      unsubReply?.();
+      unsubRecorder?.();
       unsubDeepLink?.();
       unsubRpc?.();
       unsubThumbarMute?.();
