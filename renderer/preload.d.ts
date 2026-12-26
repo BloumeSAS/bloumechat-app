@@ -45,6 +45,11 @@ interface WindowIpc {
   onShortcut?(
     cb: (event: { action: "ptt-down" | "ptt-up" | "toggle-mute" }) => void,
   ): () => void;
+  onNotificationReply?(
+    cb: (data: { channelPublicId: string; content: string }) => void,
+  ): () => void;
+  onRecorderRunning?(cb: (running: boolean) => void): () => void;
+  getRecorderRunning?(): Promise<boolean>;
   getEnv(key: string): Promise<unknown>;
   getPlatform(): Promise<string>;
   getAppVersion(): Promise<string>;
