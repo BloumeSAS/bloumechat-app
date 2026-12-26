@@ -12,20 +12,21 @@ import {
   isBindableButton,
   isModifier,
   keyBinding,
-  matchesCombo,
   mouseBinding,
   sanitizeBinding,
 } from "./bindings";
+import { createSinglePress } from "./single-press";
 
 const DEFAULTS: ShortcutSettings = {
   pushToTalk: false,
   pushToTalkKey: null,
   muteKey: null,
+  clipKey: null,
 };
 const CAPTURE_TIMEOUT_MS = 10_000;
 
 /**
- * Push-to-talk and mute keys that also work while another window (a game) has the focus.
+ * Push-to-talk, mute and clip keys that also work while another window (a game) has the focus.
  * A system-wide hook is needed to know when a key is released; it only runs while a shortcut is set,
  * only compares with the chosen keys, and nothing else typed is read, kept or sent.
  */
@@ -35,7 +36,6 @@ export function registerShortcuts(
 ) {
   let running = false;
   let talking = false;
-  let muteHeld = false;
   let capture: ((binding: ShortcutBinding | null) => void) | null = null;
 
   const read = (): ShortcutSettings => ({
@@ -44,6 +44,7 @@ export function registerShortcuts(
   });
   const send = (action: ShortcutAction) =>
     getMainWindow()?.webContents.send("shortcut", { action });
+  const singlePress = createSinglePress(send);
   const setTalking = (value: boolean) => {
     if (talking === value) return;
     talking = value;
@@ -53,7 +54,7 @@ export function registerShortcuts(
   const refresh = () => {
     const s = read();
     const needed =
-      !!capture || (s.pushToTalk && !!s.pushToTalkKey) || !!s.muteKey;
+      !!capture || (s.pushToTalk && !!s.pushToTalkKey) || singlePress.isSet(s);
     if (needed === running) return;
     try {
       if (needed) uIOhook.start();
@@ -86,14 +87,7 @@ export function registerShortcuts(
       s.pushToTalkKey.code === event.keycode
     )
       setTalking(true);
-    if (
-      s.muteKey &&
-      !muteHeld &&
-      matchesCombo(s.muteKey, event.keycode, event)
-    ) {
-      muteHeld = true;
-      send("toggle-mute");
-    }
+    singlePress.keyDown(s, event.keycode, event);
   });
   uIOhook.on("keyup", (event) => {
     if (capture) {
@@ -107,8 +101,7 @@ export function registerShortcuts(
       s.pushToTalkKey.code === event.keycode
     )
       setTalking(false);
-    if (s.muteKey?.device === "key" && s.muteKey.code === event.keycode)
-      muteHeld = false;
+    singlePress.keyUp(s, event.keycode);
   });
   uIOhook.on("mousedown", (event) => {
     const button = Number(event.button);
@@ -121,8 +114,7 @@ export function registerShortcuts(
       s.pushToTalkKey.code === button
     )
       setTalking(true);
-    if (s.muteKey?.device === "mouse" && s.muteKey.code === button)
-      send("toggle-mute");
+    singlePress.mouseDown(s, button);
   });
   uIOhook.on("mouseup", (event) => {
     const s = read();
@@ -147,6 +139,8 @@ export function registerShortcuts(
         next.pushToTalkKey = sanitizeBinding(patch.pushToTalkKey);
       if (patch && "muteKey" in patch)
         next.muteKey = sanitizeBinding(patch.muteKey);
+      if (patch && "clipKey" in patch)
+        next.clipKey = sanitizeBinding(patch.clipKey);
       setTalking(false);
       store.set("shortcuts", next);
       refresh();
